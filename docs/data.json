@@ -1,40 +1,40 @@
 {
-  "generated": "2026-11-24T21:37:37.129Z",
+  "generated": "2026-11-30T13:17:52.356Z",
   "stats": {
-    "totalPublications": 3230,
+    "totalPublications": 3290,
     "totalDatasets": 476,
-    "totalCitations": 76382,
-    "citedPublications": 2609,
-    "citedPercent": 80.8,
-    "avgCitations": 23.6,
-    "uniqueJournals": 676,
-    "uniqueAuthors": 11937,
-    "uniqueInstitutions": 1605,
-    "uniqueCountries": 97,
-    "attributedAuthors": 2909,
-    "attributedInstitutions": 929,
+    "totalCitations": 78288,
+    "citedPublications": 2647,
+    "citedPercent": 80.5,
+    "avgCitations": 23.8,
+    "uniqueJournals": 685,
+    "uniqueAuthors": 12127,
+    "uniqueInstitutions": 1673,
+    "uniqueCountries": 99,
+    "attributedAuthors": 2908,
+    "attributedInstitutions": 944,
     "attributedCountries": 79,
-    "documentedAuthors": 2589,
-    "documentedInstitutions": 861,
+    "documentedAuthors": 2588,
+    "documentedInstitutions": 866,
     "documentedCountries": 72,
     "yearRange": "2007–2026",
     "noSubjectCount": 15,
     "evidenceSplit": {
       "documented": {
         "pubs": 656,
-        "citations": 17178
+        "citations": 17329
       },
       "candidate": {
-        "pubs": 124,
-        "citations": 5462
+        "pubs": 128,
+        "citations": 6567
       },
       "software": {
         "pubs": 306,
-        "citations": 7292
+        "citations": 7295
       },
       "unverified": {
-        "pubs": 2144,
-        "citations": 46450
+        "pubs": 2200,
+        "citations": 47097
       }
     }
   },
@@ -61,98 +61,98 @@
       "year": 2008,
       "count": 14,
       "cumulative": 24,
-      "citations": 3807,
-      "cumulativeCitations": 4332,
+      "citations": 3811,
+      "cumulativeCitations": 4336,
       "documented": 6,
       "candidate": 0,
       "attributed": 6,
       "software": 0,
       "unverified": 8,
-      "docCitations": 2332,
-      "attrCitations": 2332,
+      "docCitations": 2334,
+      "attrCitations": 2334,
       "cumulativeDocumented": 6,
-      "cumulativeDocCitations": 2332,
+      "cumulativeDocCitations": 2334,
       "cumulativeAttributed": 6,
-      "cumulativeAttrCitations": 2332
+      "cumulativeAttrCitations": 2334
     },
     {
       "year": 2009,
-      "count": 19,
-      "cumulative": 43,
-      "citations": 913,
-      "cumulativeCitations": 5245,
+      "count": 20,
+      "cumulative": 44,
+      "citations": 1420,
+      "cumulativeCitations": 5756,
       "documented": 6,
-      "candidate": 1,
-      "attributed": 7,
+      "candidate": 2,
+      "attributed": 8,
       "software": 0,
       "unverified": 12,
       "docCitations": 490,
-      "attrCitations": 517,
+      "attrCitations": 1023,
       "cumulativeDocumented": 12,
-      "cumulativeDocCitations": 2822,
-      "cumulativeAttributed": 13,
-      "cumulativeAttrCitations": 2849
+      "cumulativeDocCitations": 2824,
+      "cumulativeAttributed": 14,
+      "cumulativeAttrCitations": 3357
     },
     {
       "year": 2010,
       "count": 18,
-      "cumulative": 61,
-      "citations": 479,
-      "cumulativeCitations": 5724,
+      "cumulative": 62,
+      "citations": 482,
+      "cumulativeCitations": 6238,
       "documented": 7,
       "candidate": 1,
       "attributed": 8,
       "software": 0,
       "unverified": 10,
-      "docCitations": 288,
-      "attrCitations": 289,
+      "docCitations": 291,
+      "attrCitations": 292,
       "cumulativeDocumented": 19,
-      "cumulativeDocCitations": 3110,
-      "cumulativeAttributed": 21,
-      "cumulativeAttrCitations": 3138
+      "cumulativeDocCitations": 3115,
+      "cumulativeAttributed": 22,
+      "cumulativeAttrCitations": 3649
     },
     {
       "year": 2011,
-      "count": 20,
-      "cumulative": 81,
-      "citations": 645,
-      "cumulativeCitations": 6369,
+      "count": 21,
+      "cumulative": 83,
+      "citations": 817,
+      "cumulativeCitations": 7055,
       "documented": 13,
       "candidate": 1,
       "attributed": 14,
       "software": 0,
-      "unverified": 6,
-      "docCitations": 405,
-      "attrCitations": 485,
+      "unverified": 7,
+      "docCitations": 406,
+      "attrCitations": 486,
       "cumulativeDocumented": 32,
-      "cumulativeDocCitations": 3515,
-      "cumulativeAttributed": 35,
-      "cumulativeAttrCitations": 3623
+      "cumulativeDocCitations": 3521,
+      "cumulativeAttributed": 36,
+      "cumulativeAttrCitations": 4135
     },
     {
       "year": 2012,
-      "count": 21,
-      "cumulative": 102,
-      "citations": 711,
-      "cumulativeCitations": 7080,
+      "count": 23,
+      "cumulative": 106,
+      "citations": 1236,
+      "cumulativeCitations": 8291,
       "documented": 10,
-      "candidate": 5,
-      "attributed": 15,
+      "candidate": 6,
+      "attributed": 16,
       "software": 0,
-      "unverified": 6,
-      "docCitations": 363,
-      "attrCitations": 570,
+      "unverified": 7,
+      "docCitations": 365,
+      "attrCitations": 1094,
       "cumulativeDocumented": 42,
-      "cumulativeDocCitations": 3878,
-      "cumulativeAttributed": 50,
-      "cumulativeAttrCitations": 4193
+      "cumulativeDocCitations": 3886,
+      "cumulativeAttributed": 52,
+      "cumulativeAttrCitations": 5229
     },
     {
       "year": 2013,
       "count": 22,
-      "cumulative": 124,
-      "citations": 1013,
-      "cumulativeCitations": 8093,
+      "cumulative": 128,
+      "citations": 1014,
+      "cumulativeCitations": 9305,
       "documented": 9,
       "candidate": 1,
       "attributed": 10,
@@ -161,338 +161,338 @@
       "docCitations": 791,
       "attrCitations": 791,
       "cumulativeDocumented": 51,
-      "cumulativeDocCitations": 4669,
-      "cumulativeAttributed": 60,
-      "cumulativeAttrCitations": 4984
+      "cumulativeDocCitations": 4677,
+      "cumulativeAttributed": 62,
+      "cumulativeAttrCitations": 6020
     },
     {
       "year": 2014,
-      "count": 34,
-      "cumulative": 158,
-      "citations": 6398,
-      "cumulativeCitations": 14491,
+      "count": 35,
+      "cumulative": 163,
+      "citations": 6453,
+      "cumulativeCitations": 15758,
       "documented": 14,
       "candidate": 7,
       "attributed": 21,
       "software": 2,
-      "unverified": 11,
-      "docCitations": 649,
-      "attrCitations": 3936,
+      "unverified": 12,
+      "docCitations": 653,
+      "attrCitations": 3986,
       "cumulativeDocumented": 65,
-      "cumulativeDocCitations": 5318,
-      "cumulativeAttributed": 81,
-      "cumulativeAttrCitations": 8920
+      "cumulativeDocCitations": 5330,
+      "cumulativeAttributed": 83,
+      "cumulativeAttrCitations": 10006
     },
     {
       "year": 2015,
-      "count": 56,
-      "cumulative": 214,
-      "citations": 2498,
-      "cumulativeCitations": 16989,
+      "count": 58,
+      "cumulative": 221,
+      "citations": 2522,
+      "cumulativeCitations": 18280,
       "documented": 24,
-      "candidate": 4,
-      "attributed": 28,
+      "candidate": 5,
+      "attributed": 29,
       "software": 2,
-      "unverified": 26,
-      "docCitations": 829,
-      "attrCitations": 1006,
+      "unverified": 27,
+      "docCitations": 834,
+      "attrCitations": 1014,
       "cumulativeDocumented": 89,
-      "cumulativeDocCitations": 6147,
-      "cumulativeAttributed": 109,
-      "cumulativeAttrCitations": 9926
+      "cumulativeDocCitations": 6164,
+      "cumulativeAttributed": 112,
+      "cumulativeAttrCitations": 11020
     },
     {
       "year": 2016,
-      "count": 66,
-      "cumulative": 280,
-      "citations": 2801,
-      "cumulativeCitations": 19790,
+      "count": 68,
+      "cumulative": 289,
+      "citations": 2818,
+      "cumulativeCitations": 21098,
       "documented": 29,
       "candidate": 5,
       "attributed": 34,
       "software": 7,
-      "unverified": 25,
-      "docCitations": 1613,
-      "attrCitations": 1644,
+      "unverified": 27,
+      "docCitations": 1625,
+      "attrCitations": 1656,
       "cumulativeDocumented": 118,
-      "cumulativeDocCitations": 7760,
-      "cumulativeAttributed": 143,
-      "cumulativeAttrCitations": 11570
+      "cumulativeDocCitations": 7789,
+      "cumulativeAttributed": 146,
+      "cumulativeAttrCitations": 12676
     },
     {
       "year": 2017,
-      "count": 75,
-      "cumulative": 355,
-      "citations": 3657,
-      "cumulativeCitations": 23447,
+      "count": 76,
+      "cumulative": 365,
+      "citations": 3688,
+      "cumulativeCitations": 24786,
       "documented": 32,
       "candidate": 1,
       "attributed": 33,
       "software": 10,
-      "unverified": 32,
-      "docCitations": 1135,
-      "attrCitations": 1135,
+      "unverified": 33,
+      "docCitations": 1142,
+      "attrCitations": 1142,
       "cumulativeDocumented": 150,
-      "cumulativeDocCitations": 8895,
-      "cumulativeAttributed": 176,
-      "cumulativeAttrCitations": 12705
+      "cumulativeDocCitations": 8931,
+      "cumulativeAttributed": 179,
+      "cumulativeAttrCitations": 13818
     },
     {
       "year": 2018,
-      "count": 97,
-      "cumulative": 452,
-      "citations": 4104,
-      "cumulativeCitations": 27551,
+      "count": 99,
+      "cumulative": 464,
+      "citations": 4130,
+      "cumulativeCitations": 28916,
       "documented": 30,
       "candidate": 8,
       "attributed": 38,
       "software": 17,
-      "unverified": 42,
-      "docCitations": 2021,
-      "attrCitations": 2301,
+      "unverified": 44,
+      "docCitations": 2023,
+      "attrCitations": 2304,
       "cumulativeDocumented": 180,
-      "cumulativeDocCitations": 10916,
-      "cumulativeAttributed": 214,
-      "cumulativeAttrCitations": 15006
+      "cumulativeDocCitations": 10954,
+      "cumulativeAttributed": 217,
+      "cumulativeAttrCitations": 16122
     },
     {
       "year": 2019,
-      "count": 118,
-      "cumulative": 570,
-      "citations": 3598,
-      "cumulativeCitations": 31149,
+      "count": 122,
+      "cumulative": 586,
+      "citations": 3681,
+      "cumulativeCitations": 32597,
       "documented": 42,
       "candidate": 6,
       "attributed": 48,
       "software": 9,
-      "unverified": 61,
-      "docCitations": 918,
-      "attrCitations": 1000,
+      "unverified": 65,
+      "docCitations": 923,
+      "attrCitations": 1005,
       "cumulativeDocumented": 222,
-      "cumulativeDocCitations": 11834,
-      "cumulativeAttributed": 262,
-      "cumulativeAttrCitations": 16006
+      "cumulativeDocCitations": 11877,
+      "cumulativeAttributed": 265,
+      "cumulativeAttrCitations": 17127
     },
     {
       "year": 2020,
-      "count": 537,
-      "cumulative": 1107,
-      "citations": 18089,
-      "cumulativeCitations": 49238,
+      "count": 545,
+      "cumulative": 1131,
+      "citations": 18214,
+      "cumulativeCitations": 50811,
       "documented": 45,
       "candidate": 9,
       "attributed": 54,
       "software": 16,
-      "unverified": 467,
-      "docCitations": 1534,
-      "attrCitations": 2180,
+      "unverified": 475,
+      "docCitations": 1557,
+      "attrCitations": 2205,
       "cumulativeDocumented": 267,
-      "cumulativeDocCitations": 13368,
-      "cumulativeAttributed": 316,
-      "cumulativeAttrCitations": 18186
+      "cumulativeDocCitations": 13434,
+      "cumulativeAttributed": 319,
+      "cumulativeAttrCitations": 19332
     },
     {
       "year": 2021,
-      "count": 504,
-      "cumulative": 1611,
-      "citations": 12503,
-      "cumulativeCitations": 61741,
+      "count": 507,
+      "cumulative": 1638,
+      "citations": 12555,
+      "cumulativeCitations": 63366,
       "documented": 69,
       "candidate": 8,
       "attributed": 77,
       "software": 18,
-      "unverified": 409,
-      "docCitations": 1263,
-      "attrCitations": 1407,
+      "unverified": 412,
+      "docCitations": 1292,
+      "attrCitations": 1440,
       "cumulativeDocumented": 336,
-      "cumulativeDocCitations": 14631,
-      "cumulativeAttributed": 393,
-      "cumulativeAttrCitations": 19593
+      "cumulativeDocCitations": 14726,
+      "cumulativeAttributed": 396,
+      "cumulativeAttrCitations": 20772
     },
     {
       "year": 2022,
-      "count": 468,
-      "cumulative": 2079,
-      "citations": 7403,
-      "cumulativeCitations": 69144,
+      "count": 470,
+      "cumulative": 2108,
+      "citations": 7433,
+      "cumulativeCitations": 70799,
       "documented": 69,
       "candidate": 11,
       "attributed": 80,
       "software": 30,
-      "unverified": 358,
-      "docCitations": 925,
-      "attrCitations": 1116,
+      "unverified": 360,
+      "docCitations": 936,
+      "attrCitations": 1131,
       "cumulativeDocumented": 405,
-      "cumulativeDocCitations": 15556,
-      "cumulativeAttributed": 473,
-      "cumulativeAttrCitations": 20709
+      "cumulativeDocCitations": 15662,
+      "cumulativeAttributed": 476,
+      "cumulativeAttrCitations": 21903
     },
     {
       "year": 2023,
-      "count": 382,
-      "cumulative": 2461,
-      "citations": 4521,
-      "cumulativeCitations": 73665,
-      "documented": 92,
+      "count": 384,
+      "cumulative": 2492,
+      "citations": 4611,
+      "cumulativeCitations": 75410,
+      "documented": 91,
       "candidate": 8,
-      "attributed": 100,
+      "attributed": 99,
       "software": 31,
-      "unverified": 251,
-      "docCitations": 939,
-      "attrCitations": 1084,
-      "cumulativeDocumented": 497,
-      "cumulativeDocCitations": 16495,
-      "cumulativeAttributed": 573,
-      "cumulativeAttrCitations": 21793
+      "unverified": 254,
+      "docCitations": 975,
+      "attrCitations": 1120,
+      "cumulativeDocumented": 496,
+      "cumulativeDocCitations": 16637,
+      "cumulativeAttributed": 575,
+      "cumulativeAttrCitations": 23023
     },
     {
       "year": 2024,
-      "count": 217,
-      "cumulative": 2678,
-      "citations": 1889,
-      "cumulativeCitations": 75554,
-      "documented": 55,
+      "count": 226,
+      "cumulative": 2718,
+      "citations": 2005,
+      "cumulativeCitations": 77415,
+      "documented": 56,
       "candidate": 19,
-      "attributed": 74,
+      "attributed": 75,
       "software": 42,
-      "unverified": 101,
-      "docCitations": 395,
-      "attrCitations": 506,
+      "unverified": 109,
+      "docCitations": 400,
+      "attrCitations": 527,
       "cumulativeDocumented": 552,
-      "cumulativeDocCitations": 16890,
-      "cumulativeAttributed": 647,
-      "cumulativeAttrCitations": 22299
+      "cumulativeDocCitations": 17037,
+      "cumulativeAttributed": 650,
+      "cumulativeAttrCitations": 23550
     },
     {
       "year": 2025,
-      "count": 224,
-      "cumulative": 2902,
-      "citations": 638,
-      "cumulativeCitations": 76192,
+      "count": 230,
+      "cumulative": 2948,
+      "citations": 666,
+      "cumulativeCitations": 78081,
       "documented": 75,
       "candidate": 15,
       "attributed": 90,
       "software": 52,
-      "unverified": 82,
-      "docCitations": 254,
-      "attrCitations": 291,
+      "unverified": 88,
+      "docCitations": 256,
+      "attrCitations": 294,
       "cumulativeDocumented": 627,
-      "cumulativeDocCitations": 17144,
-      "cumulativeAttributed": 737,
-      "cumulativeAttrCitations": 22590
+      "cumulativeDocCitations": 17293,
+      "cumulativeAttributed": 740,
+      "cumulativeAttrCitations": 23844
     },
     {
       "year": 2026,
-      "count": 328,
-      "cumulative": 3230,
-      "citations": 190,
-      "cumulativeCitations": 76382,
+      "count": 342,
+      "cumulative": 3290,
+      "citations": 207,
+      "cumulativeCitations": 78288,
       "documented": 29,
-      "candidate": 14,
-      "attributed": 43,
+      "candidate": 15,
+      "attributed": 44,
       "software": 69,
-      "unverified": 216,
-      "docCitations": 34,
-      "attrCitations": 50,
+      "unverified": 229,
+      "docCitations": 36,
+      "attrCitations": 52,
       "cumulativeDocumented": 656,
-      "cumulativeDocCitations": 17178,
-      "cumulativeAttributed": 780,
-      "cumulativeAttrCitations": 22640
+      "cumulativeDocCitations": 17329,
+      "cumulativeAttributed": 784,
+      "cumulativeAttrCitations": 23896
     }
   ],
   "topSubjects": [
     {
       "topic": "Geological and Geochemical Analysis",
-      "count": 1316
+      "count": 1328
     },
     {
       "topic": "earthquake and tectonic studies",
-      "count": 693
+      "count": 694
     },
     {
       "topic": "High-pressure geophysics and materials",
-      "count": 592
+      "count": 590
     },
     {
       "topic": "Geochemistry and Geologic Mapping",
-      "count": 487
+      "count": 495
     },
     {
       "topic": "Geological and Geophysical Studies",
-      "count": 382
+      "count": 400
+    },
+    {
+      "topic": "Paleontology and Stratigraphy of Fossils",
+      "count": 379
     },
     {
       "topic": "Geology and Paleoclimatology Research",
       "count": 377
     },
     {
-      "topic": "Paleontology and Stratigraphy of Fossils",
-      "count": 376
-    },
-    {
       "topic": "Geophysical and Geoelectrical Methods",
-      "count": 218
+      "count": 231
     },
     {
       "topic": "GNSS positioning and interference",
-      "count": 187
+      "count": 189
     },
     {
       "topic": "Geochemistry and Elemental Analysis",
-      "count": 178
+      "count": 179
     },
     {
       "topic": "Seismic Waves and Analysis",
-      "count": 154
+      "count": 161
     },
     {
       "topic": "Hydrocarbon exploration and reservoir analysis",
       "count": 150
     },
     {
-      "topic": "Geological formations and processes",
-      "count": 143
-    },
-    {
-      "topic": "Geophysics and Gravity Measurements",
-      "count": 142
-    },
-    {
       "topic": "Seismic Imaging and Inversion Techniques",
-      "count": 140
+      "count": 148
+    },
+    {
+      "topic": "Geological formations and processes",
+      "count": 144
+    },
+    {
+      "topic": "Geological and Geophysical Studies Worldwide",
+      "count": 143
     }
   ],
   "citationDistribution": [
     {
       "label": "0",
-      "count": 621
+      "count": 643
     },
     {
       "label": "1–5",
-      "count": 773
+      "count": 786
     },
     {
       "label": "6–20",
-      "count": 915
+      "count": 924
     },
     {
       "label": "21–50",
-      "count": 582
+      "count": 594
     },
     {
       "label": "51–100",
-      "count": 225
+      "count": 226
     },
     {
       "label": "100+",
-      "count": 114
+      "count": 117
     }
   ],
   "evidenceBreakdown": {
-    "candidate": 124,
+    "candidate": 128,
     "text-attributed": 523,
     "verified": 46,
-    "keyword": 2144,
+    "keyword": 2200,
     "text-infrastructure": 87,
     "text-software": 306
   }
