@@ -3,10 +3,10 @@
   "type": "pid-demonstrator",
   "build_id": "0c3d2f3d7277f09ff0b61daa3056b5f0ebd3e76b-7b25b4e6-2026-11-24T04:33:31.723663+00:00",
   "generated": "2026-11-24T04:33:31.723663+00:00",
-  "fetched": "2026-11-24T13:31:31.304Z",
+  "fetched": "2026-12-01T20:24:27.469Z",
   "surveys_total": 161,
   "surveys_populated": 33,
-  "registry_fetched": "2026-11-24T13:31:31.263Z",
+  "registry_fetched": "2026-12-01T20:24:27.429Z",
   "runs_fetched": "2026-11-24T13:31:16.198Z",
   "live_build_id": "0c3d2f3d7277f09ff0b61daa3056b5f0ebd3e76b-7b25b4e6-2026-11-24T04:33:31.723663+00:00",
   "live_generated": "2026-11-24T04:33:31.723663+00:00",
@@ -4444,7 +4444,15 @@
    "runs": "populated",
    "registry_doi": null,
    "dataset_dois": [],
-   "papers": []
+   "papers": [
+    {
+     "doi": "10.1071/aseg2015ab202",
+     "title": "Magnetotelluric imaging zone in western Victoria of a Palaeozoic Andean margin subduction",
+     "year": 2015,
+     "cited": 1,
+     "journal": "ASEG Extended Abstracts"
+    }
+   ]
   },
   "eastern-goldfields-2018-19": {
    "title": "Eastern Goldfields 2018-19",

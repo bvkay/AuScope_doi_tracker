@@ -1,22 +1,22 @@
 {
-  "generated": "2026-11-30T13:17:52.253Z",
+  "generated": "2026-12-01T20:24:37.982Z",
   "pillars": {
     "publications": {
-      "total": 3290,
-      "citations": 78288,
+      "total": 3359,
+      "citations": 78480,
       "verified": 46,
       "candidate": 128,
       "attributed": {
         "pubs": 784,
-        "citations": 23896
+        "citations": 23902
       },
       "software": {
         "pubs": 306,
-        "citations": 7295
+        "citations": 7302
       },
       "unverified": {
-        "pubs": 2200,
-        "citations": 47097
+        "pubs": 2269,
+        "citations": 47276
       }
     },
     "datasets": {
@@ -50,9 +50,9 @@
       }
     },
     "samples": {
-      "declared": 54717,
+      "declared": 54730,
       "sampleDois": 47,
-      "dataPoints": 7276,
+      "dataPoints": 7289,
       "source": "EarthBank DataCite records"
     },
     "stations": {
@@ -110,7 +110,7 @@
     "ausis": {
       "stations": 54,
       "active": 51,
-      "streaming": 48,
+      "streaming": 0,
       "networkDoi": "10.7914/SN/S1",
       "since": 2011
     },
