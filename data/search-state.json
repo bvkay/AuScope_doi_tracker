@@ -340,9 +340,12 @@
     },
     {
       "id": "term:escript finley",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-12-02T13:56:58.944Z",
+      "results": 32
     }
   ],
-  "updated": "2026-12-01T16:20:44.887Z"
+  "updated": "2026-12-02T13:56:58.988Z",
+  "completed": "2026-12-02T13:56:58.988Z"
 }
