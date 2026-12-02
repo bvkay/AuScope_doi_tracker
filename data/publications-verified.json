@@ -1,14 +1,66 @@
 {
   "metadata": {
     "type": "verified",
-    "last_updated": "2026-11-30T12:58:54.455Z",
-    "total_count": 695,
+    "last_updated": "2026-12-02T14:05:45.160Z",
+    "total_count": 693,
     "by_tier": {
       "verified": 89,
-      "candidate-strong": 606
+      "candidate-strong": 604
     }
   },
   "records": [
+    {
+      "doi": "10.1029/2025gc012769",
+      "title": "Subduction System Response to Ribbon Collision: Implications on the Intra‐Plate Force Balance and the Style of Slab Deformation",
+      "authors": "Andres Felipe Rodriguez Corcho; Sara Polanco; Dan Sandiford; Rebecca Farrington; Louis N. Moresi",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2026,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies Worldwide; Geological and Tectonic Studies in Latin America",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "The University of Sydney",
+        "University of Newcastle Australia",
+        "The University of Melbourne",
+        "AuScope",
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "0384j8v12",
+        "00eae9z71",
+        "01ej9dk98",
+        "04s1m4564",
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5086286277",
+        "https://openalex.org/A5054848810",
+        "https://openalex.org/A5067369864",
+        "https://openalex.org/A5016284891",
+        "https://openalex.org/A5027423843"
+      ],
+      "authorOrcids": [
+        "0000-0002-1521-7910",
+        "0000-0002-1270-4377",
+        "0000-0002-2207-6837",
+        "0000-0002-2594-6965",
+        "0000-0003-3685-174X"
+      ],
+      "attribution": "verified",
+      "verifiedBy": [
+        "ror:04s1m4564",
+        "orcid:0000-0002-2594-6965"
+      ]
+    },
     {
       "doi": "10.5194/egusphere-egu26-18847",
       "title": "Developing a Blueprint for Open Science in the AuScope Research Infrastructure by Enabling Vertical Integration Across Multiple Levels of Processing.",
@@ -77,58 +129,6 @@
       "verifiedBy": [
         "ror:04s1m4564",
         "orcid:0000-0002-8841-4384",
-        "orcid:0000-0002-2594-6965"
-      ]
-    },
-    {
-      "doi": "10.1029/2025gc012769",
-      "title": "Subduction System Response to Ribbon Collision: Implications on the Intra‐Plate Force Balance and the Style of Slab Deformation",
-      "authors": "Andres Felipe Rodriguez Corcho; Sara Polanco; Dan Sandiford; Rebecca Farrington; Louis N. Moresi",
-      "journal": "Geochemistry Geophysics Geosystems",
-      "publisher": "Wiley",
-      "year": 2026,
-      "cited": 2,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies Worldwide; Geological and Tectonic Studies in Latin America",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "The University of Sydney",
-        "University of Newcastle Australia",
-        "The University of Melbourne",
-        "AuScope",
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "0384j8v12",
-        "00eae9z71",
-        "01ej9dk98",
-        "04s1m4564",
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5086286277",
-        "https://openalex.org/A5054848810",
-        "https://openalex.org/A5067369864",
-        "https://openalex.org/A5016284891",
-        "https://openalex.org/A5027423843"
-      ],
-      "authorOrcids": [
-        "0000-0002-1521-7910",
-        "0000-0002-1270-4377",
-        "0000-0002-2207-6837",
-        "0000-0002-2594-6965",
-        "0000-0003-3685-174X"
-      ],
-      "attribution": "verified",
-      "verifiedBy": [
-        "ror:04s1m4564",
         "orcid:0000-0002-2594-6965"
       ]
     },
@@ -4081,7 +4081,7 @@
     {
       "doi": "10.5281/zenodo.21867522",
       "title": "Adjoint gradient and Taylor convergence scripts for Ghelichkhan et al., Frontiers and Future Directions in Inverse Modelling of Mantle Convection",
-      "authors": "Siavash Ghelichkhan; D. Rhodri Davies; Angus H. Gibson; Dale S. Roberts; Stephan C. Kramer; Mark Hoggard; Scott, W. I.; Thomas Duvernay",
+      "authors": "Siavash Ghelichkhan; D. Rhodri Davies; Angus H. Gibson; Dale S. Roberts; Stephan C. Kramer; Mark Hoggard; William I. Scott; Thomas Duvernay",
       "journal": "Zenodo (CERN European Organization for Nuclear Research)",
       "publisher": "European Organization for Nuclear Research",
       "year": 2026,
@@ -4112,6 +4112,7 @@
         "https://openalex.org/A5043720377",
         "https://openalex.org/A5075797728",
         "https://openalex.org/A5046180202",
+        "https://openalex.org/A5056087371",
         "https://openalex.org/A5034174459"
       ],
       "authorOrcids": [
@@ -4121,6 +4122,7 @@
         "0000-0003-3952-6344",
         "0000-0002-9193-5092",
         "0000-0003-4310-3862",
+        "0000-0003-4982-5516",
         "0000-0001-6809-438X"
       ],
       "attribution": "candidate-strong",
@@ -5637,6 +5639,46 @@
       ]
     },
     {
+      "doi": "10.1785/0220250077",
+      "title": "Sediment Thickness of the Contiguous United States from Teleseismic Receiver Functions",
+      "authors": "Augustin Marignier; C. M. Eakin; Meghan Samantha Miller",
+      "journal": "Seismological Research Letters",
+      "publisher": "Seismological Society of America",
+      "year": 2025,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5004463594",
+        "https://openalex.org/A5049469681",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0001-6778-1399",
+        "0000-0001-9187-3138",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1029/2025gc012589",
       "title": "Seismic Anisotropy Analysis Across Southwestern Australia Reveals ENE‐Trending Lithospheric Architecture Linked to Archean Yilgarn Craton Formation",
       "authors": "Miriam Gauntlett; C. M. Eakin; Nitarani Bishoyi; Ping Zhang; John Paul O'Donnell; Ruth Murdie; Meghan Samantha Miller; Robert Pickle; Reza Ebrahimi",
@@ -5684,84 +5726,6 @@
         "0000-0001-5494-2296",
         "0000-0002-8550-5256",
         "0000-0002-2742-4423"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1785/0220250077",
-      "title": "Sediment Thickness of the Contiguous United States from Teleseismic Receiver Functions",
-      "authors": "Augustin Marignier; C. M. Eakin; Meghan Samantha Miller",
-      "journal": "Seismological Research Letters",
-      "publisher": "Seismological Society of America",
-      "year": 2025,
-      "cited": 2,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5004463594",
-        "https://openalex.org/A5049469681",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0001-6778-1399",
-        "0000-0001-9187-3138",
-        "0000-0001-5494-2296"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1785/0220250046",
-      "title": "Illuminating Subsurface Structures Beneath Lake George Fault Zone, Southeast Australia with Traffic Noise",
-      "authors": "Chengxin Jiang; Meghan Samantha Miller",
-      "journal": "Seismological Research Letters",
-      "publisher": "Seismological Society of America",
-      "year": 2025,
-      "cited": 1,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5065492573",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0002-8768-2782",
-        "0000-0001-5494-2296"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -5856,6 +5820,44 @@
         "orcid:0000-0001-5494-2296",
         "partner-ror:019wvm592",
         "orcid:0000-0001-7106-0789"
+      ]
+    },
+    {
+      "doi": "10.1785/0220250046",
+      "title": "Illuminating Subsurface Structures Beneath Lake George Fault Zone, Southeast Australia with Traffic Noise",
+      "authors": "Chengxin Jiang; Meghan Samantha Miller",
+      "journal": "Seismological Research Letters",
+      "publisher": "Seismological Society of America",
+      "year": 2025,
+      "cited": 1,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5065492573",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0002-8768-2782",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
       ]
     },
     {
@@ -6324,6 +6326,76 @@
       ]
     },
     {
+      "doi": "10.1016/j.epsl.2025.119467",
+      "title": "Ghost plumes hidden beneath Earth’s continents",
+      "authors": "Simone Pilia; Giampiero Iaffaldano; D. Rhodri Davies; M. Ismaiel; Paolo A. Sossi; Scott Andrew Whattam; Dapeng Zhao; Hu Ha",
+      "journal": "Earth and Planetary Science Letters",
+      "publisher": "Elsevier BV",
+      "year": 2025,
+      "cited": 8,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "King Fahd University of Petroleum and Minerals",
+        "University of Parma",
+        "Australian National University",
+        "Indian Institute of Science Education and Research Pune",
+        "ETH Zurich",
+        "Institute of Geochemistry and Petrology",
+        "Tohoku University",
+        "Zhejiang University of Water Resource and Electric Power"
+      ],
+      "countries": [
+        "SA",
+        "IT",
+        "AU",
+        "IN",
+        "CH",
+        "JP",
+        "CN"
+      ],
+      "rors": [
+        "03yez3163",
+        "02k7wn190",
+        "019wvm592",
+        "028qa3n13",
+        "05a28rw58",
+        "057rvn534",
+        "01dq60k83",
+        "04dg5b632"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5089149869",
+        "https://openalex.org/A5053428736",
+        "https://openalex.org/A5072460934",
+        "https://openalex.org/A5073443073",
+        "https://openalex.org/A5065413322",
+        "https://openalex.org/A5011750653",
+        "https://openalex.org/A5013582768",
+        "https://openalex.org/A5051184115"
+      ],
+      "authorOrcids": [
+        "0000-0002-3805-9257",
+        "0000-0003-1750-1576",
+        "0000-0002-7662-9468",
+        "0000-0001-8059-6577",
+        "0000-0002-1462-1882",
+        "0000-0001-9193-9002",
+        "0000-0002-4407-594X",
+        "0000-0002-9714-9324"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-7662-9468",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1029/2025tc009057",
       "title": "Raising the Roof of the World: Intra‐Crustal Asian Mantle Supports the Himalayan‐Tibetan Orogen",
       "authors": "Pietro Sternai; Simone Pilia; Siavash Ghelichkhan; Pierre Bouilhol; Armel Menant; D. Rhodri Davies; Léa Ostorero; Bram Vaes; Rosario Esposito; Eduardo Garzanti; Sierd A.P.L. Cloetingh; Taras Gerya",
@@ -6406,76 +6478,6 @@
         "0000-0002-8638-9322",
         "0000-0001-9472-7881",
         "0000-0002-1062-2722"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1016/j.epsl.2025.119467",
-      "title": "Ghost plumes hidden beneath Earth’s continents",
-      "authors": "Simone Pilia; Giampiero Iaffaldano; D. Rhodri Davies; M. Ismaiel; Paolo A. Sossi; Scott Andrew Whattam; Dapeng Zhao; Hu Ha",
-      "journal": "Earth and Planetary Science Letters",
-      "publisher": "Elsevier BV",
-      "year": 2025,
-      "cited": 8,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 8,
-      "institutions": [
-        "King Fahd University of Petroleum and Minerals",
-        "University of Parma",
-        "Australian National University",
-        "Indian Institute of Science Education and Research Pune",
-        "ETH Zurich",
-        "Institute of Geochemistry and Petrology",
-        "Tohoku University",
-        "Zhejiang University of Water Resource and Electric Power"
-      ],
-      "countries": [
-        "SA",
-        "IT",
-        "AU",
-        "IN",
-        "CH",
-        "JP",
-        "CN"
-      ],
-      "rors": [
-        "03yez3163",
-        "02k7wn190",
-        "019wvm592",
-        "028qa3n13",
-        "05a28rw58",
-        "057rvn534",
-        "01dq60k83",
-        "04dg5b632"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5089149869",
-        "https://openalex.org/A5053428736",
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5073443073",
-        "https://openalex.org/A5065413322",
-        "https://openalex.org/A5011750653",
-        "https://openalex.org/A5013582768",
-        "https://openalex.org/A5051184115"
-      ],
-      "authorOrcids": [
-        "0000-0002-3805-9257",
-        "0000-0003-1750-1576",
-        "0000-0002-7662-9468",
-        "0000-0001-8059-6577",
-        "0000-0002-1462-1882",
-        "0000-0001-9193-9002",
-        "0000-0002-4407-594X",
-        "0000-0002-9714-9324"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -7565,6 +7567,7 @@
         "https://openalex.org/A5100414223",
         "https://openalex.org/A5032464117",
         "https://openalex.org/A5063795612",
+        "https://openalex.org/A5128934412",
         "https://openalex.org/A5113310863",
         "https://openalex.org/A5007683879",
         "https://openalex.org/A5076860652"
@@ -7574,8 +7577,7 @@
         "0000-0001-7106-0789",
         "0000-0002-7743-7812",
         "0000-0002-4159-5755",
-        "0000-0002-2083-5895",
-        "0000-0002-6824-3610"
+        "0000-0002-2083-5895"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -8020,6 +8022,48 @@
       ]
     },
     {
+      "doi": "10.1016/j.rse.2024.114063",
+      "title": "Co-seismic and post-seismic deformation associated with the 2018 Lombok, Indonesia, earthquake sequence, inferred from InSAR and seismic data analysis",
+      "authors": "Siyuan Zhao; S. McClusky; Phil R. Cummins; Meghan Samantha Miller",
+      "journal": "Remote Sensing of Environment",
+      "publisher": "Elsevier BV",
+      "year": 2024,
+      "cited": 13,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Synthetic Aperture Radar (SAR) Applications and Techniques; Earthquake and Disaster Impact Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5034691420",
+        "https://openalex.org/A5089444562",
+        "https://openalex.org/A5004005816",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0002-4232-6514",
+        "0000-0003-4040-925X",
+        "0000-0001-8826-3021",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1785/0220240322",
       "title": "The South Island Seismology at the Speed of Light Experiment (SISSLE): Distributed Acoustic Sensing Across and Along the Alpine Fault, South Westland, New Zealand",
       "authors": "Meghan Samantha Miller; John Townend; Voon Hui Lai",
@@ -8055,48 +8099,6 @@
         "0000-0001-5494-2296",
         "0000-0002-7017-620X",
         "0000-0002-0738-0187"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1016/j.rse.2024.114063",
-      "title": "Co-seismic and post-seismic deformation associated with the 2018 Lombok, Indonesia, earthquake sequence, inferred from InSAR and seismic data analysis",
-      "authors": "Siyuan Zhao; S. McClusky; Phil R. Cummins; Meghan Samantha Miller",
-      "journal": "Remote Sensing of Environment",
-      "publisher": "Elsevier BV",
-      "year": 2024,
-      "cited": 13,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Synthetic Aperture Radar (SAR) Applications and Techniques; Earthquake and Disaster Impact Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5034691420",
-        "https://openalex.org/A5089444562",
-        "https://openalex.org/A5004005816",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0002-4232-6514",
-        "0000-0003-4040-925X",
-        "0000-0001-8826-3021",
-        "0000-0001-5494-2296"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -8507,7 +8509,7 @@
       "journal": "Geoscientific model development",
       "publisher": "Copernicus Publications",
       "year": 2024,
-      "cited": 20,
+      "cited": 21,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
@@ -8782,6 +8784,53 @@
       ]
     },
     {
+      "doi": "10.1080/08123985.2023.2291482",
+      "title": "Electrical structure and crustal architecture of the southern Mount Isa Province",
+      "authors": "Janelle Kerr; D. D. Brown; Karen Connors; Graham Heinson",
+      "journal": "Exploration Geophysics",
+      "publisher": "Taylor & Francis",
+      "year": 2024,
+      "cited": 7,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Geological Survey of Queensland",
+        "The University of Queensland",
+        "Sustainable Minerals Institute",
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "058fs3b12",
+        "00rqy9422",
+        "00bkez241",
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5037878556",
+        "https://openalex.org/A5113266193",
+        "https://openalex.org/A5074184169",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0002-4624-2780",
+        "0000-0002-9264-6129",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00rqy9422"
+      ]
+    },
+    {
       "doi": "10.1109/tgrs.2024.3510400",
       "title": "Gravity Data Inversion by a Faulted 2-D Horizontal Block of Arbitrary Thickness With Application to Crustal Imaging",
       "authors": "Salah A. Mehanee; Graham Heinson",
@@ -8953,53 +9002,6 @@
       "verifiedBy": [
         "orcid:0000-0001-7106-0789",
         "partner-ror:01nfmeh72"
-      ]
-    },
-    {
-      "doi": "10.1080/08123985.2023.2291482",
-      "title": "Electrical structure and crustal architecture of the southern Mount Isa Province",
-      "authors": "Janelle Kerr; D. D. Brown; Karen Connors; Graham Heinson",
-      "journal": "Exploration Geophysics",
-      "publisher": "Taylor & Francis",
-      "year": 2024,
-      "cited": 7,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Geological Survey of Queensland",
-        "The University of Queensland",
-        "Sustainable Minerals Institute",
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "058fs3b12",
-        "00rqy9422",
-        "00bkez241",
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5037878556",
-        "https://openalex.org/A5113266193",
-        "https://openalex.org/A5074184169",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0002-4624-2780",
-        "0000-0002-9264-6129",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00rqy9422"
       ]
     },
     {
@@ -9918,47 +9920,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.gr.2023.12.012",
-      "title": "Multiscale resistivity mapping from an intracontinental hydrothermal mineral system, Adelaide Rift Complex, Australia",
-      "authors": "Ben Kay; Graham Heinson; Goran Boren",
-      "journal": "Gondwana Research",
-      "publisher": "Elsevier BV",
-      "year": 2023,
-      "cited": 8,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geochemistry and Geologic Mapping; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5075856575",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5064597896"
-      ],
-      "authorOrcids": [
-        "0000-0002-9738-7277",
-        "0000-0001-7106-0789",
-        "0000-0002-7743-7812"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-9738-7277",
-        "partner-ror:00892tw58",
-        "orcid:0000-0001-7106-0789"
-      ]
-    },
-    {
       "doi": "10.1038/s41598-023-32403-z",
       "title": "Magnetotelluric support for edge-driven convection and shear-driven upwelling in the Newer Volcanics Province",
       "authors": "S. Jennings; Graham Heinson; Derrick P. Hasterok; Ben Kay",
@@ -9991,6 +9952,47 @@
         "0000-0001-7106-0789",
         "0000-0002-8257-7975",
         "0000-0002-9738-7277"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-9738-7277",
+        "partner-ror:00892tw58",
+        "orcid:0000-0001-7106-0789"
+      ]
+    },
+    {
+      "doi": "10.1016/j.gr.2023.12.012",
+      "title": "Multiscale resistivity mapping from an intracontinental hydrothermal mineral system, Adelaide Rift Complex, Australia",
+      "authors": "Ben Kay; Graham Heinson; Goran Boren",
+      "journal": "Gondwana Research",
+      "publisher": "Elsevier BV",
+      "year": 2023,
+      "cited": 8,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geochemistry and Geologic Mapping; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5075856575",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5064597896"
+      ],
+      "authorOrcids": [
+        "0000-0002-9738-7277",
+        "0000-0001-7106-0789",
+        "0000-0002-7743-7812"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -10520,50 +10522,6 @@
       ]
     },
     {
-      "doi": "10.1029/2022jb024810",
-      "title": "New Insights Into Crustal Deformation of the Indonesia–Australia–New Guinea Collision Zone From a Broad‐Scale Kinematic Model",
-      "authors": "Siyuan Zhao; S. McClusky; Phil R. Cummins; Meghan Samantha Miller; Hendro Nugroho",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publisher": "Wiley",
-      "year": 2023,
-      "cited": 20,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5034691420",
-        "https://openalex.org/A5089444562",
-        "https://openalex.org/A5004005816",
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5103234176"
-      ],
-      "authorOrcids": [
-        "0000-0002-4232-6514",
-        "0000-0003-4040-925X",
-        "0000-0001-8826-3021",
-        "0000-0001-5494-2296",
-        "0000-0002-2036-6283"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1785/0220220323",
       "title": "Southwest Australia Seismic Network (SWAN): Recording Earthquakes in Australia’s Most Active Seismic Zone",
       "authors": "Meghan Samantha Miller; Robert Pickle; Ruth Murdie; Huaiyu Yuan; Trevor I. Allen; Klaus Gessner; Brian L. N. Kennett; Justin Whitney",
@@ -10610,6 +10568,50 @@
         "0000-0003-3420-547X",
         "0000-0002-6591-9777",
         "0000-0003-2206-5350"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1029/2022jb024810",
+      "title": "New Insights Into Crustal Deformation of the Indonesia–Australia–New Guinea Collision Zone From a Broad‐Scale Kinematic Model",
+      "authors": "Siyuan Zhao; S. McClusky; Phil R. Cummins; Meghan Samantha Miller; Hendro Nugroho",
+      "journal": "Journal of Geophysical Research Solid Earth",
+      "publisher": "Wiley",
+      "year": 2023,
+      "cited": 20,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5034691420",
+        "https://openalex.org/A5089444562",
+        "https://openalex.org/A5004005816",
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5103234176"
+      ],
+      "authorOrcids": [
+        "0000-0002-4232-6514",
+        "0000-0003-4040-925X",
+        "0000-0001-8826-3021",
+        "0000-0001-5494-2296",
+        "0000-0002-2036-6283"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -12133,6 +12135,71 @@
       ]
     },
     {
+      "doi": "10.1029/2021jb022930",
+      "title": "SASSY21: A 3‐D Seismic Structural Model of the Lithosphere and Underlying Mantle Beneath Southeast Asia From Multi‐Scale Adjoint Waveform Tomography",
+      "authors": "Deborah Wehner; Nienke Blom; Nicholas Rawlinson; Daryono Daryono; Christian Boehm; Meghan Samantha Miller; Pepen Supendi; Sri Widiyantoro",
+      "journal": "Journal of Geophysical Research Solid Earth",
+      "publisher": "Wiley",
+      "year": 2022,
+      "cited": 53,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "University of Cambridge",
+        "Meteorological, Climatological, And Geophysical Agency",
+        "ETH Zurich",
+        "Institute of Geophysics",
+        "Australian National University",
+        "Bandung Institute of Technology",
+        "Maranatha Christian University"
+      ],
+      "countries": [
+        "GB",
+        "ID",
+        "CH",
+        "AU"
+      ],
+      "rors": [
+        "013meh722",
+        "043xhrz72",
+        "05a28rw58",
+        "02xcy2g83",
+        "019wvm592",
+        "00apj8t60",
+        "05pd2ed85"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5063895141",
+        "https://openalex.org/A5046071504",
+        "https://openalex.org/A5075778736",
+        "https://openalex.org/A5045040419",
+        "https://openalex.org/A5018436376",
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5010123383",
+        "https://openalex.org/A5071454623"
+      ],
+      "authorOrcids": [
+        "0000-0001-9528-7304",
+        "0000-0001-8850-4358",
+        "0000-0002-6977-291X",
+        "0000-0002-7215-8005",
+        "0000-0003-1325-6884",
+        "0000-0001-5494-2296",
+        "0000-0002-9784-9865",
+        "0000-0002-8941-7173"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1785/0320210041",
       "title": "A Detailed Earthquake Catalog for Banda Arc–Australian Plate Collision Zone Using Machine-Learning Phase Picker and an Automated Workflow",
       "authors": "Chengxin Jiang; Ping Zhang; Malcolm C. A. White; Robert Pickle; Meghan Samantha Miller",
@@ -12233,71 +12300,6 @@
         "0000-0001-5494-2296",
         "0000-0002-9784-9865",
         "0000-0003-3820-831X",
-        "0000-0002-8941-7173"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1029/2021jb022930",
-      "title": "SASSY21: A 3‐D Seismic Structural Model of the Lithosphere and Underlying Mantle Beneath Southeast Asia From Multi‐Scale Adjoint Waveform Tomography",
-      "authors": "Deborah Wehner; Nienke Blom; Nicholas Rawlinson; Daryono Daryono; Christian Boehm; Meghan Samantha Miller; Pepen Supendi; Sri Widiyantoro",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publisher": "Wiley",
-      "year": 2022,
-      "cited": 53,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 8,
-      "institutions": [
-        "University of Cambridge",
-        "Meteorological, Climatological, And Geophysical Agency",
-        "ETH Zurich",
-        "Institute of Geophysics",
-        "Australian National University",
-        "Bandung Institute of Technology",
-        "Maranatha Christian University"
-      ],
-      "countries": [
-        "GB",
-        "ID",
-        "CH",
-        "AU"
-      ],
-      "rors": [
-        "013meh722",
-        "043xhrz72",
-        "05a28rw58",
-        "02xcy2g83",
-        "019wvm592",
-        "00apj8t60",
-        "05pd2ed85"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5063895141",
-        "https://openalex.org/A5046071504",
-        "https://openalex.org/A5075778736",
-        "https://openalex.org/A5045040419",
-        "https://openalex.org/A5018436376",
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5010123383",
-        "https://openalex.org/A5071454623"
-      ],
-      "authorOrcids": [
-        "0000-0001-9528-7304",
-        "0000-0001-8850-4358",
-        "0000-0002-6977-291X",
-        "0000-0002-7215-8005",
-        "0000-0003-1325-6884",
-        "0000-0001-5494-2296",
-        "0000-0002-9784-9865",
         "0000-0002-8941-7173"
       ],
       "attribution": "candidate-strong",
@@ -12740,6 +12742,68 @@
       ]
     },
     {
+      "doi": "10.1029/2022jb024494",
+      "title": "The Effect of a Weak Asthenospheric Layer on Surface Kinematics, Subduction Dynamics and Slab Morphology in the Lower Mantle",
+      "authors": "Nestor G. Cerpa; Karin Sigloch; Fanny Garel; Arnauld Heuret; D. Rhodri Davies; Mitchell G. Mihalynuk",
+      "journal": "Journal of Geophysical Research Solid Earth",
+      "publisher": "Wiley",
+      "year": 2022,
+      "cited": 23,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Géosciences Montpellier",
+        "Université Côte d'Azur",
+        "Observatoire de la Côte d’Azur",
+        "Géoazur",
+        "Institut de Recherche pour le Développement",
+        "University of French Guiana",
+        "Australian National University"
+      ],
+      "countries": [
+        "FR",
+        "GF",
+        "AU"
+      ],
+      "rors": [
+        "02feahw73",
+        "024gts110",
+        "019tgvf94",
+        "039fj2469",
+        "05xtktk35",
+        "05q3vnk25",
+        "00nb39k71",
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5065020467",
+        "https://openalex.org/A5002235823",
+        "https://openalex.org/A5043686501",
+        "https://openalex.org/A5064412506",
+        "https://openalex.org/A5072460934",
+        "https://openalex.org/A5050140403"
+      ],
+      "authorOrcids": [
+        "0000-0003-0112-0138",
+        "0000-0002-9876-4628",
+        "0000-0001-5727-2531",
+        "0000-0003-0186-5260",
+        "0000-0002-7662-9468",
+        "0000-0001-7590-4715"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-7662-9468",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1029/2022gc010597",
       "title": "How Slab Age and Width Combine to Dictate the Dynamics and Evolution of Subduction Systems: A 3‐D Spherical Study",
       "authors": "Fangqin Chen; D. Rhodri Davies; Saskia D. B. Goes; Lior Suchoy; Stephan C. Kramer",
@@ -12875,68 +12939,6 @@
       ]
     },
     {
-      "doi": "10.1029/2022jb024494",
-      "title": "The Effect of a Weak Asthenospheric Layer on Surface Kinematics, Subduction Dynamics and Slab Morphology in the Lower Mantle",
-      "authors": "Nestor G. Cerpa; Karin Sigloch; Fanny Garel; Arnauld Heuret; D. Rhodri Davies; Mitchell G. Mihalynuk",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publisher": "Wiley",
-      "year": 2022,
-      "cited": 23,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "Centre National de la Recherche Scientifique",
-        "Géosciences Montpellier",
-        "Université Côte d'Azur",
-        "Observatoire de la Côte d’Azur",
-        "Géoazur",
-        "Institut de Recherche pour le Développement",
-        "University of French Guiana",
-        "Australian National University"
-      ],
-      "countries": [
-        "FR",
-        "GF",
-        "AU"
-      ],
-      "rors": [
-        "02feahw73",
-        "024gts110",
-        "019tgvf94",
-        "039fj2469",
-        "05xtktk35",
-        "05q3vnk25",
-        "00nb39k71",
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5065020467",
-        "https://openalex.org/A5002235823",
-        "https://openalex.org/A5043686501",
-        "https://openalex.org/A5064412506",
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5050140403"
-      ],
-      "authorOrcids": [
-        "0000-0003-0112-0138",
-        "0000-0002-9876-4628",
-        "0000-0001-5727-2531",
-        "0000-0003-0186-5260",
-        "0000-0002-7662-9468",
-        "0000-0001-7590-4715"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.3389/feart.2022.852742",
       "title": "How Aseismic Ridges Modify the Dynamics of Free Subduction: A 3-D Numerical Investigation",
       "authors": "Lior Suchoy; Saskia D. B. Goes; Fangqin Chen; D. Rhodri Davies",
@@ -12974,53 +12976,6 @@
         "0000-0002-2231-2553",
         "0000-0002-2520-7580",
         "0000-0002-7662-9468"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1029/2022gc010757",
-      "title": "Comparing the Dynamics of Free Subduction in Cartesian and Spherical Domains",
-      "authors": "Fangqin Chen; D. Rhodri Davies; Saskia D. B. Goes; Lior Suchoy; Stephan C. Kramer",
-      "journal": "Geochemistry Geophysics Geosystems",
-      "publisher": "Wiley",
-      "year": 2022,
-      "cited": 4,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University",
-        "Imperial College London"
-      ],
-      "countries": [
-        "AU",
-        "GB"
-      ],
-      "rors": [
-        "019wvm592",
-        "041kmwe10"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5003976466",
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5016684626",
-        "https://openalex.org/A5037327505",
-        "https://openalex.org/A5075797728"
-      ],
-      "authorOrcids": [
-        "0000-0002-2520-7580",
-        "0000-0002-7662-9468",
-        "0000-0002-2231-2553",
-        "0000-0003-2895-9005",
-        "0000-0002-9193-5092"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -13086,6 +13041,53 @@
         "0000-0002-4370-7298",
         "0000-0002-5825-3962",
         "0000-0002-6977-291X"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-7662-9468",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1029/2022gc010757",
+      "title": "Comparing the Dynamics of Free Subduction in Cartesian and Spherical Domains",
+      "authors": "Fangqin Chen; D. Rhodri Davies; Saskia D. B. Goes; Lior Suchoy; Stephan C. Kramer",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2022,
+      "cited": 4,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Australian National University",
+        "Imperial College London"
+      ],
+      "countries": [
+        "AU",
+        "GB"
+      ],
+      "rors": [
+        "019wvm592",
+        "041kmwe10"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5003976466",
+        "https://openalex.org/A5072460934",
+        "https://openalex.org/A5016684626",
+        "https://openalex.org/A5037327505",
+        "https://openalex.org/A5075797728"
+      ],
+      "authorOrcids": [
+        "0000-0002-2520-7580",
+        "0000-0002-7662-9468",
+        "0000-0002-2231-2553",
+        "0000-0003-2895-9005",
+        "0000-0002-9193-5092"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -13873,49 +13875,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.epsl.2021.116768",
-      "title": "Small-scale heterogeneity in the lowermost mantle beneath Alaska and northern Pacific revealed from shear-wave triplications",
-      "authors": "Yuwei Li; Meghan Samantha Miller; ‪Hrvoje Tkalčić; Malcolm Sambridge",
-      "journal": "Earth and Planetary Science Letters",
-      "publisher": "Elsevier BV",
-      "year": 2021,
-      "cited": 10,
-      "type": "article",
-      "isOA": "No",
-      "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5054972099",
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5049393692",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0003-1551-9190",
-        "0000-0001-5494-2296",
-        "0000-0001-7072-490X",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592",
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
       "doi": "10.1029/2020jb021557",
       "title": "Lowermost Mantle Shear‐Velocity Structure From Hierarchical Trans‐Dimensional Bayesian Tomography",
       "authors": "Sima Mousavi; ‪Hrvoje Tkalčić; Rhys Hawkins; Malcolm Sambridge",
@@ -13958,6 +13917,49 @@
       "verifiedBy": [
         "orcid:0000-0003-2858-3175",
         "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1016/j.epsl.2021.116768",
+      "title": "Small-scale heterogeneity in the lowermost mantle beneath Alaska and northern Pacific revealed from shear-wave triplications",
+      "authors": "Yuwei Li; Meghan Samantha Miller; ‪Hrvoje Tkalčić; Malcolm Sambridge",
+      "journal": "Earth and Planetary Science Letters",
+      "publisher": "Elsevier BV",
+      "year": 2021,
+      "cited": 10,
+      "type": "article",
+      "isOA": "No",
+      "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5054972099",
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5049393692",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0003-1551-9190",
+        "0000-0001-5494-2296",
+        "0000-0001-7072-490X",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592",
+        "orcid:0000-0001-5494-2296"
       ]
     },
     {
@@ -14092,7 +14094,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2021,
-      "cited": 19,
+      "cited": 20,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismic Waves and Analysis; Geological and Geophysical Studies",
@@ -14131,6 +14133,61 @@
         "0000-0002-2361-8482",
         "0000-0001-8189-4699",
         "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1130/g48246.1",
+      "title": "Inherited lithospheric structures control arc-continent collisional heterogeneity",
+      "authors": "Meghan Samantha Miller; Ping Zhang; Maxwell Philip Dahlquist; A. Joshua West; T. W. Becker; Cooper W. Harris",
+      "journal": "Geology",
+      "publisher": "Geological Society of America",
+      "year": 2021,
+      "cited": 18,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Australian National University",
+        "Sewanee: The University of the South",
+        "University of Southern California",
+        "University of Texas Institute for Geophysics",
+        "The University of Texas at Austin"
+      ],
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "rors": [
+        "019wvm592",
+        "05r5k8873",
+        "03taz7m60",
+        "00fj73d18",
+        "00hj54h04"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5100405842",
+        "https://openalex.org/A5029215542",
+        "https://openalex.org/A5019240865",
+        "https://openalex.org/A5037573161",
+        "https://openalex.org/A5084061780"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296",
+        "0000-0003-1425-3925",
+        "0000-0003-1445-6407",
+        "0000-0001-6909-1471",
+        "0000-0002-5656-4564",
+        "0000-0002-9603-0014"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -14225,61 +14282,6 @@
         "0000-0002-5656-4564",
         "0000-0002-3003-8670",
         "0000-0001-5494-2296"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1130/g48246.1",
-      "title": "Inherited lithospheric structures control arc-continent collisional heterogeneity",
-      "authors": "Meghan Samantha Miller; Ping Zhang; Maxwell Philip Dahlquist; A. Joshua West; T. W. Becker; Cooper W. Harris",
-      "journal": "Geology",
-      "publisher": "Geological Society of America",
-      "year": 2021,
-      "cited": 18,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "Australian National University",
-        "Sewanee: The University of the South",
-        "University of Southern California",
-        "University of Texas Institute for Geophysics",
-        "The University of Texas at Austin"
-      ],
-      "countries": [
-        "AU",
-        "US"
-      ],
-      "rors": [
-        "019wvm592",
-        "05r5k8873",
-        "03taz7m60",
-        "00fj73d18",
-        "00hj54h04"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5100405842",
-        "https://openalex.org/A5029215542",
-        "https://openalex.org/A5019240865",
-        "https://openalex.org/A5037573161",
-        "https://openalex.org/A5084061780"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296",
-        "0000-0003-1425-3925",
-        "0000-0003-1445-6407",
-        "0000-0001-6909-1471",
-        "0000-0002-5656-4564",
-        "0000-0002-9603-0014"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -15598,7 +15600,7 @@
       "journal": "Science",
       "publisher": "American Association for the Advancement of Science",
       "year": 2020,
-      "cited": 437,
+      "cited": 438,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Noise Effects and Management; Seismology and Earthquake Studies",
@@ -16062,6 +16064,58 @@
       ]
     },
     {
+      "doi": "10.1029/2019jb018854",
+      "title": "Subducted Lithospheric Boundary Tomographically Imaged Beneath Arc‐Continent Collision in Eastern Indonesia",
+      "authors": "Cooper W. Harris; Meghan Samantha Miller; Pepen Supendi; Sri Widiyantoro",
+      "journal": "Journal of Geophysical Research Solid Earth",
+      "publisher": "Wiley",
+      "year": 2020,
+      "cited": 21,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "University of Southern California",
+        "Australian National University",
+        "Meteorological, Climatological, And Geophysical Agency",
+        "Bandung Institute of Technology",
+        "Maranatha Christian University"
+      ],
+      "countries": [
+        "US",
+        "AU",
+        "ID"
+      ],
+      "rors": [
+        "03taz7m60",
+        "019wvm592",
+        "043xhrz72",
+        "00apj8t60",
+        "05pd2ed85"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5084061780",
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5010123383",
+        "https://openalex.org/A5071454623"
+      ],
+      "authorOrcids": [
+        "0000-0002-9603-0014",
+        "0000-0001-5494-2296",
+        "0000-0002-9784-9865",
+        "0000-0002-8941-7173"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1130/b35665.1",
       "title": "Oligocene-Neogene lithospheric-scale reactivation of Mesozoic terrane accretionary structures in the Alaska Range suture zone, southern Alaska, USA",
       "authors": "Trevor S. Waldien; Sarah M. Roeske; Jeffrey A. Benowitz; Evan Twelker; Meghan Samantha Miller",
@@ -16103,6 +16157,42 @@
         "0000-0001-5753-161X",
         "0000-0002-0511-5865",
         "0000-0003-2294-9172",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1126/science.abc3134",
+      "title": "Mapping Earth's deepest secrets",
+      "authors": "Meghan Samantha Miller",
+      "journal": "Science",
+      "publisher": "American Association for the Advancement of Science",
+      "year": 2020,
+      "cited": 4,
+      "type": "editorial",
+      "isOA": "No",
+      "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
         "0000-0001-5494-2296"
       ],
       "attribution": "candidate-strong",
@@ -16200,94 +16290,6 @@
         "0000-0001-5494-2296",
         "0000-0002-8756-2457",
         "0000-0003-3420-547X"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1029/2019jb018854",
-      "title": "Subducted Lithospheric Boundary Tomographically Imaged Beneath Arc‐Continent Collision in Eastern Indonesia",
-      "authors": "Cooper W. Harris; Meghan Samantha Miller; Pepen Supendi; Sri Widiyantoro",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publisher": "Wiley",
-      "year": 2020,
-      "cited": 21,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "University of Southern California",
-        "Australian National University",
-        "Meteorological, Climatological, And Geophysical Agency",
-        "Bandung Institute of Technology",
-        "Maranatha Christian University"
-      ],
-      "countries": [
-        "US",
-        "AU",
-        "ID"
-      ],
-      "rors": [
-        "03taz7m60",
-        "019wvm592",
-        "043xhrz72",
-        "00apj8t60",
-        "05pd2ed85"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5084061780",
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5010123383",
-        "https://openalex.org/A5071454623"
-      ],
-      "authorOrcids": [
-        "0000-0002-9603-0014",
-        "0000-0001-5494-2296",
-        "0000-0002-9784-9865",
-        "0000-0002-8941-7173"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1126/science.abc3134",
-      "title": "Mapping Earth's deepest secrets",
-      "authors": "Meghan Samantha Miller",
-      "journal": "Science",
-      "publisher": "American Association for the Advancement of Science",
-      "year": 2020,
-      "cited": 4,
-      "type": "editorial",
-      "isOA": "No",
-      "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -18659,6 +18661,44 @@
       ]
     },
     {
+      "doi": "10.1093/gji/ggy303",
+      "title": "Optimal regularization for a class of linear inverse problem",
+      "authors": "Andrew P. Valentine; Malcolm Sambridge",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2018,
+      "cited": 31,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Numerical methods in inverse problems; Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5030571261",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0001-6134-9351",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1175/jcli-d-17-0679.1",
       "title": "Multitechnique Assessment of the Interannual to Multidecadal Variability in Steric Sea Levels: A Comparative Analysis of Climate Mode Fingerprints",
       "authors": "Julia Pfeffer; Paul Tregoning; Anthony Purcell; Malcolm Sambridge",
@@ -18701,35 +18741,46 @@
       ]
     },
     {
-      "doi": "10.1093/gji/ggy303",
-      "title": "Optimal regularization for a class of linear inverse problem",
-      "authors": "Andrew P. Valentine; Malcolm Sambridge",
-      "journal": "Geophysical Journal International",
-      "publisher": "Oxford University Press",
+      "doi": "10.5194/tc-12-3187-2018",
+      "title": "A statistical fracture model for Antarctic ice shelves and glaciers",
+      "authors": "Veronika Emetc; Paul Tregoning; Mathieu Morlighem; Chris Borstad; Malcolm Sambridge",
+      "journal": "The Cryosphere",
+      "publisher": "Copernicus Publications",
       "year": 2018,
-      "cited": 31,
+      "cited": 17,
       "type": "article",
       "isOA": "Yes",
-      "subject": "Numerical methods in inverse problems; Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods",
+      "subject": "Cryospheric studies and observations; Arctic and Antarctic ice dynamics; Polar Research and Ecology",
       "sources": [
         "OpenAlex (verified)"
       ],
-      "authorCount": 2,
+      "authorCount": 5,
       "institutions": [
-        "Australian National University"
+        "Australian National University",
+        "University of California, Irvine",
+        "University Centre in Svalbard"
       ],
       "countries": [
-        "AU"
+        "AU",
+        "US",
+        "SJ"
       ],
       "rors": [
-        "019wvm592"
+        "019wvm592",
+        "04gyf1771",
+        "03cyjf656"
       ],
       "authorIds": [
-        "https://openalex.org/A5030571261",
+        "https://openalex.org/A5070810071",
+        "https://openalex.org/A5004776578",
+        "https://openalex.org/A5091477268",
+        "https://openalex.org/A5074792392",
         "https://openalex.org/A5026543595"
       ],
       "authorOrcids": [
-        "0000-0001-6134-9351",
+        "0000-0001-7192-5391",
+        "0000-0001-5219-1310",
+        "0000-0001-6992-1770",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -18786,55 +18837,6 @@
         "0000-0003-2858-3175",
         "0000-0003-4534-4977",
         "0000-0003-2415-0508"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.5194/tc-12-3187-2018",
-      "title": "A statistical fracture model for Antarctic ice shelves and glaciers",
-      "authors": "Veronika Emetc; Paul Tregoning; Mathieu Morlighem; Chris Borstad; Malcolm Sambridge",
-      "journal": "The Cryosphere",
-      "publisher": "Copernicus Publications",
-      "year": 2018,
-      "cited": 17,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Cryospheric studies and observations; Arctic and Antarctic ice dynamics; Polar Research and Ecology",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University",
-        "University of California, Irvine",
-        "University Centre in Svalbard"
-      ],
-      "countries": [
-        "AU",
-        "US",
-        "SJ"
-      ],
-      "rors": [
-        "019wvm592",
-        "04gyf1771",
-        "03cyjf656"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5070810071",
-        "https://openalex.org/A5004776578",
-        "https://openalex.org/A5091477268",
-        "https://openalex.org/A5074792392",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0001-7192-5391",
-        "0000-0001-5219-1310",
-        "0000-0001-6992-1770",
-        "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -18947,6 +18949,46 @@
       ]
     },
     {
+      "doi": "10.1785/0220180222",
+      "title": "Mapping the Alaskan Moho",
+      "authors": "Meghan Samantha Miller; Louis N. Moresi",
+      "journal": "Seismological Research Letters",
+      "publisher": "Seismological Society of America",
+      "year": 2018,
+      "cited": 45,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University",
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592",
+        "01ej9dk98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5027423843"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296",
+        "0000-0003-3685-174X"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1029/2018gc007603",
       "title": "Tomographic Imaging of Slab Segmentation and Deformation in the Greater Antilles",
       "authors": "Cooper W. Harris; Meghan Samantha Miller; Robert W. Porritt",
@@ -18986,46 +19028,6 @@
         "0000-0002-9603-0014",
         "0000-0001-5494-2296",
         "0000-0001-6593-0776"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1785/0220180222",
-      "title": "Mapping the Alaskan Moho",
-      "authors": "Meghan Samantha Miller; Louis N. Moresi",
-      "journal": "Seismological Research Letters",
-      "publisher": "Seismological Society of America",
-      "year": 2018,
-      "cited": 45,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Australian National University",
-        "The University of Melbourne"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592",
-        "01ej9dk98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5027423843"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296",
-        "0000-0003-3685-174X"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -19241,49 +19243,44 @@
       ]
     },
     {
-      "doi": "10.1016/j.epsl.2018.08.058",
-      "title": "When do mantle plumes destroy diamonds?",
-      "authors": "Richard E. Ernst; D. Rhodri Davies; Simon M. Jowitt; I. H. Campbell",
+      "doi": "10.1016/j.epsl.2018.11.008",
+      "title": "Tungsten isotopes in mantle plumes: Heads it's positive, tails it's negative",
+      "authors": "T. D. Jones; D. Rhodri Davies; Paolo A. Sossi",
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2018,
-      "cited": 37,
+      "cited": 45,
       "type": "article",
       "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geological and Geophysical Studies",
+      "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Astro and Planetary Science",
       "sources": [
         "OpenAlex (verified)"
       ],
-      "authorCount": 4,
+      "authorCount": 3,
       "institutions": [
-        "National Research Tomsk State University",
-        "Carleton University",
+        "Carnegie Institution for Science",
         "Australian National University",
-        "University of Nevada, Las Vegas"
+        "Institut de physique du globe de Paris"
       ],
       "countries": [
-        "RU",
-        "CA",
+        "US",
         "AU",
-        "US"
+        "FR"
       ],
       "rors": [
-        "02he2nc27",
-        "02qtvee93",
+        "04jr01610",
         "019wvm592",
-        "0406gha72"
+        "004gzqz66"
       ],
       "authorIds": [
-        "https://openalex.org/A5086795464",
+        "https://openalex.org/A5036103110",
         "https://openalex.org/A5072460934",
-        "https://openalex.org/A5062120465",
-        "https://openalex.org/A5005758630"
+        "https://openalex.org/A5065413322"
       ],
       "authorOrcids": [
-        "0000-0001-9474-0314",
+        "0000-0002-6824-3610",
         "0000-0002-7662-9468",
-        "0000-0003-0989-7910",
-        "0000-0001-8578-0154"
+        "0000-0002-1462-1882"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -19338,44 +19335,49 @@
       ]
     },
     {
-      "doi": "10.1016/j.epsl.2018.11.008",
-      "title": "Tungsten isotopes in mantle plumes: Heads it's positive, tails it's negative",
-      "authors": "T. D. Jones; D. Rhodri Davies; Paolo A. Sossi",
+      "doi": "10.1016/j.epsl.2018.08.058",
+      "title": "When do mantle plumes destroy diamonds?",
+      "authors": "Richard E. Ernst; D. Rhodri Davies; Simon M. Jowitt; I. H. Campbell",
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2018,
-      "cited": 45,
+      "cited": 37,
       "type": "article",
       "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Astro and Planetary Science",
+      "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geological and Geophysical Studies",
       "sources": [
         "OpenAlex (verified)"
       ],
-      "authorCount": 3,
+      "authorCount": 4,
       "institutions": [
-        "Carnegie Institution for Science",
+        "National Research Tomsk State University",
+        "Carleton University",
         "Australian National University",
-        "Institut de physique du globe de Paris"
+        "University of Nevada, Las Vegas"
       ],
       "countries": [
-        "US",
+        "RU",
+        "CA",
         "AU",
-        "FR"
+        "US"
       ],
       "rors": [
-        "04jr01610",
+        "02he2nc27",
+        "02qtvee93",
         "019wvm592",
-        "004gzqz66"
+        "0406gha72"
       ],
       "authorIds": [
-        "https://openalex.org/A5036103110",
+        "https://openalex.org/A5086795464",
         "https://openalex.org/A5072460934",
-        "https://openalex.org/A5065413322"
+        "https://openalex.org/A5062120465",
+        "https://openalex.org/A5005758630"
       ],
       "authorOrcids": [
-        "0000-0002-6824-3610",
+        "0000-0001-9474-0314",
         "0000-0002-7662-9468",
-        "0000-0002-1462-1882"
+        "0000-0003-0989-7910",
+        "0000-0001-8578-0154"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -19638,45 +19640,6 @@
       ]
     },
     {
-      "doi": "10.1071/aseg2018abm3_3g",
-      "title": "Tectonic framework of the southern Mount Isa Province",
-      "authors": "Janelle Simpson; Graham Heinson",
-      "journal": "ASEG Extended Abstracts",
-      "publisher": "Taylor & Francis",
-      "year": 2018,
-      "cited": 3,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Geological Survey of Queensland",
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "058fs3b12",
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5113158718",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1071/aseg2018abp039",
       "title": "Electrical Resistivity Maps of the Australian Lower Crust",
       "authors": "Graham Heinson; Paul Soeffky; Stephan Thiel; Yohannes Lemma Didana; Kate Robertson",
@@ -19715,6 +19678,45 @@
         "0000-0002-8678-412X",
         "0000-0002-9688-9611",
         "0000-0001-7096-4153"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1071/aseg2018abm3_3g",
+      "title": "Tectonic framework of the southern Mount Isa Province",
+      "authors": "Janelle Simpson; Graham Heinson",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2018,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Geological Survey of Queensland",
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "058fs3b12",
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5113158718",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -20976,7 +20978,7 @@
       "publisher": "Elsevier BV",
       "year": 2016,
       "cited": 30,
-      "type": "article",
+      "type": "review",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; High-pressure geophysics and materials",
       "sources": [
@@ -21441,6 +21443,59 @@
       ]
     },
     {
+      "doi": "10.1002/2016gl071351",
+      "title": "Conductivity response to intraplate deformation: Evidence for metamorphic devolatilization and crustal‐scale fluid focusing",
+      "authors": "Stephan Thiel; Paul Soeffky; Lars Krieger; Klaus Regenauer‐Lieb; Jared R Peacock; Graham Heinson",
+      "journal": "Geophysical Research Letters",
+      "publisher": "American Geophysical Union",
+      "year": 2016,
+      "cited": 27,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Geological Survey of South Australia",
+        "The University of Adelaide",
+        "UNSW Sydney",
+        "United States Geological Survey"
+      ],
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "rors": [
+        "0121cjp70",
+        "00892tw58",
+        "03r8z3t63",
+        "035a68863"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5009015433",
+        "https://openalex.org/A5090845969",
+        "https://openalex.org/A5048655511",
+        "https://openalex.org/A5020801795",
+        "https://openalex.org/A5063537632",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0002-8678-412X",
+        "0000-0002-5162-2411",
+        "0000-0002-1832-8245",
+        "0000-0002-2198-5895",
+        "0000-0002-0439-0224",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
       "doi": "10.1093/gji/ggw345",
       "title": "Generalized poroviscoelastic model based on effective Biot theory and its application to borehole guided wave analysis",
       "authors": "Xu Liu; Stewart Alan Greenhalgh; Bing Zhou; Graham Heinson",
@@ -21532,62 +21587,9 @@
       ]
     },
     {
-      "doi": "10.1002/2016gl071351",
-      "title": "Conductivity response to intraplate deformation: Evidence for metamorphic devolatilization and crustal‐scale fluid focusing",
-      "authors": "Stephan Thiel; Paul Soeffky; Lars Krieger; Klaus Regenauer‐Lieb; Jared R Peacock; Graham Heinson",
-      "journal": "Geophysical Research Letters",
-      "publisher": "American Geophysical Union",
-      "year": 2016,
-      "cited": 27,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "Geological Survey of South Australia",
-        "The University of Adelaide",
-        "UNSW Sydney",
-        "United States Geological Survey"
-      ],
-      "countries": [
-        "AU",
-        "US"
-      ],
-      "rors": [
-        "0121cjp70",
-        "00892tw58",
-        "03r8z3t63",
-        "035a68863"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5009015433",
-        "https://openalex.org/A5090845969",
-        "https://openalex.org/A5048655511",
-        "https://openalex.org/A5020801795",
-        "https://openalex.org/A5063537632",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0002-8678-412X",
-        "0000-0002-5162-2411",
-        "0000-0002-1832-8245",
-        "0000-0002-2198-5895",
-        "0000-0002-0439-0224",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1190/geo2016-0187.1",
       "title": "Monitoring shale gas resources in the Cooper Basin using magnetotellurics",
-      "authors": "Nigel Rees; Simon Carter; Graham Heinson; Lars Krieger",
+      "authors": "Nigel Rees; S. Carter; Graham Heinson; Lars Krieger",
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2016,
@@ -21613,46 +21615,7 @@
       ],
       "authorIds": [
         "https://openalex.org/A5060064975",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5048655511"
-      ],
-      "authorOrcids": [
-        "0000-0001-7863-524X",
-        "0000-0001-7106-0789",
-        "0000-0002-1832-8245"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
-      "doi": "10.1190/geo2016-0072.1",
-      "title": "Magnetotelluric monitoring of coal seam gas depressurization",
-      "authors": "Nigel Rees; Graham Heinson; Lars Krieger",
-      "journal": "Geophysics",
-      "publisher": "Society of Exploration Geophysicists",
-      "year": 2016,
-      "cited": 9,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Coal Properties and Utilization; Electrical and Bioimpedance Tomography",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5060064975",
+        "https://openalex.org/A5032464117",
         "https://openalex.org/A5089578866",
         "https://openalex.org/A5048655511"
       ],
@@ -21702,6 +21665,46 @@
         "0000-0002-5902-2007",
         "0000-0001-7106-0789",
         "0000-0002-7419-8545"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1190/geo2016-0072.1",
+      "title": "Magnetotelluric monitoring of coal seam gas depressurization",
+      "authors": "Nigel Rees; Graham Heinson; Lars Krieger",
+      "journal": "Geophysics",
+      "publisher": "Society of Exploration Geophysicists",
+      "year": 2016,
+      "cited": 9,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Coal Properties and Utilization; Electrical and Bioimpedance Tomography",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5060064975",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5048655511"
+      ],
+      "authorOrcids": [
+        "0000-0001-7863-524X",
+        "0000-0001-7106-0789",
+        "0000-0002-1832-8245"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -22174,7 +22177,7 @@
     {
       "doi": "10.1071/aseg2016ab231",
       "title": "Monitoring of unconventional resources using magnetotellurics",
-      "authors": "Nigel Rees; Graham Heinson; Simon Carter; Lars Krieger",
+      "authors": "Nigel Rees; Graham Heinson; S. Carter; Lars Krieger",
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2016,
@@ -22204,6 +22207,7 @@
       "authorIds": [
         "https://openalex.org/A5060064975",
         "https://openalex.org/A5089578866",
+        "https://openalex.org/A5032464117",
         "https://openalex.org/A5048655511"
       ],
       "authorOrcids": [
@@ -22546,6 +22550,51 @@
       ]
     },
     {
+      "doi": "10.1038/nature14903",
+      "title": "Lithospheric controls on magma composition along Earth’s longest continental hotspot track",
+      "authors": "D. Rhodri Davies; Nicholas Rawlinson; Giampiero Iaffaldano; I. H. Campbell",
+      "journal": "Nature",
+      "publisher": "Nature Portfolio",
+      "year": 2015,
+      "cited": 180,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Australian National University",
+        "University of Aberdeen"
+      ],
+      "countries": [
+        "AU",
+        "GB"
+      ],
+      "rors": [
+        "019wvm592",
+        "016476m91"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5072460934",
+        "https://openalex.org/A5075778736",
+        "https://openalex.org/A5053428736",
+        "https://openalex.org/A5005758630"
+      ],
+      "authorOrcids": [
+        "0000-0002-7662-9468",
+        "0000-0002-6977-291X",
+        "0000-0003-1750-1576",
+        "0000-0001-8578-0154"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-7662-9468",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1007/978-3-319-15627-9_14",
       "title": "Thermally Dominated Deep Mantle LLSVPs: A Review",
       "authors": "D. Rhodri Davies; Saskia D. B. Goes; Harriet C. P. Lau",
@@ -22687,51 +22736,6 @@
         "0000-0002-9557-778X",
         "0000-0002-7408-1099",
         "0000-0003-4878-621X"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1038/nature14903",
-      "title": "Lithospheric controls on magma composition along Earth’s longest continental hotspot track",
-      "authors": "D. Rhodri Davies; Nicholas Rawlinson; Giampiero Iaffaldano; I. H. Campbell",
-      "journal": "Nature",
-      "publisher": "Nature Portfolio",
-      "year": 2015,
-      "cited": 180,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University",
-        "University of Aberdeen"
-      ],
-      "countries": [
-        "AU",
-        "GB"
-      ],
-      "rors": [
-        "019wvm592",
-        "016476m91"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5075778736",
-        "https://openalex.org/A5053428736",
-        "https://openalex.org/A5005758630"
-      ],
-      "authorOrcids": [
-        "0000-0002-7662-9468",
-        "0000-0002-6977-291X",
-        "0000-0003-1750-1576",
-        "0000-0001-8578-0154"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -22889,6 +22893,43 @@
       ]
     },
     {
+      "doi": "10.1093/gji/ggv264",
+      "title": "Bootstrap resampling as a tool for uncertainty analysis in 2-D magnetotelluric inversion modelling",
+      "authors": "Sebastian Schnaidt; Graham Heinson",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2015,
+      "cited": 32,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5017051914",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
       "doi": "10.1093/gji/ggv116",
       "title": "Mapping fractures using 1D anisotropic modelling of magnetotelluric data: a case study from the Otway Basin, Victoria, Australia",
       "authors": "Alison Kirkby; Graham Heinson; Simon Holford; Stephan Thiel",
@@ -22935,20 +22976,20 @@
       ]
     },
     {
-      "doi": "10.1093/gji/ggv264",
-      "title": "Bootstrap resampling as a tool for uncertainty analysis in 2-D magnetotelluric inversion modelling",
-      "authors": "Sebastian Schnaidt; Graham Heinson",
-      "journal": "Geophysical Journal International",
-      "publisher": "Oxford University Press",
+      "doi": "10.1190/tle35010064.1",
+      "title": "Magnetotelluric monitoring of coal-seam gas and shale-gas resource development in Australia",
+      "authors": "Nigel Rees; S. Carter; Graham Heinson; Lars Krieger; Dennis Conway; Goran Boren; Chris Matthews",
+      "journal": "The Leading Edge",
+      "publisher": "Society of Exploration Geophysicists",
       "year": 2015,
-      "cited": 32,
+      "cited": 15,
       "type": "article",
       "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological Modeling and Analysis",
+      "subject": "Geophysical and Geoelectrical Methods; Hydraulic Fracturing and Reservoir Analysis; Hydrocarbon exploration and reservoir analysis",
       "sources": [
         "OpenAlex (verified)"
       ],
-      "authorCount": 2,
+      "authorCount": 7,
       "institutions": [
         "The University of Adelaide"
       ],
@@ -22959,11 +23000,19 @@
         "00892tw58"
       ],
       "authorIds": [
-        "https://openalex.org/A5017051914",
-        "https://openalex.org/A5089578866"
+        "https://openalex.org/A5060064975",
+        "https://openalex.org/A5032464117",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5048655511",
+        "https://openalex.org/A5041522750",
+        "https://openalex.org/A5064597896",
+        "https://openalex.org/A5043539524"
       ],
       "authorOrcids": [
-        "0000-0001-7106-0789"
+        "0000-0001-7863-524X",
+        "0000-0001-7106-0789",
+        "0000-0002-1832-8245",
+        "0000-0002-7743-7812"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -23012,43 +23061,6 @@
       ]
     },
     {
-      "doi": "10.1071/aseg2015ab052",
-      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
-      "authors": "Sebastian Schnaidt; Graham Heinson",
-      "journal": "ASEG Extended Abstracts",
-      "publisher": "Taylor & Francis",
-      "year": 2015,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Advanced Multi-Objective Optimization Algorithms; Geophysical Methods and Applications",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5017051914",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1071/aseg2015ab017",
       "title": "Linking electrical and hydraulic conductivity through models of random resistor networks",
       "authors": "Alison Kirkby; Graham Heinson",
@@ -23078,6 +23090,43 @@
       ],
       "authorOrcids": [
         "0000-0003-1361-440X",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1071/aseg2015ab052",
+      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
+      "authors": "Sebastian Schnaidt; Graham Heinson",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2015,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Advanced Multi-Objective Optimization Algorithms; Geophysical Methods and Applications",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5017051914",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
         "0000-0001-7106-0789"
       ],
       "attribution": "candidate-strong",
@@ -23121,51 +23170,6 @@
       "authorOrcids": [
         "0000-0001-7096-4153",
         "0000-0001-7106-0789",
-        "0000-0002-7743-7812"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
-      "doi": "10.1190/tle35010064.1",
-      "title": "Magnetotelluric monitoring of coal-seam gas and shale-gas resource development in Australia",
-      "authors": "Nigel Rees; S. Carter; Graham Heinson; Lars Krieger; Dennis Conway; Goran Boren; Chris Matthews",
-      "journal": "The Leading Edge",
-      "publisher": "Society of Exploration Geophysicists",
-      "year": 2015,
-      "cited": 15,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Hydraulic Fracturing and Reservoir Analysis; Hydrocarbon exploration and reservoir analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 7,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5060064975",
-        "https://openalex.org/A5032464117",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5048655511",
-        "https://openalex.org/A5041522750",
-        "https://openalex.org/A5064597896",
-        "https://openalex.org/A5043539524"
-      ],
-      "authorOrcids": [
-        "0000-0001-7863-524X",
-        "0000-0001-7106-0789",
-        "0000-0002-1832-8245",
         "0000-0002-7743-7812"
       ],
       "attribution": "candidate-strong",
@@ -23750,7 +23754,7 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "publisher": "National Academy of Sciences",
       "year": 2014,
-      "cited": 3021,
+      "cited": 3022,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Marine and environmental studies; Geological formations and processes",
@@ -23886,6 +23890,51 @@
       ]
     },
     {
+      "doi": "10.1093/gji/ggu280",
+      "title": "Trans-dimensional finite-fault inversion",
+      "authors": "Jan Dettmer; Roberto Benavente; Phil R. Cummins; Malcolm Sambridge",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2014,
+      "cited": 114,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Australian National University",
+        "University of Victoria"
+      ],
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "rors": [
+        "019wvm592",
+        "04s5mat29"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5032045706",
+        "https://openalex.org/A5066630581",
+        "https://openalex.org/A5004005816",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0001-8906-8156",
+        "0000-0001-7999-6303",
+        "0000-0001-8826-3021",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1016/j.epsl.2014.11.052",
       "title": "On the relationship between volcanic hotspot locations, the reconstructed eruption sites of large igneous provinces and deep mantle seismic structure",
       "authors": "D. Rhodri Davies; Saskia D. B. Goes; Malcolm Sambridge",
@@ -23975,6 +24024,45 @@
       ]
     },
     {
+      "doi": "10.1785/0220140025",
+      "title": "The Australian Seismometers in Schools Network: Education, Outreach, Research, and Monitoring",
+      "authors": "N. Balfour; M. Salmon; Malcolm Sambridge",
+      "journal": "Seismological Research Letters",
+      "publisher": "Seismological Society of America",
+      "year": 2014,
+      "cited": 30,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismology and Earthquake Studies; Seismic Waves and Analysis; Geophysics and Sensor Technology",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5064608232",
+        "https://openalex.org/A5090401067",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0002-8756-2457",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1002/2013gc005089",
       "title": "Bayesian noise-reduction in Arabia/Somalia and Nubia/Arabia finite rotations since ∼20 Ma: Implications for Nubia/Somalia relative motion",
       "authors": "Giampiero Iaffaldano; Rhys Hawkins; Malcolm Sambridge",
@@ -24006,90 +24094,6 @@
       "authorOrcids": [
         "0000-0003-1750-1576",
         "0000-0001-7295-6691",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1093/gji/ggu280",
-      "title": "Trans-dimensional finite-fault inversion",
-      "authors": "Jan Dettmer; Roberto Benavente; Phil R. Cummins; Malcolm Sambridge",
-      "journal": "Geophysical Journal International",
-      "publisher": "Oxford University Press",
-      "year": 2014,
-      "cited": 114,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University",
-        "University of Victoria"
-      ],
-      "countries": [
-        "AU",
-        "CA"
-      ],
-      "rors": [
-        "019wvm592",
-        "04s5mat29"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5032045706",
-        "https://openalex.org/A5066630581",
-        "https://openalex.org/A5004005816",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0001-8906-8156",
-        "0000-0001-7999-6303",
-        "0000-0001-8826-3021",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1785/0220140025",
-      "title": "The Australian Seismometers in Schools Network: Education, Outreach, Research, and Monitoring",
-      "authors": "N. Balfour; M. Salmon; Malcolm Sambridge",
-      "journal": "Seismological Research Letters",
-      "publisher": "Seismological Society of America",
-      "year": 2014,
-      "cited": 30,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismology and Earthquake Studies; Seismic Waves and Analysis; Geophysics and Sensor Technology",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5064608232",
-        "https://openalex.org/A5090401067",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0002-8756-2457",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -24535,6 +24539,46 @@
       ]
     },
     {
+      "doi": "10.1002/2014gl060000",
+      "title": "Magnetotelluric imaging of upper crustal partial melt at Tendaho graben in Afar, Ethiopia",
+      "authors": "Yohannes Lemma Didana; Stephan Thiel; Graham Heinson",
+      "journal": "Geophysical Research Letters",
+      "publisher": "American Geophysical Union",
+      "year": 2014,
+      "cited": 44,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geothermal Energy Systems and Applications",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5089221332",
+        "https://openalex.org/A5009015433",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0002-9688-9611",
+        "0000-0002-8678-412X",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
       "doi": "10.1016/j.jvolgeores.2014.10.002",
       "title": "Characterisation of induced fracture networks within an enhanced geothermal system using anisotropic electromagnetic modelling",
       "authors": "Jake Macfarlane; Stephan Thiel; Josef Pek; Jared R Peacock; Graham Heinson",
@@ -24586,53 +24630,13 @@
       ]
     },
     {
-      "doi": "10.1002/2014gl060000",
-      "title": "Magnetotelluric imaging of upper crustal partial melt at Tendaho graben in Afar, Ethiopia",
-      "authors": "Yohannes Lemma Didana; Stephan Thiel; Graham Heinson",
-      "journal": "Geophysical Research Letters",
-      "publisher": "American Geophysical Union",
-      "year": 2014,
-      "cited": 44,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geothermal Energy Systems and Applications",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5089221332",
-        "https://openalex.org/A5009015433",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0002-9688-9611",
-        "0000-0002-8678-412X",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1016/j.jvolgeores.2014.11.013",
       "title": "Three dimensional conductivity model of the Tendaho High Enthalpy Geothermal Field, NE Ethiopia",
       "authors": "Yohannes Lemma Didana; Stephan Thiel; Graham Heinson",
       "journal": "Journal of Volcanology and Geothermal Research",
       "publisher": "Elsevier BV",
       "year": 2014,
-      "cited": 26,
+      "cited": 27,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geothermal Energy Systems and Applications; Geological and Geophysical Studies",
@@ -25030,61 +25034,6 @@
       ]
     },
     {
-      "doi": "10.1190/geo2013-0425-spsein.1",
-      "title": "Assessing uncertainty in geophysical problems — Introduction",
-      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Tenorio",
-      "journal": "Geophysics",
-      "publisher": "Society of Exploration Geophysicists",
-      "year": 2013,
-      "cited": 11,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismic Imaging and Inversion Techniques; Probabilistic and Robust Engineering Design; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Schlumberger (United States)",
-        "Technical University of Denmark",
-        "Norwegian University of Science and Technology",
-        "Australian National University",
-        "Colorado School of Mines"
-      ],
-      "countries": [
-        "US",
-        "DK",
-        "NO",
-        "AU"
-      ],
-      "rors": [
-        "009m79n22",
-        "04qtj9h94",
-        "05xg72x27",
-        "019wvm592",
-        "04raf6v53"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5039978060",
-        "https://openalex.org/A5016855562",
-        "https://openalex.org/A5042429708",
-        "https://openalex.org/A5026543595",
-        "https://openalex.org/A5048821900"
-      ],
-      "authorOrcids": [
-        "0000-0002-5872-8307",
-        "0000-0001-5292-5249",
-        "0000-0002-5291-7510",
-        "0000-0003-2858-3175",
-        "0000-0001-9701-182X"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.5194/se-4-357-2013",
       "title": "An objective rationale for the choice of regularisation parameter with application to global multiple-frequency S -wave tomography",
       "authors": "Christophe Zaroli; Malcolm Sambridge; Jean Lévêque; E. Debayle; Guust Nolet",
@@ -25180,6 +25129,61 @@
         "0000-0003-2858-3175",
         "0000-0003-1445-0857",
         "0000-0002-8964-7331"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1190/geo2013-0425-spsein.1",
+      "title": "Assessing uncertainty in geophysical problems — Introduction",
+      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Tenorio",
+      "journal": "Geophysics",
+      "publisher": "Society of Exploration Geophysicists",
+      "year": 2013,
+      "cited": 11,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismic Imaging and Inversion Techniques; Probabilistic and Robust Engineering Design; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Schlumberger (United States)",
+        "Technical University of Denmark",
+        "Norwegian University of Science and Technology",
+        "Australian National University",
+        "Colorado School of Mines"
+      ],
+      "countries": [
+        "US",
+        "DK",
+        "NO",
+        "AU"
+      ],
+      "rors": [
+        "009m79n22",
+        "04qtj9h94",
+        "05xg72x27",
+        "019wvm592",
+        "04raf6v53"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5039978060",
+        "https://openalex.org/A5016855562",
+        "https://openalex.org/A5042429708",
+        "https://openalex.org/A5026543595",
+        "https://openalex.org/A5048821900"
+      ],
+      "authorOrcids": [
+        "0000-0002-5872-8307",
+        "0000-0001-5292-5249",
+        "0000-0002-5291-7510",
+        "0000-0003-2858-3175",
+        "0000-0001-9701-182X"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -26869,79 +26873,6 @@
       ]
     },
     {
-      "doi": "10.1029/2010rs004523",
-      "title": "Worldwide extremely low frequency magnetic field sensor network for sprite studies",
-      "authors": "Toby Whitley; Martin Füllekrug; Michael J. Rycroft; Alec J. Bennett; Frank K. Wyatt; Don Elliott; Graham Heinson; Adrian P. Hitchman; Andrew Lewis; Ramotholo R Sefako; Pieter Fourie; Jaci Dyers; Alan W. P. Thomson; Simon Flower",
-      "journal": "Radio Science",
-      "publisher": "Wiley",
-      "year": 2011,
-      "cited": 15,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Lightning and Electromagnetic Phenomena; Earthquake Detection and Analysis; Geophysical and Geoelectrical Methods",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 14,
-      "institutions": [
-        "University of Bath",
-        "Met Office",
-        "Scripps Institution of Oceanography",
-        "University of California San Diego",
-        "The University of Adelaide",
-        "Geoscience Australia",
-        "South African Astronomical Observatory",
-        "British Geological Survey"
-      ],
-      "countries": [
-        "GB",
-        "US",
-        "AU",
-        "ZA"
-      ],
-      "rors": [
-        "002h8g185",
-        "01ch2yn61",
-        "04v7hvq31",
-        "0168r3w48",
-        "00892tw58",
-        "04ge02x20",
-        "03rtqkm37",
-        "04a7gbp98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5090743190",
-        "https://openalex.org/A5056274269",
-        "https://openalex.org/A5046390700",
-        "https://openalex.org/A5004239471",
-        "https://openalex.org/A5110762609",
-        "https://openalex.org/A5008434234",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5009207475",
-        "https://openalex.org/A5045571152",
-        "https://openalex.org/A5014830262",
-        "https://openalex.org/A5085379078",
-        "https://openalex.org/A5032790562",
-        "https://openalex.org/A5031223761"
-      ],
-      "authorOrcids": [
-        "0000-0003-4588-3591",
-        "0000-0002-0305-5264",
-        "0000-0001-8895-6418",
-        "0000-0001-7106-0789",
-        "0000-0002-2901-8381",
-        "0000-0001-9517-8781",
-        "0000-0003-3904-6754",
-        "0000-0002-7677-5158",
-        "0000-0002-8173-0181"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1007/s10040-011-0760-z",
       "title": "The role of in situ stress in determining hydraulic connectivity in a fractured rock aquifer (Australia)",
       "authors": "Luke Mortimer; Adnan Aydın; Craig T. Simmons; Graham Heinson; Andrew J. Love",
@@ -27023,6 +26954,79 @@
       "authorOrcids": [
         "0000-0001-7106-0789",
         "0000-0002-8678-412X"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1029/2010rs004523",
+      "title": "Worldwide extremely low frequency magnetic field sensor network for sprite studies",
+      "authors": "Toby Whitley; Martin Füllekrug; Michael J. Rycroft; Alec J. Bennett; Frank K. Wyatt; Don Elliott; Graham Heinson; Adrian P. Hitchman; Andrew Lewis; Ramotholo R Sefako; Pieter Fourie; Jaci Dyers; Alan W. P. Thomson; Simon Flower",
+      "journal": "Radio Science",
+      "publisher": "Wiley",
+      "year": 2011,
+      "cited": 15,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Lightning and Electromagnetic Phenomena; Earthquake Detection and Analysis; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 14,
+      "institutions": [
+        "University of Bath",
+        "Met Office",
+        "Scripps Institution of Oceanography",
+        "University of California San Diego",
+        "The University of Adelaide",
+        "Geoscience Australia",
+        "South African Astronomical Observatory",
+        "British Geological Survey"
+      ],
+      "countries": [
+        "GB",
+        "US",
+        "AU",
+        "ZA"
+      ],
+      "rors": [
+        "002h8g185",
+        "01ch2yn61",
+        "04v7hvq31",
+        "0168r3w48",
+        "00892tw58",
+        "04ge02x20",
+        "03rtqkm37",
+        "04a7gbp98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5090743190",
+        "https://openalex.org/A5056274269",
+        "https://openalex.org/A5046390700",
+        "https://openalex.org/A5004239471",
+        "https://openalex.org/A5110762609",
+        "https://openalex.org/A5008434234",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5009207475",
+        "https://openalex.org/A5045571152",
+        "https://openalex.org/A5014830262",
+        "https://openalex.org/A5085379078",
+        "https://openalex.org/A5032790562",
+        "https://openalex.org/A5031223761"
+      ],
+      "authorOrcids": [
+        "0000-0003-4588-3591",
+        "0000-0002-0305-5264",
+        "0000-0001-8895-6418",
+        "0000-0001-7106-0789",
+        "0000-0002-2901-8381",
+        "0000-0001-9517-8781",
+        "0000-0003-3904-6754",
+        "0000-0002-7677-5158",
+        "0000-0002-8173-0181"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -27789,6 +27793,50 @@
       ]
     },
     {
+      "doi": "10.1190/1.3475706",
+      "title": "A comparative study of in-river geophysical techniques to define variations in riverbed salt load and aid managing river salinization",
+      "authors": "Michael A. Hatch; Tim J. Munday; Graham Heinson",
+      "journal": "Geophysics",
+      "publisher": "Society of Exploration Geophysicists",
+      "year": 2010,
+      "cited": 47,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Water Quality and Resources Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "Australian Resources Research Centre",
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "03qn8fb07",
+        "03rzhkf33",
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5086429074",
+        "https://openalex.org/A5017681777",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0002-7419-8545",
+        "0009-0001-4337-1456",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:03qn8fb07"
+      ]
+    },
+    {
       "doi": "10.1081/22020586.2010.12041931",
       "title": "Integrating ground penetrating radar and ground-based high resolution EM to improve understanding of floodplain dynamics",
       "authors": "Michael A. Hatch; Ken Lawrie; Jonathon Clarke; Philip Mill; Graham Heinson; Tim J. Munday",
@@ -27833,50 +27881,6 @@
       "verifiedBy": [
         "orcid:0000-0001-7106-0789",
         "partner-ror:00892tw58"
-      ]
-    },
-    {
-      "doi": "10.1190/1.3475706",
-      "title": "A comparative study of in-river geophysical techniques to define variations in riverbed salt load and aid managing river salinization",
-      "authors": "Michael A. Hatch; Tim J. Munday; Graham Heinson",
-      "journal": "Geophysics",
-      "publisher": "Society of Exploration Geophysicists",
-      "year": 2010,
-      "cited": 47,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Water Quality and Resources Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation",
-        "Australian Resources Research Centre",
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "03qn8fb07",
-        "03rzhkf33",
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5086429074",
-        "https://openalex.org/A5017681777",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0002-7419-8545",
-        "0009-0001-4337-1456",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:03qn8fb07"
       ]
     },
     {
@@ -27971,94 +27975,6 @@
         "0000-0001-7106-0789",
         "0000-0002-5902-2007",
         "0000-0001-5399-6292"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
-      "doi": "10.1071/aseg2010ab255",
-      "title": "Monitoring fluid reservoir in an enhanced geothermal system using magnetotellurics",
-      "authors": "Stephan Thiel; Jared R Peacock; Graham Heinson; Louise McAllister",
-      "journal": "Exploration Geophysics",
-      "publisher": "Taylor & Francis",
-      "year": 2010,
-      "cited": 0,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geothermal Energy Systems and Applications; Electrical and Bioimpedance Tomography",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Adelaide",
-        "PTR Minerals (Australia)"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58",
-        "00k6ec249"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5009015433",
-        "https://openalex.org/A5063537632",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5076860652"
-      ],
-      "authorOrcids": [
-        "0000-0002-8678-412X",
-        "0000-0002-0439-0224",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
-      "doi": "10.1071/aseg2010ab002",
-      "title": "Magnetotelluric Survey Across The Central Eyre Peninsula",
-      "authors": "Stephan Thiel; Graham Heinson; Peter Milligan; Goran Boren; Jingming Duan",
-      "journal": "Exploration Geophysics",
-      "publisher": "Taylor & Francis",
-      "year": 2010,
-      "cited": 0,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "The University of Adelaide",
-        "Geoscience Australia"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58",
-        "04ge02x20"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5009015433",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5109835218",
-        "https://openalex.org/A5064597896",
-        "https://openalex.org/A5021737683"
-      ],
-      "authorOrcids": [
-        "0000-0002-8678-412X",
-        "0000-0001-7106-0789",
-        "0000-0002-7743-7812",
-        "0000-0003-4480-9584"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -28389,7 +28305,7 @@
       "journal": "Marine and Petroleum Geology",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 339,
+      "cited": 340,
       "type": "article",
       "isOA": "No",
       "subject": "Markov Chains and Monte Carlo Methods; Geological Modeling and Analysis; Statistical Methods and Bayesian Inference",
@@ -28864,46 +28780,6 @@
       ]
     },
     {
-      "doi": "10.2113/gsecongeo.103.5.1029",
-      "title": "Controls on Ore Shoot Locations and Geometries at the Stawell Gold Mine, Southeastern Australia: Contributions of the Volcanosedimentary, Alteration, and Structural Architecture",
-      "authors": "Richard J. Squire; J. A. Robinson; Tim Rawling; Christopher J.L. Wilson",
-      "journal": "Economic Geology",
-      "publisher": "Society of Economic Geologists",
-      "year": 2008,
-      "cited": 9,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; Geological Modeling and Analysis; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Melbourne"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "01ej9dk98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5048262174",
-        "https://openalex.org/A5006277227",
-        "https://openalex.org/A5048584901"
-      ],
-      "authorOrcids": [
-        "0000-0002-0496-8567",
-        "0000-0002-8841-4384",
-        "0000-0002-9390-3801"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-8841-4384",
-        "partner-ror:01ej9dk98"
-      ]
-    },
-    {
       "doi": "10.1016/j.tecto.2008.04.023",
       "title": "Three-dimensional inversion modelling of a Neoproterozoic basin in the southern Prince Charles Mountains, East Antarctica",
       "authors": "M. A. McLean; Tim Rawling; Peter Betts; Glen Phillips; Chris J.L. Wilson",
@@ -28939,6 +28815,46 @@
         "0000-0002-2445-4918",
         "0000-0002-8841-4384",
         "0000-0002-2088-7433"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-8841-4384",
+        "partner-ror:01ej9dk98"
+      ]
+    },
+    {
+      "doi": "10.2113/gsecongeo.103.5.1029",
+      "title": "Controls on Ore Shoot Locations and Geometries at the Stawell Gold Mine, Southeastern Australia: Contributions of the Volcanosedimentary, Alteration, and Structural Architecture",
+      "authors": "Richard J. Squire; J. A. Robinson; Tim Rawling; Christopher J.L. Wilson",
+      "journal": "Economic Geology",
+      "publisher": "Society of Economic Geologists",
+      "year": 2008,
+      "cited": 9,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Geological Modeling and Analysis; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "01ej9dk98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5048262174",
+        "https://openalex.org/A5006277227",
+        "https://openalex.org/A5048584901"
+      ],
+      "authorOrcids": [
+        "0000-0002-0496-8567",
+        "0000-0002-8841-4384",
+        "0000-0002-9390-3801"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -29533,46 +29449,6 @@
       ]
     },
     {
-      "doi": "10.1080/08120090600827512",
-      "title": "3D structural modelling and implications for targeting gold mineralisation in western Victoria",
-      "authors": "Finbarr C. Murphy; Tim Rawling; Christopher J.L. Wilson; L. J. Dugdale; J. McL. Miller",
-      "journal": "Australian Journal of Earth Sciences",
-      "publisher": "Taylor & Francis",
-      "year": 2006,
-      "cited": 29,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological Modeling and Analysis; Geochemistry and Geologic Mapping; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "The University of Melbourne"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "01ej9dk98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5108568256",
-        "https://openalex.org/A5006277227",
-        "https://openalex.org/A5040379333",
-        "https://openalex.org/A5073386347"
-      ],
-      "authorOrcids": [
-        "0000-0002-8841-4384",
-        "0000-0001-5714-0635"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-8841-4384",
-        "partner-ror:01ej9dk98"
-      ]
-    },
-    {
       "doi": "10.1080/08120090600827496",
       "title": "Factors controlling the location of gold mineralisation around basalt domes in the stawell corridor: insights from coupled 3D deformation – fluid-flow numerical models",
       "authors": "Peter M. Schaubs; Tim Rawling; L. J. Dugdale; Christopher J.L. Wilson",
@@ -29618,6 +29494,46 @@
       ]
     },
     {
+      "doi": "10.1080/08120090600827512",
+      "title": "3D structural modelling and implications for targeting gold mineralisation in western Victoria",
+      "authors": "Finbarr C. Murphy; Tim Rawling; Christopher J.L. Wilson; L. J. Dugdale; J. McL. Miller",
+      "journal": "Australian Journal of Earth Sciences",
+      "publisher": "Taylor & Francis",
+      "year": 2006,
+      "cited": 29,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological Modeling and Analysis; Geochemistry and Geologic Mapping; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "01ej9dk98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5108568256",
+        "https://openalex.org/A5006277227",
+        "https://openalex.org/A5040379333",
+        "https://openalex.org/A5073386347"
+      ],
+      "authorOrcids": [
+        "0000-0002-8841-4384",
+        "0000-0001-5714-0635"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-8841-4384",
+        "partner-ror:01ej9dk98"
+      ]
+    },
+    {
       "doi": "10.1080/08120090600827470",
       "title": "Application of 3D models and numerical simulations as a predictive exploration tool in western Victoria",
       "authors": "Tim Rawling; Peter M. Schaubs; L. J. Dugdale; Christopher J.L. Wilson; Finbarr C. Murphy",
@@ -29656,6 +29572,44 @@
         "0000-0002-8841-4384",
         "0000-0003-1135-5918",
         "0000-0001-5714-0635"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-8841-4384",
+        "partner-ror:01ej9dk98"
+      ]
+    },
+    {
+      "doi": "10.1080/08120090600827462",
+      "title": "Numerical modelling of an evolving gold-lode system: structural and lithological controls on ore-shoot formation in the Magdala goldmine, western Victoria",
+      "authors": "J. A. Robinson; Christopher J.L. Wilson; Tim Rawling",
+      "journal": "Australian Journal of Earth Sciences",
+      "publisher": "Taylor & Francis",
+      "year": 2006,
+      "cited": 15,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological Modeling and Analysis; Geological and Geochemical Analysis; Rock Mechanics and Modeling",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "01ej9dk98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5040379333",
+        "https://openalex.org/A5006277227"
+      ],
+      "authorOrcids": [
+        "0000-0001-5714-0635",
+        "0000-0002-8841-4384"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -29707,44 +29661,6 @@
       ]
     },
     {
-      "doi": "10.1080/08120090600827462",
-      "title": "Numerical modelling of an evolving gold-lode system: structural and lithological controls on ore-shoot formation in the Magdala goldmine, western Victoria",
-      "authors": "J. A. Robinson; Christopher J.L. Wilson; Tim Rawling",
-      "journal": "Australian Journal of Earth Sciences",
-      "publisher": "Taylor & Francis",
-      "year": 2006,
-      "cited": 15,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological Modeling and Analysis; Geological and Geochemical Analysis; Rock Mechanics and Modeling",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "The University of Melbourne"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "01ej9dk98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5040379333",
-        "https://openalex.org/A5006277227"
-      ],
-      "authorOrcids": [
-        "0000-0001-5714-0635",
-        "0000-0002-8841-4384"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-8841-4384",
-        "partner-ror:01ej9dk98"
-      ]
-    },
-    {
       "doi": "10.1080/08120090600827439",
       "title": "Structural and lithological controls on the high-grade Hangingwall Reef quartz – gold veins, Stawell, Victoria",
       "authors": "D. A. Henry; Richard J. Squire; Christopher J.L. Wilson; Tim Rawling",
@@ -29785,43 +29701,6 @@
       ]
     },
     {
-      "doi": "10.1080/08120090600827504",
-      "title": "Structural transect and forward modelling of geophysical data across the St Arnaud Group, Victoria",
-      "authors": "Lawrence D. Leader; Tim Rawling; C. J. L. Wilson",
-      "journal": "Australian Journal of Earth Sciences",
-      "publisher": "Taylor & Francis",
-      "year": 2006,
-      "cited": 4,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological Modeling and Analysis; Geological and Geophysical Studies; Geophysical and Geoelectrical Methods",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "The University of Melbourne"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "01ej9dk98"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5084451112",
-        "https://openalex.org/A5006277227"
-      ],
-      "authorOrcids": [
-        "0000-0002-8841-4384"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-8841-4384",
-        "partner-ror:01ej9dk98"
-      ]
-    },
-    {
       "doi": "10.1080/08120090600827413",
       "title": "Influence of volcano-sedimentary facies architecture on strain partitioning during the evolution of an orogenic-gold lode system, Stawell, western Victoria",
       "authors": "J. A. Robinson; Christopher J.L. Wilson; Tim Rawling",
@@ -29851,6 +29730,43 @@
       ],
       "authorOrcids": [
         "0000-0002-9390-3801",
+        "0000-0002-8841-4384"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-8841-4384",
+        "partner-ror:01ej9dk98"
+      ]
+    },
+    {
+      "doi": "10.1080/08120090600827504",
+      "title": "Structural transect and forward modelling of geophysical data across the St Arnaud Group, Victoria",
+      "authors": "Lawrence D. Leader; Tim Rawling; C. J. L. Wilson",
+      "journal": "Australian Journal of Earth Sciences",
+      "publisher": "Taylor & Francis",
+      "year": 2006,
+      "cited": 4,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological Modeling and Analysis; Geological and Geophysical Studies; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "01ej9dk98"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5084451112",
+        "https://openalex.org/A5006277227"
+      ],
+      "authorOrcids": [
         "0000-0002-8841-4384"
       ],
       "attribution": "candidate-strong",
@@ -29988,44 +29904,6 @@
       ]
     },
     {
-      "doi": "10.1029/2006gc001246",
-      "title": "Efficient parallel inversion using the Neighbourhood Algorithm",
-      "authors": "Peter C. Rickwood; Malcolm Sambridge",
-      "journal": "Geochemistry Geophysics Geosystems",
-      "publisher": "Wiley",
-      "year": 2006,
-      "cited": 20,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Parallel Computing and Optimization Techniques; Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5089293827",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0002-1018-6625",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1190/1.2202654",
       "title": "How do we understand and visualize uncertainty?",
       "authors": "Malcolm Sambridge; Caroline Beghein; Frederik J. Simons; Roel Snieder",
@@ -30068,6 +29946,44 @@
         "0000-0002-3158-2213",
         "0000-0003-2021-6645",
         "0000-0003-1445-0857"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1029/2006gc001246",
+      "title": "Efficient parallel inversion using the Neighbourhood Algorithm",
+      "authors": "Peter C. Rickwood; Malcolm Sambridge",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2006,
+      "cited": 20,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Parallel Computing and Optimization Techniques; Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5089293827",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0002-1018-6625",
+        "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -30170,6 +30086,43 @@
       ]
     },
     {
+      "doi": "10.1071/aseg2006ab019",
+      "title": "A holistic approach to inversion of time-domain airborne EM",
+      "authors": "Ross C. Brodie; Malcolm Sambridge",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2006,
+      "cited": 6,
+      "type": "conference abstract",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5110743110",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.3997/2214-4609.201402500",
       "title": "Quantification of Uncertainty in Coarse-Scale Relative Permeabilities Due to Sub-Grid Heterogeneity",
       "authors": "Hirofumi Okano; Gillian Elizabeth Pickup; Michael Andrew Christie; Sam Subbey; Malcolm Sambridge",
@@ -30203,43 +30156,6 @@
       "authorOrcids": [
         "0000-0001-5754-2802",
         "0000-0003-0646-9830",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1071/aseg2006ab019",
-      "title": "A holistic approach to inversion of time-domain airborne EM",
-      "authors": "Ross C. Brodie; Malcolm Sambridge",
-      "journal": "ASEG Extended Abstracts",
-      "publisher": "Taylor & Francis",
-      "year": 2006,
-      "cited": 6,
-      "type": "conference abstract",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5110743110",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -30911,7 +30827,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2005,
-      "cited": 376,
+      "cited": 377,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; earthquake and tectonic studies",
@@ -30973,6 +30889,47 @@
       "authorOrcids": [
         "0000-0003-2858-3175",
         "0000-0002-6977-291X"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.2118/93146-ms",
+      "title": "Uncertainty Estimation in Production Predictions Constrained by Production History and Time-Lapse Seismic in a GOM Oil Field",
+      "authors": "Michael Litvak; Michael Andrew Christie; D. Johnson; J. Colbert; Malcolm Sambridge",
+      "journal": "SPE Reservoir Simulation Conference",
+      "publisher": "",
+      "year": 2005,
+      "cited": 17,
+      "type": "conference paper",
+      "isOA": "No",
+      "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Heriot-Watt University",
+        "Australian National University"
+      ],
+      "countries": [
+        "GB",
+        "AU"
+      ],
+      "rors": [
+        "04mghma93",
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5052947516",
+        "https://openalex.org/A5103571240",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -31060,47 +31017,6 @@
         "0000-0001-7192-5391",
         "0000-0003-2858-3175",
         "0000-0002-3490-7482"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.2118/93146-ms",
-      "title": "Uncertainty Estimation in Production Predictions Constrained by Production History and Time-Lapse Seismic in a GOM Oil Field",
-      "authors": "Michael Litvak; Michael Andrew Christie; D. Johnson; J. Colbert; Malcolm Sambridge",
-      "journal": "SPE Reservoir Simulation Conference",
-      "publisher": "",
-      "year": 2005,
-      "cited": 17,
-      "type": "conference paper",
-      "isOA": "No",
-      "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Heriot-Watt University",
-        "Australian National University"
-      ],
-      "countries": [
-        "GB",
-        "AU"
-      ],
-      "rors": [
-        "04mghma93",
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5052947516",
-        "https://openalex.org/A5103571240",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -31248,6 +31164,45 @@
       "verifiedBy": [
         "orcid:0000-0001-7106-0789",
         "partner-ror:04ge02x20"
+      ]
+    },
+    {
+      "doi": "10.1016/j.jappgeo.2005.03.002",
+      "title": "River sediment salt-load detection using a water-borne transient electromagnetic system",
+      "authors": "Brian Barrett; Graham Heinson; Michael A. Hatch; Andrew Telfer",
+      "journal": "Journal of Applied Geophysics",
+      "publisher": "Elsevier BV",
+      "year": 2005,
+      "cited": 30,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5086429074",
+        "https://openalex.org/A5025166378"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789",
+        "0000-0002-7419-8545"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
       ]
     },
     {
@@ -31462,45 +31417,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.jappgeo.2005.03.002",
-      "title": "River sediment salt-load detection using a water-borne transient electromagnetic system",
-      "authors": "Brian Barrett; Graham Heinson; Michael A. Hatch; Andrew Telfer",
-      "journal": "Journal of Applied Geophysics",
-      "publisher": "Elsevier BV",
-      "year": 2005,
-      "cited": 30,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5086429074",
-        "https://openalex.org/A5025166378"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789",
-        "0000-0002-7419-8545"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1111/j.1365-246x.2004.02153.x",
       "title": "Wave front evolution in strongly heterogeneous layered media using the fast marching method",
       "authors": "Nicholas Rawlinson; Malcolm Sambridge",
@@ -31577,48 +31493,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.petrol.2004.02.011",
-      "title": "Prediction under uncertainty in reservoir modeling",
-      "authors": "Sam Subbey; Michael Andrew Christie; Malcolm Sambridge",
-      "journal": "Journal of Petroleum Science and Engineering",
-      "publisher": "Elsevier BV",
-      "year": 2004,
-      "cited": 80,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Groundwater flow and contamination studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Heriot-Watt University",
-        "Australian National University"
-      ],
-      "countries": [
-        "GB",
-        "AU"
-      ],
-      "rors": [
-        "04mghma93",
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5031091157",
-        "https://openalex.org/A5103571240",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0003-0646-9830",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1029/2003jb002652",
       "title": "Inversion of massive surface wave data sets: Model construction and resolution assessment",
       "authors": "E. Debayle; Malcolm Sambridge",
@@ -31664,35 +31538,39 @@
       ]
     },
     {
-      "doi": "10.1111/j.1365-246x.2004.02123.x",
-      "title": "Constraints on earthquake epicentres independent of seismic velocity models",
-      "authors": "T. Nicholson; Ólafur Guðmundsson; Malcolm Sambridge",
-      "journal": "Geophysical Journal International",
-      "publisher": "Oxford University Press",
+      "doi": "10.1016/j.petrol.2004.02.011",
+      "title": "Prediction under uncertainty in reservoir modeling",
+      "authors": "Sam Subbey; Michael Andrew Christie; Malcolm Sambridge",
+      "journal": "Journal of Petroleum Science and Engineering",
+      "publisher": "Elsevier BV",
       "year": 2004,
-      "cited": 12,
+      "cited": 80,
       "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Seismology and Earthquake Studies; Seismic Waves and Analysis",
+      "isOA": "No",
+      "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Groundwater flow and contamination studies",
       "sources": [
         "OpenAlex (verified)"
       ],
       "authorCount": 3,
       "institutions": [
+        "Heriot-Watt University",
         "Australian National University"
       ],
       "countries": [
+        "GB",
         "AU"
       ],
       "rors": [
+        "04mghma93",
         "019wvm592"
       ],
       "authorIds": [
-        "https://openalex.org/A5059638591",
+        "https://openalex.org/A5031091157",
+        "https://openalex.org/A5103571240",
         "https://openalex.org/A5026543595"
       ],
       "authorOrcids": [
-        "0000-0002-6702-8759",
+        "0000-0003-0646-9830",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -31732,6 +31610,44 @@
       "authorOrcids": [
         "0000-0003-2858-3175",
         "0000-0002-6702-8759"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1111/j.1365-246x.2004.02123.x",
+      "title": "Constraints on earthquake epicentres independent of seismic velocity models",
+      "authors": "T. Nicholson; Ólafur Guðmundsson; Malcolm Sambridge",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2004,
+      "cited": 12,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Seismology and Earthquake Studies; Seismic Waves and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5059638591",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0002-6702-8759",
+        "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -32155,7 +32071,7 @@
       "journal": "Advances in geophysics",
       "publisher": "Elsevier BV",
       "year": 2003,
-      "cited": 278,
+      "cited": 279,
       "type": "book chapter",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Geological and Geophysical Studies",
@@ -32178,46 +32094,6 @@
       ],
       "authorOrcids": [
         "0000-0002-6977-291X",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1029/2003gl018090",
-      "title": "Improved inversion for seismic structure using transformed, S‐wavevector receiver functions: Removing the effect of the free surface",
-      "authors": "Anya M. Reading; Brian L. N. Kennett; Malcolm Sambridge",
-      "journal": "Geophysical Research Letters",
-      "publisher": "American Geophysical Union",
-      "year": 2003,
-      "cited": 59,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5011870706",
-        "https://openalex.org/A5088664218",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0002-9316-7605",
-        "0000-0003-2206-5350",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -32299,6 +32175,46 @@
       "authorOrcids": [
         "0000-0003-0646-9830",
         "0000-0002-8346-9140",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1029/2003gl018090",
+      "title": "Improved inversion for seismic structure using transformed, S‐wavevector receiver functions: Removing the effect of the free surface",
+      "authors": "Anya M. Reading; Brian L. N. Kennett; Malcolm Sambridge",
+      "journal": "Geophysical Research Letters",
+      "publisher": "American Geophysical Union",
+      "year": 2003,
+      "cited": 59,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5011870706",
+        "https://openalex.org/A5088664218",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0002-9316-7605",
+        "0000-0003-2206-5350",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -32547,45 +32463,6 @@
       ]
     },
     {
-      "doi": "10.1071/aseg2003ab009",
-      "title": "Salinity monitoring of the Murray River using a towed TEM array",
-      "authors": "Brian Barrett; Michael A. Hatch; Graham Heinson; Andrew Telfer",
-      "journal": "ASEG Extended Abstracts",
-      "publisher": "Taylor & Francis",
-      "year": 2003,
-      "cited": 3,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5086429074",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5025166378"
-      ],
-      "authorOrcids": [
-        "0000-0002-7419-8545",
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1071/aseg2003ab048",
       "title": "Detecting Sub-Surface Groundwater Flow in Fractured Rock Using Self-Potential (SP) Methods",
       "authors": "Fritjof Fagerlund; Graham Heinson",
@@ -32618,6 +32495,45 @@
       ],
       "authorOrcids": [
         "0000-0003-1886-9057",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1071/aseg2003ab009",
+      "title": "Salinity monitoring of the Murray River using a towed TEM array",
+      "authors": "Brian Barrett; Michael A. Hatch; Graham Heinson; Andrew Telfer",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2003,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5086429074",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5025166378"
+      ],
+      "authorOrcids": [
+        "0000-0002-7419-8545",
         "0000-0001-7106-0789"
       ],
       "attribution": "candidate-strong",
@@ -33783,7 +33699,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 1999,
-      "cited": 1760,
+      "cited": 1762,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods; Numerical methods in inverse problems",

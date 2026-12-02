@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-01T20:24:37.982Z",
+  "generated": "2026-12-02T14:38:51.022Z",
   "pillars": {
     "publications": {
-      "total": 3359,
-      "citations": 78480,
+      "total": 3306,
+      "citations": 78503,
       "verified": 46,
-      "candidate": 128,
+      "candidate": 129,
       "attributed": {
-        "pubs": 784,
-        "citations": 23902
+        "pubs": 783,
+        "citations": 23898
       },
       "software": {
         "pubs": 306,
-        "citations": 7302
+        "citations": 7297
       },
       "unverified": {
-        "pubs": 2269,
-        "citations": 47276
+        "pubs": 2217,
+        "citations": 47308
       }
     },
     "datasets": {
-      "total": 325,
+      "total": 326,
       "byPlatform": {
-        "EarthBank": 64,
+        "EarthBank": 65,
         "AuScope Data Repository": 6,
         "AusPass": 87,
         "NCI MT": 141,
@@ -36,8 +36,8 @@
         "NVCL": 1
       },
       "fairAvg": {
-        "EarthBank": 48,
-        "AuScope Data Repository": 52,
+        "EarthBank": 49,
+        "AuScope Data Repository": 62,
         "AusPass": 52,
         "NCI MT": 42,
         "NCI DAS": 42,
@@ -46,7 +46,7 @@
       },
       "fairMeta": {
         "metric_version": "0.8",
-        "last_updated": "2026-11-13T02:04:58.862Z"
+        "last_updated": "2026-12-01T21:58:11.196Z"
       }
     },
     "samples": {

@@ -1,10 +1,10 @@
 {
   "metadata": {
     "type": "review",
-    "last_updated": "2026-11-30T12:58:54.464Z",
-    "total_count": 256,
+    "last_updated": "2026-12-02T14:05:45.166Z",
+    "total_count": 255,
     "by_tier": {
-      "candidate-review": 256
+      "candidate-review": 255
     }
   },
   "records": [
@@ -1353,7 +1353,7 @@
       "journal": "Cambridge University Press eBooks",
       "publisher": "Cambridge University Press",
       "year": 2023,
-      "cited": 5,
+      "cited": 6,
       "type": "book",
       "isOA": "No",
       "subject": "Meteorological Phenomena and Simulations; Oceanographic and Atmospheric Processes; Seismic Imaging and Inversion Techniques",
@@ -2411,7 +2411,7 @@
       "journal": "Contributions to Mineralogy and Petrology",
       "publisher": "Springer Science+Business Media",
       "year": 2021,
-      "cited": 40,
+      "cited": 41,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Mineralogy and Gemology Studies; High-pressure geophysics and materials",
@@ -3538,7 +3538,7 @@
       "journal": "Global Food Security",
       "publisher": "Elsevier BV",
       "year": 2019,
-      "cited": 61,
+      "cited": 62,
       "type": "article",
       "isOA": "No",
       "subject": "Food Security and Health in Diverse Populations; Food Security and Socioeconomic Dynamics; Child Nutrition and Water Access",
@@ -4759,6 +4759,124 @@
       ]
     },
     {
+      "doi": "10.1016/j.epsl.2015.09.026",
+      "title": "Imaging Canary Island hotspot material beneath the lithosphere of Morocco and southern Spain",
+      "authors": "Meghan Samantha Miller; Leland J. O'Driscoll; A. Butcher; Christine Thomas",
+      "journal": "Earth and Planetary Science Letters",
+      "publisher": "Elsevier BV",
+      "year": 2015,
+      "cited": 81,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "University of Southern California",
+        "University of Münster"
+      ],
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "rors": [
+        "03taz7m60",
+        "00pd74e08"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5073037360",
+        "https://openalex.org/A5003372614",
+        "https://openalex.org/A5048130497"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296",
+        "0000-0002-7845-5385"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
+      "doi": "10.1002/2014tc003669",
+      "title": "Lithospheric discontinuity structure in Alaska, thickness variations determined bySpreceiver functions",
+      "authors": "Leland J. O'Driscoll; Meghan Samantha Miller",
+      "journal": "Tectonics",
+      "publisher": "Wiley",
+      "year": 2015,
+      "cited": 47,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "University of Southern California"
+      ],
+      "countries": [
+        "US"
+      ],
+      "rors": [
+        "03taz7m60"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5073037360",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
+      "doi": "10.2113/gselements.11.2.119",
+      "title": "Collisional Processes and Links to Episodic Changes in Subduction Zones",
+      "authors": "Jeroen van Hunen; Meghan Samantha Miller",
+      "journal": "Elements",
+      "publisher": "Mineralogical Society of America",
+      "year": 2015,
+      "cited": 46,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies Worldwide; Geological and Geochemical Analysis; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Durham University",
+        "University of Southern California"
+      ],
+      "countries": [
+        "GB",
+        "US"
+      ],
+      "rors": [
+        "01v29qb04",
+        "03taz7m60"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5003489045",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0002-3050-6753",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
       "doi": "10.1002/2015tc003908",
       "title": "Flat‐slab subduction, topography, and mantle dynamics in southwestern Mexico",
       "authors": "Mélanie Gérault; Laurent Husson; Meghan Samantha Miller; E. Humphreys",
@@ -4850,124 +4968,6 @@
         "0000-0001-6593-0776",
         "0000-0001-5494-2296",
         "0000-0003-0967-7248"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
-      "doi": "10.1002/2014tc003669",
-      "title": "Lithospheric discontinuity structure in Alaska, thickness variations determined bySpreceiver functions",
-      "authors": "Leland J. O'Driscoll; Meghan Samantha Miller",
-      "journal": "Tectonics",
-      "publisher": "Wiley",
-      "year": 2015,
-      "cited": 47,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "University of Southern California"
-      ],
-      "countries": [
-        "US"
-      ],
-      "rors": [
-        "03taz7m60"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5073037360",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
-      "doi": "10.2113/gselements.11.2.119",
-      "title": "Collisional Processes and Links to Episodic Changes in Subduction Zones",
-      "authors": "Jeroen van Hunen; Meghan Samantha Miller",
-      "journal": "Elements",
-      "publisher": "Mineralogical Society of America",
-      "year": 2015,
-      "cited": 46,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies Worldwide; Geological and Geochemical Analysis; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Durham University",
-        "University of Southern California"
-      ],
-      "countries": [
-        "GB",
-        "US"
-      ],
-      "rors": [
-        "01v29qb04",
-        "03taz7m60"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5003489045",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0002-3050-6753",
-        "0000-0001-5494-2296"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
-      "doi": "10.1016/j.epsl.2015.09.026",
-      "title": "Imaging Canary Island hotspot material beneath the lithosphere of Morocco and southern Spain",
-      "authors": "Meghan Samantha Miller; Leland J. O'Driscoll; A. Butcher; Christine Thomas",
-      "journal": "Earth and Planetary Science Letters",
-      "publisher": "Elsevier BV",
-      "year": 2015,
-      "cited": 81,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "University of Southern California",
-        "University of Münster"
-      ],
-      "countries": [
-        "US",
-        "DE"
-      ],
-      "rors": [
-        "03taz7m60",
-        "00pd74e08"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5073037360",
-        "https://openalex.org/A5003372614",
-        "https://openalex.org/A5048130497"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296",
-        "0000-0002-7845-5385"
       ],
       "attribution": "candidate-review",
       "verifiedBy": [
@@ -5636,6 +5636,44 @@
       ]
     },
     {
+      "doi": "10.1130/l295.1",
+      "title": "Moho structure across the San Jacinto fault zone: Insights into strain localization at depth",
+      "authors": "Meghan Samantha Miller; P. Zhang; James F. Dolan",
+      "journal": "Lithosphere",
+      "publisher": "GeoScienceWorld",
+      "year": 2014,
+      "cited": 15,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Seismic Waves and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "University of Southern California"
+      ],
+      "countries": [
+        "US"
+      ],
+      "rors": [
+        "03taz7m60"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5012177827",
+        "https://openalex.org/A5050971944"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296",
+        "0000-0002-6799-5781"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
       "doi": "10.1002/2014gc005320",
       "title": "Evidence of an upper mantle seismic anomaly opposing the C ocos slab beneath the I sthmus of T ehuantepec, M exico",
       "authors": "Young‐Hee Kim; Hobin Lim; Meghan Samantha Miller; Fred Pearce; Robert W. Clayton",
@@ -5677,44 +5715,6 @@
         "0000-0001-7510-4507",
         "0000-0001-5494-2296",
         "0000-0003-3323-3508"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
-      "doi": "10.1130/l295.1",
-      "title": "Moho structure across the San Jacinto fault zone: Insights into strain localization at depth",
-      "authors": "Meghan Samantha Miller; P. Zhang; James F. Dolan",
-      "journal": "Lithosphere",
-      "publisher": "GeoScienceWorld",
-      "year": 2014,
-      "cited": 15,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Seismic Waves and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "University of Southern California"
-      ],
-      "countries": [
-        "US"
-      ],
-      "rors": [
-        "03taz7m60"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5012177827",
-        "https://openalex.org/A5050971944"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296",
-        "0000-0002-6799-5781"
       ],
       "attribution": "candidate-review",
       "verifiedBy": [
@@ -6250,6 +6250,68 @@
       ]
     },
     {
+      "doi": "10.1111/maps.12212",
+      "title": "Trace element geochemistry of CR chondrite metal",
+      "authors": "Emmanuel Jacquet; Marine Paulhiac-Pison; Olivier Alard; A. T. Kearsley; Matthieu Gounelle",
+      "journal": "Meteoritics and Planetary Science",
+      "publisher": "Wiley",
+      "year": 2013,
+      "cited": 48,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Geochemistry and Elemental Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "University of Toronto",
+        "Laboratoire de Minéralogie & Cosmochimie du Muséum",
+        "Canadian Institute for Theoretical Astrophysics",
+        "Muséum national d'Histoire naturelle",
+        "École Normale Supérieure - PSL",
+        "Géosciences Montpellier",
+        "Université Montpellier 2",
+        "Natural History Museum",
+        "Institut Universitaire de France"
+      ],
+      "countries": [
+        "FR",
+        "CA",
+        "GB"
+      ],
+      "rors": [
+        "02feahw73",
+        "03dbr7087",
+        "00nwtj239",
+        "0265wc016",
+        "03wkt5x30",
+        "05a0dhs15",
+        "024gts110",
+        "00wh4bp03",
+        "039zvsn29",
+        "055khg266"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5084040561",
+        "https://openalex.org/A5061628057",
+        "https://openalex.org/A5034349319",
+        "https://openalex.org/A5003872430",
+        "https://openalex.org/A5012400673"
+      ],
+      "authorOrcids": [
+        "0000-0001-5971-6271",
+        "0000-0002-0832-6625",
+        "0009-0009-8575-8008",
+        "0000-0002-0455-2262"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0002-0832-6625"
+      ]
+    },
+    {
       "doi": "10.1016/j.chemgeo.2013.06.015",
       "title": "Sulfides and chalcophile elements in Roberts Victor eclogites: Unravelling a sulfide-rich metasomatic event",
       "authors": "Yoann Gréau; Olivier Alard; William L. Griffin; Jin-Xiang Huang; Suzanne Yvette O'Reilly",
@@ -6363,68 +6425,6 @@
       ]
     },
     {
-      "doi": "10.1111/maps.12212",
-      "title": "Trace element geochemistry of CR chondrite metal",
-      "authors": "Emmanuel Jacquet; Marine Paulhiac-Pison; Olivier Alard; A. T. Kearsley; Matthieu Gounelle",
-      "journal": "Meteoritics and Planetary Science",
-      "publisher": "Wiley",
-      "year": 2013,
-      "cited": 48,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Geochemistry and Elemental Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Centre National de la Recherche Scientifique",
-        "University of Toronto",
-        "Laboratoire de Minéralogie & Cosmochimie du Muséum",
-        "Canadian Institute for Theoretical Astrophysics",
-        "Muséum national d'Histoire naturelle",
-        "École Normale Supérieure - PSL",
-        "Géosciences Montpellier",
-        "Université Montpellier 2",
-        "Natural History Museum",
-        "Institut Universitaire de France"
-      ],
-      "countries": [
-        "FR",
-        "CA",
-        "GB"
-      ],
-      "rors": [
-        "02feahw73",
-        "03dbr7087",
-        "00nwtj239",
-        "0265wc016",
-        "03wkt5x30",
-        "05a0dhs15",
-        "024gts110",
-        "00wh4bp03",
-        "039zvsn29",
-        "055khg266"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5084040561",
-        "https://openalex.org/A5061628057",
-        "https://openalex.org/A5034349319",
-        "https://openalex.org/A5003872430",
-        "https://openalex.org/A5012400673"
-      ],
-      "authorOrcids": [
-        "0000-0001-5971-6271",
-        "0000-0002-0832-6625",
-        "0009-0009-8575-8008",
-        "0000-0002-0455-2262"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0002-0832-6625"
-      ]
-    },
-    {
       "doi": "10.1029/2012gc004056",
       "title": "Evolutionary aspects of lithosphere discontinuity structure in the western U.S.",
       "authors": "A. Levander; Meghan Samantha Miller",
@@ -6518,7 +6518,7 @@
       "journal": "Nature Geoscience",
       "publisher": "Nature Portfolio",
       "year": 2012,
-      "cited": 63,
+      "cited": 64,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Tectonic Studies in Latin America; Geological and Geophysical Studies Worldwide",
@@ -6589,48 +6589,6 @@
       ]
     },
     {
-      "doi": "10.1029/2011jb008522",
-      "title": "VS and density structure beneath the Colorado Plateau constrained by gravity anomalies and joint inversions of receiver function and phase velocity data",
-      "authors": "I. W. Bailey; Meghan Samantha Miller; Kaijian Liu; A. Levander",
-      "journal": "Journal of Geophysical Research Atmospheres",
-      "publisher": "American Geophysical Union",
-      "year": 2012,
-      "cited": 39,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Seismic Waves and Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "University of Southern California",
-        "Rice University"
-      ],
-      "countries": [
-        "US"
-      ],
-      "rors": [
-        "03taz7m60",
-        "008zs3103"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5030793593",
-        "https://openalex.org/A5026672994",
-        "https://openalex.org/A5040751149",
-        "https://openalex.org/A5020200335"
-      ],
-      "authorOrcids": [
-        "0000-0001-5494-2296",
-        "0000-0003-2679-7006",
-        "0000-0002-1048-0488"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296"
-      ]
-    },
-    {
       "doi": "10.1130/g32619.1",
       "title": "Melting under the Colorado Plateau, USA",
       "authors": "M. R. Reid; Romain A. Bouchet; Janne Blichert-Toft; A. Levander; Kaijian Liu; Meghan Samantha Miller; Frank C. Ramos",
@@ -6692,6 +6650,48 @@
       ]
     },
     {
+      "doi": "10.1029/2011jb008522",
+      "title": "VS and density structure beneath the Colorado Plateau constrained by gravity anomalies and joint inversions of receiver function and phase velocity data",
+      "authors": "I. W. Bailey; Meghan Samantha Miller; Kaijian Liu; A. Levander",
+      "journal": "Journal of Geophysical Research Atmospheres",
+      "publisher": "American Geophysical Union",
+      "year": 2012,
+      "cited": 39,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Seismic Waves and Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "University of Southern California",
+        "Rice University"
+      ],
+      "countries": [
+        "US"
+      ],
+      "rors": [
+        "03taz7m60",
+        "008zs3103"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5030793593",
+        "https://openalex.org/A5026672994",
+        "https://openalex.org/A5040751149",
+        "https://openalex.org/A5020200335"
+      ],
+      "authorOrcids": [
+        "0000-0001-5494-2296",
+        "0000-0003-2679-7006",
+        "0000-0002-1048-0488"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
       "doi": "10.1029/2011jb008943",
       "title": "Co‐seismic deformation of deep slabs based on summed CMT data",
       "authors": "I. W. Bailey; L. A. Alpert; T. W. Becker; Meghan Samantha Miller",
@@ -6738,7 +6738,7 @@
       "publisher": "Elsevier BV",
       "year": 2012,
       "cited": 211,
-      "type": "article",
+      "type": "review",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
       "sources": [
@@ -7476,6 +7476,47 @@
       ]
     },
     {
+      "doi": "10.1016/j.lithos.2010.04.009",
+      "title": "160Ma of sporadic basaltic activity on the Languedoc volcanic line (Southern France): A peculiar case of lithosphere–asthenosphere interplay",
+      "authors": "Jean‐Marie Dautria; J.M. Liotard; Delphine Bosch; Olivier Alard",
+      "journal": "Lithos",
+      "publisher": "Elsevier BV",
+      "year": 2010,
+      "cited": 45,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Géosciences Montpellier",
+        "Université Montpellier 2"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "rors": [
+        "024gts110",
+        "00wh4bp03"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5110210773",
+        "https://openalex.org/A5111838991",
+        "https://openalex.org/A5048115807",
+        "https://openalex.org/A5034349319"
+      ],
+      "authorOrcids": [
+        "0000-0002-7903-710X",
+        "0000-0002-0832-6625"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0002-0832-6625"
+      ]
+    },
+    {
       "doi": "10.1007/s00710-010-0138-2",
       "title": "Pyrite tracks assimilation of crustal sulfur in Pyrenean peridotites",
       "authors": "Jean-Pierre Lorand; Olivier Alard",
@@ -7521,47 +7562,6 @@
       ]
     },
     {
-      "doi": "10.1016/j.lithos.2010.04.009",
-      "title": "160Ma of sporadic basaltic activity on the Languedoc volcanic line (Southern France): A peculiar case of lithosphere–asthenosphere interplay",
-      "authors": "Jean‐Marie Dautria; J.M. Liotard; Delphine Bosch; Olivier Alard",
-      "journal": "Lithos",
-      "publisher": "Elsevier BV",
-      "year": 2010,
-      "cited": 45,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Géosciences Montpellier",
-        "Université Montpellier 2"
-      ],
-      "countries": [
-        "FR"
-      ],
-      "rors": [
-        "024gts110",
-        "00wh4bp03"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5110210773",
-        "https://openalex.org/A5111838991",
-        "https://openalex.org/A5048115807",
-        "https://openalex.org/A5034349319"
-      ],
-      "authorOrcids": [
-        "0000-0002-7903-710X",
-        "0000-0002-0832-6625"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0002-0832-6625"
-      ]
-    },
-    {
       "doi": "10.5194/se-1-5-2010",
       "title": "Earth's surface heat flux",
       "authors": "J. H. Davies; D. Rhodri Davies",
@@ -7598,36 +7598,6 @@
       "attribution": "candidate-review",
       "verifiedBy": [
         "orcid:0000-0002-7662-9468"
-      ]
-    },
-    {
-      "doi": "10.1071/aseg2010ab288",
-      "title": "Fractal scaling of Airborne EM data: an indicator of lithology and fluid connection?",
-      "authors": "Tania Dhu; Graham Heinson",
-      "journal": "Exploration Geophysics",
-      "publisher": "Taylor & Francis",
-      "year": 2010,
-      "cited": 1,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geochemistry and Geologic Mapping; Geophysical Methods and Applications",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [],
-      "countries": [],
-      "rors": [],
-      "authorIds": [
-        "https://openalex.org/A5050506445",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789"
       ]
     },
     {
@@ -7756,6 +7726,56 @@
       ]
     },
     {
+      "doi": "10.1016/j.gca.2009.11.029",
+      "title": "The relationship between CK and CV chondrites",
+      "authors": "R. C. Greenwood; I. A. Franchi; A. T. Kearsley; Olivier Alard",
+      "journal": "Geochimica et Cosmochimica Acta",
+      "publisher": "Elsevier BV",
+      "year": 2009,
+      "cited": 139,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Planetary Science and Exploration",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The Open University",
+        "Natural History Museum",
+        "Centre National de la Recherche Scientifique",
+        "Géosciences Montpellier",
+        "Université Montpellier 2"
+      ],
+      "countries": [
+        "GB",
+        "FR"
+      ],
+      "rors": [
+        "05mzfcs16",
+        "039zvsn29",
+        "02feahw73",
+        "024gts110",
+        "00wh4bp03"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5025731535",
+        "https://openalex.org/A5014859290",
+        "https://openalex.org/A5003872430",
+        "https://openalex.org/A5034349319"
+      ],
+      "authorOrcids": [
+        "0000-0002-5544-8027",
+        "0000-0003-4151-0480",
+        "0009-0009-8575-8008",
+        "0000-0002-0832-6625"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0002-0832-6625"
+      ]
+    },
+    {
       "doi": "10.1016/j.epsl.2008.12.033",
       "title": "Isotopic decoupling during porous melt flow: A case-study in the Lherz peridotite",
       "authors": "Veronique Le Roux; Jean‐Louis Bodinier; Olivier Alard; Suzanne Yvette O'Reilly; William L. Griffin",
@@ -7801,56 +7821,6 @@
         "0000-0002-0832-6625",
         "0000-0002-3883-5498",
         "0000-0002-0980-2566"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0002-0832-6625"
-      ]
-    },
-    {
-      "doi": "10.1016/j.gca.2009.11.029",
-      "title": "The relationship between CK and CV chondrites",
-      "authors": "R. C. Greenwood; I. A. Franchi; A. T. Kearsley; Olivier Alard",
-      "journal": "Geochimica et Cosmochimica Acta",
-      "publisher": "Elsevier BV",
-      "year": 2009,
-      "cited": 139,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Planetary Science and Exploration",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The Open University",
-        "Natural History Museum",
-        "Centre National de la Recherche Scientifique",
-        "Géosciences Montpellier",
-        "Université Montpellier 2"
-      ],
-      "countries": [
-        "GB",
-        "FR"
-      ],
-      "rors": [
-        "05mzfcs16",
-        "039zvsn29",
-        "02feahw73",
-        "024gts110",
-        "00wh4bp03"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5025731535",
-        "https://openalex.org/A5014859290",
-        "https://openalex.org/A5003872430",
-        "https://openalex.org/A5034349319"
-      ],
-      "authorOrcids": [
-        "0000-0002-5544-8027",
-        "0000-0003-4151-0480",
-        "0009-0009-8575-8008",
-        "0000-0002-0832-6625"
       ],
       "attribution": "candidate-review",
       "verifiedBy": [
@@ -8643,6 +8613,54 @@
       ]
     },
     {
+      "doi": "10.1016/j.epsl.2007.05.014",
+      "title": "The scale and origin of the osmium isotope variations in mid-ocean ridge basalts",
+      "authors": "Abdelmouhcine Gannoun; Kevin W. Burton; I. J. Parkinson; Olivier Alard; Pierre Schiano; Louise Thomas",
+      "journal": "Earth and Planetary Science Letters",
+      "publisher": "Elsevier BV",
+      "year": 2007,
+      "cited": 168,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "The Open University",
+        "Laboratoire Magmas et Volcans",
+        "Université Blaise Pascal"
+      ],
+      "countries": [
+        "GB",
+        "FR"
+      ],
+      "rors": [
+        "05mzfcs16",
+        "02vnq7240",
+        "0119hgk08"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5108767065",
+        "https://openalex.org/A5090504767",
+        "https://openalex.org/A5027893284",
+        "https://openalex.org/A5034349319",
+        "https://openalex.org/A5029378247",
+        "https://openalex.org/A5109876856"
+      ],
+      "authorOrcids": [
+        "0000-0003-4059-730X",
+        "0000-0002-3381-7004",
+        "0000-0001-6380-7061",
+        "0000-0002-0832-6625"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0002-0832-6625"
+      ]
+    },
+    {
       "doi": "10.1016/j.epsl.2007.05.044",
       "title": "Multiple events in the Neo-Tethyan oceanic upper mantle: Evidence from Ru–Os–Ir alloys in the Luobusa and Dongqiao ophiolitic podiform chromitites, Tibet",
       "authors": "Rendeng Shi; Olivier Alard; Xiachen Zhi; Suzanne Yvette O'Reilly; Norman J. Pearson; William L. Griffin; Ming Zhang; Xiaoming Chen",
@@ -8748,54 +8766,6 @@
         "0000-0002-0832-6625",
         "0000-0002-1694-2284",
         "0000-0001-5572-3212"
-      ],
-      "attribution": "candidate-review",
-      "verifiedBy": [
-        "orcid:0000-0002-0832-6625"
-      ]
-    },
-    {
-      "doi": "10.1016/j.epsl.2007.05.014",
-      "title": "The scale and origin of the osmium isotope variations in mid-ocean ridge basalts",
-      "authors": "Abdelmouhcine Gannoun; Kevin W. Burton; I. J. Parkinson; Olivier Alard; Pierre Schiano; Louise Thomas",
-      "journal": "Earth and Planetary Science Letters",
-      "publisher": "Elsevier BV",
-      "year": 2007,
-      "cited": 167,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "The Open University",
-        "Laboratoire Magmas et Volcans",
-        "Université Blaise Pascal"
-      ],
-      "countries": [
-        "GB",
-        "FR"
-      ],
-      "rors": [
-        "05mzfcs16",
-        "02vnq7240",
-        "0119hgk08"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5108767065",
-        "https://openalex.org/A5090504767",
-        "https://openalex.org/A5027893284",
-        "https://openalex.org/A5034349319",
-        "https://openalex.org/A5029378247",
-        "https://openalex.org/A5109876856"
-      ],
-      "authorOrcids": [
-        "0000-0003-4059-730X",
-        "0000-0002-3381-7004",
-        "0000-0001-6380-7061",
-        "0000-0002-0832-6625"
       ],
       "attribution": "candidate-review",
       "verifiedBy": [
@@ -9034,7 +9004,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2006,
-      "cited": 312,
+      "cited": 313,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Astro and Planetary Science",
@@ -9858,7 +9828,7 @@
       "journal": "Journal of Analytical Atomic Spectrometry",
       "publisher": "Royal Society of Chemistry",
       "year": 2003,
-      "cited": 492,
+      "cited": 493,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Scientific Measurement and Uncertainty Evaluation; Analytical chemistry methods development",
