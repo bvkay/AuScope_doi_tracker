@@ -417,8 +417,8 @@
  {
   "network": "5E",
   "net_start": "2026-08-06T02:00:00Z",
-  "net_end": "2026-09-17T23:25:16.712Z",
-  "description": "Mt. Stromolo DAS Sensors",
+  "net_end": "2026-11-25T02:22:29.996Z",
+  "description": "Mt. Stromlo DAS Sensors",
   "doi": "10.7914/94f1-7h05",
   "comments": [
    "Chengxin Jiang, Meghan Miller, Tianwei Sun, Santiago Velasquez, Robert Pickle, Sara Klaasen, & Jack Dent. (2026). Mt. Stromlo DAS Nodes [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/94f1-7h05",
@@ -924,6 +924,16 @@
   "comments": [
    "Huw Horgan, & Paul Winberry. (2021). Kamb Ice Stream Outlet Channel [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/b1k3-3c71"
   ],
+  "operator": null,
+  "restricted": "open"
+ },
+ {
+  "network": "DU",
+  "net_start": "1995-01-01T00:00:00Z",
+  "net_end": null,
+  "description": "Seismological Association of Australia (SAA)",
+  "doi": null,
+  "comments": [],
   "operator": null,
   "restricted": "open"
  },

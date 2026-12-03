@@ -2948,8 +2948,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 5,
   "coverage_start": "2012-11-22",
-  "coverage_end": "2026-09-17",
-  "coverage_pidinst": "2012-11-22/2026-09-17",
+  "coverage_end": "2026-11-18",
+  "coverage_pidinst": "2012-11-22/2026-11-18",
   "still_deployed": false,
   "countries": [
    "AU",
@@ -5474,8 +5474,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 3,
   "coverage_start": "2012-11-21",
-  "coverage_end": "2026-09-17",
-  "coverage_pidinst": "2012-11-21/2026-09-17",
+  "coverage_end": "2026-11-18",
+  "coverage_pidinst": "2012-11-21/2026-11-18",
   "still_deployed": false,
   "countries": [
    "AU",
@@ -44570,7 +44570,7 @@
   "coverage_pidinst": "2025-08-02/",
   "still_deployed": true,
   "countries": [
-   "AUS"
+   "AU"
   ],
   "network_dois": [
    "10.7914/6e8t-6g37"
@@ -44711,10 +44711,10 @@
   "serial_reconstructed": false,
   "serial_merged": [],
   "serial_variant_conflict": false,
-  "n_deployments": 1,
-  "coverage_start": "2026-07-21",
+  "n_deployments": 2,
+  "coverage_start": "2024-10-29",
   "coverage_end": null,
-  "coverage_pidinst": "2026-07-21/",
+  "coverage_pidinst": "2024-10-29/",
   "still_deployed": true,
   "countries": [
    "AU"
@@ -44913,7 +44913,7 @@
   "coverage_pidinst": "2025-08-06/",
   "still_deployed": true,
   "countries": [
-   "AUS"
+   "AU"
   ],
   "network_dois": [
    "10.7914/6e8t-6g37"
@@ -48610,6 +48610,55 @@
  },
  {
   "attribution": "confirmed-AuScope",
+  "basis": "AuScope experiment: MATE",
+  "manufacturer": "Nanometrics",
+  "model": "Nanometrics Centaur",
+  "serial": "9983",
+  "integrated_node": false,
+  "roles": "datalogger",
+  "instrument_class": "datalogger",
+  "n_networks": 1,
+  "networks": [
+   "M8"
+  ],
+  "networks_auscope": [
+   "M8"
+  ],
+  "auscope_sites": [],
+  "network_funding": [
+   {
+    "net": "M8",
+    "epoch": "2024-01-09",
+    "funders": [
+     "AuScope"
+    ],
+    "source": "fdsn-metadata",
+    "experiment": "Australian Semi-Permanent Support Network (MATE)"
+   }
+  ],
+  "funding_names_auscope": true,
+  "networks_other": [],
+  "n_networks_other": 0,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-06",
+  "coverage_end": null,
+  "coverage_pidinst": "2026-11-06/",
+  "still_deployed": true,
+  "countries": [
+   "AU"
+  ],
+  "network_dois": [
+   "10.7914/6e8t-6g37"
+  ],
+  "raw_model_variants": [
+   "Nanometrics Centaur"
+  ]
+ },
+ {
+  "attribution": "confirmed-AuScope",
   "basis": "AuSIS Yalata Anangu School (AuScope-funded site, 2026)",
   "manufacturer": "Nanometrics",
   "model": "Nanometrics Centaur",
@@ -50271,6 +50320,55 @@
  },
  {
   "attribution": "confirmed-AuScope",
+  "basis": "AuScope experiment: MATE",
+  "manufacturer": "Nanometrics",
+  "model": "Nanometrics Trillium Compact 120s",
+  "serial": "4782",
+  "integrated_node": false,
+  "roles": "sensor",
+  "instrument_class": "broadband",
+  "n_networks": 1,
+  "networks": [
+   "M8"
+  ],
+  "networks_auscope": [
+   "M8"
+  ],
+  "auscope_sites": [],
+  "network_funding": [
+   {
+    "net": "M8",
+    "epoch": "2024-01-09",
+    "funders": [
+     "AuScope"
+    ],
+    "source": "fdsn-metadata",
+    "experiment": "Australian Semi-Permanent Support Network (MATE)"
+   }
+  ],
+  "funding_names_auscope": true,
+  "networks_other": [],
+  "n_networks_other": 0,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2024-10-29",
+  "coverage_end": null,
+  "coverage_pidinst": "2024-10-29/",
+  "still_deployed": true,
+  "countries": [
+   "AU"
+  ],
+  "network_dois": [
+   "10.7914/6e8t-6g37"
+  ],
+  "raw_model_variants": [
+   "Nanometrics Trillium Compact 120s (754 V/m/s)"
+  ]
+ },
+ {
+  "attribution": "confirmed-AuScope",
   "basis": "AuScope experiment: MARLA",
   "manufacturer": "Nanometrics",
   "model": "Nanometrics Trillium Compact 120s",
@@ -51608,7 +51706,7 @@
   "basis": "AuScope experiment: MATE",
   "manufacturer": "Nanometrics",
   "model": "Nanometrics Trillium Compact 120s",
-  "serial": "5940",
+  "serial": "6060",
   "integrated_node": false,
   "roles": "sensor",
   "instrument_class": "broadband",
@@ -53155,8 +53253,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 3,
   "coverage_start": "2020-09-23",
-  "coverage_end": "2026-09-17",
-  "coverage_pidinst": "2020-09-23/2026-09-17",
+  "coverage_end": "2026-11-18",
+  "coverage_pidinst": "2020-09-23/2026-11-18",
   "still_deployed": false,
   "countries": [
    "AU"
@@ -53199,8 +53297,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 2,
   "coverage_start": "2023-03-30",
-  "coverage_end": "2026-09-17",
-  "coverage_pidinst": "2023-03-30/2026-09-17",
+  "coverage_end": "2026-11-18",
+  "coverage_pidinst": "2023-03-30/2026-11-18",
   "still_deployed": false,
   "countries": [
    "AU"
@@ -53352,6 +53450,55 @@
   ],
   "raw_model_variants": [
    "Nanometrics Trillium Compact PostHole 120s (754 V/m/s)"
+  ]
+ },
+ {
+  "attribution": "confirmed-AuScope",
+  "basis": "AuScope experiment: MATE",
+  "manufacturer": "Nanometrics",
+  "model": "Nanometrics Trillium Compact PostHole 120s",
+  "serial": "8412",
+  "integrated_node": false,
+  "roles": "sensor",
+  "instrument_class": "broadband",
+  "n_networks": 1,
+  "networks": [
+   "M8"
+  ],
+  "networks_auscope": [
+   "M8"
+  ],
+  "auscope_sites": [],
+  "network_funding": [
+   {
+    "net": "M8",
+    "epoch": "2024-01-09",
+    "funders": [
+     "AuScope"
+    ],
+    "source": "fdsn-metadata",
+    "experiment": "Australian Semi-Permanent Support Network (MATE)"
+   }
+  ],
+  "funding_names_auscope": true,
+  "networks_other": [],
+  "n_networks_other": 0,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-06",
+  "coverage_end": null,
+  "coverage_pidinst": "2026-11-06/",
+  "still_deployed": true,
+  "countries": [
+   "AU"
+  ],
+  "network_dois": [
+   "10.7914/6e8t-6g37"
+  ],
+  "raw_model_variants": [
+   "Nanometrics Trillium Compact 120s PostHole (754 V/m/s)"
   ]
  },
  {
@@ -76290,6 +76437,672 @@
  {
   "attribution": "unattributed",
   "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453011961",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453013768",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453013770",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021420",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021433",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021601",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021608",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021833",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021849",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021851",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021874",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021882",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021888",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021920",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021927",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021942",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453021967",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 2,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "DTCC (SmartSolo)",
+  "model": "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s",
+  "serial": "453022019",
+  "integrated_node": true,
+  "roles": "sensor",
+  "instrument_class": "unclassified",
+  "n_networks": 1,
+  "networks": [
+   "5E"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "5E"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2026-11-25",
+  "coverage_end": "2026-11-25",
+  "coverage_pidinst": "2026-11-25/2026-11-25",
+  "still_deployed": false,
+  "countries": [],
+  "network_dois": [
+   "10.7914/94f1-7h05"
+  ],
+  "raw_model_variants": [
+   "IGU-16HR 3C 5 Hz geophone, 76.6 V/m/s"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
   "manufacturer": "Earth Data",
   "model": "EarthData PR6-24 (Blue Face)",
   "serial": "4261",
@@ -87842,7 +88655,7 @@
   "serial_reconstructed": false,
   "serial_merged": [],
   "serial_variant_conflict": false,
-  "n_deployments": 1,
+  "n_deployments": 2,
   "coverage_start": "2013-05-28",
   "coverage_end": null,
   "coverage_pidinst": "2013-05-28/",
@@ -91321,7 +92134,7 @@
   "serial_reconstructed": false,
   "serial_merged": [],
   "serial_variant_conflict": false,
-  "n_deployments": 1,
+  "n_deployments": 2,
   "coverage_start": "2013-05-28",
   "coverage_end": null,
   "coverage_pidinst": "2013-05-28/",
@@ -92615,6 +93428,55 @@
   "basis": "no ANSIR/AuScope record, not ANU-built",
   "manufacturer": "Guralp Systems",
   "model": "Guralp CMG-6TD",
+  "serial": "C2946",
+  "integrated_node": false,
+  "roles": "datalogger",
+  "instrument_class": "datalogger",
+  "n_networks": 1,
+  "networks": [
+   "S1"
+  ],
+  "networks_auscope": [],
+  "auscope_sites": [],
+  "network_funding": [
+   {
+    "net": "S1",
+    "epoch": "2011-09-01",
+    "funders": [
+     "ANU"
+    ],
+    "source": "fdsn-metadata",
+    "experiment": "Australian Seismometers in Schools (AUSiS)"
+   }
+  ],
+  "funding_names_auscope": false,
+  "networks_other": [
+   "S1"
+  ],
+  "n_networks_other": 1,
+  "serial_reconstructed": false,
+  "serial_merged": [],
+  "serial_variant_conflict": false,
+  "n_deployments": 1,
+  "coverage_start": "2013-08-26",
+  "coverage_end": null,
+  "coverage_pidinst": "2013-08-26/",
+  "still_deployed": true,
+  "countries": [
+   "AUS"
+  ],
+  "network_dois": [
+   "10.7914/SN/S1'"
+  ],
+  "raw_model_variants": [
+   "Guralp CMG-6TD"
+  ]
+ },
+ {
+  "attribution": "unattributed",
+  "basis": "no ANSIR/AuScope record, not ANU-built",
+  "manufacturer": "Guralp Systems",
+  "model": "Guralp CMG-6TD",
   "serial": "C2947",
   "integrated_node": false,
   "roles": "datalogger",
@@ -92742,10 +93604,10 @@
   "serial_reconstructed": false,
   "serial_merged": [],
   "serial_variant_conflict": false,
-  "n_deployments": 2,
-  "coverage_start": "2013-08-26",
+  "n_deployments": 1,
+  "coverage_start": "2013-09-02",
   "coverage_end": null,
-  "coverage_pidinst": "2013-08-26/",
+  "coverage_pidinst": "2013-09-02/",
   "still_deployed": true,
   "countries": [
    "AUS"
@@ -102207,8 +103069,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 1,
   "coverage_start": "2022-01-22",
-  "coverage_end": "2023-01-30",
-  "coverage_pidinst": "2022-01-22/2023-01-30",
+  "coverage_end": "2023-08-10",
+  "coverage_pidinst": "2022-01-22/2023-08-10",
   "still_deployed": false,
   "countries": [
    "Antarctica"
@@ -104222,8 +105084,8 @@
   "serial_variant_conflict": false,
   "n_deployments": 1,
   "coverage_start": "2022-01-22",
-  "coverage_end": "2023-01-30",
-  "coverage_pidinst": "2022-01-22/2023-01-30",
+  "coverage_end": "2023-08-10",
+  "coverage_pidinst": "2022-01-22/2023-08-10",
   "still_deployed": false,
   "countries": [
    "Antarctica"
