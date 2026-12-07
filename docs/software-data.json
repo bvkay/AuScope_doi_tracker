@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:38:51.157Z",
+  "generated": "2026-12-07T12:55:12.002Z",
   "records": [
     {
       "name": "GPlates",
@@ -13,7 +13,7 @@
       "status": "active",
       "note": "",
       "publications": 273,
-      "citations": 8103,
+      "citations": 8115,
       "earliestYear": 2012,
       "latestYear": 2026,
       "records": [
@@ -1050,7 +1050,7 @@
         {
           "doi": "10.7185/gold2025.28625",
           "title": "The AuScope EarthBank & GPlates Projects: Translational Research Infrastructure Supporting Industry-Academia Partnerships in Resource Geoscience",
-          "authors": "Brent McInnes; Bryant Ware; Fabian Kohlmann; Angus Nixon; Yoann Gréau; Ehsan Farahbakhsh; Samuel Boone; Malcolm McMillan; Hayden B. Dalton; Halimulati Ananuer; Andrew Gleadow; Barry P. Kohn; Moritz Theile; Wayne P. Noble; R. Dietmar Müller; Sara Polanco; Sabin Zahirovic; Maria Seton; Oskar Lindenmayer; Stijn Glorie; Tim Rawling; Lesley Wyborn; Geoffrey Fraser",
+          "authors": "Brent McInnes; Bryant Ware; Fabian Kohlmann; Angus Nixon; Yoann Gréau; Ehsan Farahbakhsh; Samuel Boone; Malcolm McMillan; Hayden B. Dalton; Halimulati Ananuer; Andrew Gleadow; Barry P. Kohn; Moritz Theile; Wayne P. Noble; R. Dietmar Müller; Sara Polanco; Sabin Zahirovic; Maria Seton; Oskar Lindenmayer; Stijn Glorie; Tim Rawling; Lesley A. I. Wyborn; Geoffrey Fraser",
           "year": 2025,
           "journal": "Goldschmidt2025 abstracts",
           "cited": 0,
@@ -1483,7 +1483,7 @@
           "authors": "Hugo K.H. Olierook; Denis Fougerouse; Luc Serge Doucet; Yebo Liu; Murray J. Rayner; Martin Danišík; Daniel J. Condon; Brent McInnes; A. Lynton Jaques; Noreen Joyce Evans; Bradley J. McDonald; Zheng‐Xiang Li; Christopher L. Kirkland; Celia Mayers; M.T.D. Wingate",
           "year": 2023,
           "journal": "Nature Communications",
-          "cited": 15,
+          "cited": 17,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -1613,7 +1613,7 @@
           "authors": "Thomas Gernon; Stephen M. Jones; Sascha Brune; Thea K. Hincks; Martin R. Palmer; John C. Schumacher; Rebecca M. Primiceri; Matthew Field; William L. Griffin; Suzanne Yvette O'Reilly; Derek Boswell Keir; Christopher J. Spencer; Andrew Merdith; Anne Glerum",
           "year": 2023,
           "journal": "Nature",
-          "cited": 76,
+          "cited": 78,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -2423,7 +2423,7 @@
           "authors": "R. Dietmar Müller; John Cannon; Xiaodong Qin; Robin J. Watson; Michael Gurnis; Simon E. Williams; Tobias Pfaffelmoser; Maria Seton; Samuel H. J. Russell; Sabin Zahirovic",
           "year": 2018,
           "journal": "Geochemistry Geophysics Geosystems",
-          "cited": 841,
+          "cited": 849,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -2758,8 +2758,8 @@
       ],
       "status": "active",
       "note": "",
-      "publications": 53,
-      "citations": 440,
+      "publications": 51,
+      "citations": 435,
       "earliestYear": 2020,
       "latestYear": 2026,
       "records": [
@@ -2819,16 +2819,6 @@
           "authors": "Nicolas Stoll",
           "year": 2026,
           "journal": "EGU General Assembly Conference Abstracts",
-          "cited": 0,
-          "oa": true,
-          "evidence": "text-software"
-        },
-        {
-          "doi": "10.6084/m9.figshare.33193566",
-          "title": "Our Journey from Underworld2 to Underworld3",
-          "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
-          "year": 2026,
-          "journal": "Figshare",
           "cited": 0,
           "oa": true,
           "evidence": "text-software"
@@ -3060,16 +3050,6 @@
           "year": 2024,
           "journal": "Geophysical Research Letters",
           "cited": 12,
-          "oa": true,
-          "evidence": "text-software"
-        },
-        {
-          "doi": "10.1029/2023gc011192",
-          "title": "The Impact of Velocity Update Frequency on Time Accuracy for Mantle Convection Particle Methods",
-          "authors": "S. J. Trim; S. L. Butler; Raymond J. Spiteri",
-          "year": 2024,
-          "journal": "Geochemistry Geophysics Geosystems",
-          "cited": 5,
           "oa": true,
           "evidence": "text-software"
         },
@@ -3621,7 +3601,7 @@
       "openIssues": 4,
       "createdAt": "2026-05-18T10:25:20Z",
       "updatedAt": "2026-11-12T15:58:05Z",
-      "pushedAt": "2026-12-02T10:54:36Z"
+      "pushedAt": "2026-12-07T08:54:22Z"
     },
     {
       "name": "AuScope-Cat",
@@ -3844,7 +3824,7 @@
       "openIssues": 37,
       "createdAt": "2023-09-26T00:24:06Z",
       "updatedAt": "2026-09-30T01:40:23Z",
-      "pushedAt": "2026-09-30T01:40:19Z"
+      "pushedAt": "2026-12-03T23:26:20Z"
     },
     {
       "name": "ckan-site-search",
@@ -3877,7 +3857,7 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "openIssues": 5,
+      "openIssues": 7,
       "createdAt": "2026-11-02T02:40:57Z",
       "updatedAt": "2026-11-12T03:35:48Z",
       "pushedAt": "2026-11-24T05:17:52Z"
@@ -4401,7 +4381,7 @@
       "archived": false,
       "fork": false,
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "openIssues": 0,
       "createdAt": "2016-06-27T02:29:17Z",
       "updatedAt": "2026-04-07T09:39:06Z",
@@ -4546,10 +4526,10 @@
       "fork": false,
       "stars": 9,
       "forks": 1,
-      "openIssues": 6,
+      "openIssues": 7,
       "createdAt": "2024-09-03T01:40:55Z",
       "updatedAt": "2026-11-04T05:39:32Z",
-      "pushedAt": "2026-11-21T23:20:53Z"
+      "pushedAt": "2026-12-06T09:14:25Z"
     },
     {
       "name": "software_template",
@@ -4733,7 +4713,7 @@
     }
   ],
   "githubMetadata": {
-    "generated": "2026-12-02T14:38:02.029Z",
+    "generated": "2026-12-07T12:54:49.580Z",
     "organisation": "AuScope",
     "organisationUrl": "https://github.com/AuScope",
     "source": "https://api.github.com/orgs/AuScope/repos",

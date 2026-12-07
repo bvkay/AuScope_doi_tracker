@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-02T14:38:51.022Z",
+  "generated": "2026-12-07T12:55:11.857Z",
   "pillars": {
     "publications": {
-      "total": 3306,
-      "citations": 78503,
+      "total": 3321,
+      "citations": 78699,
       "verified": 46,
-      "candidate": 129,
+      "candidate": 130,
       "attributed": {
-        "pubs": 783,
-        "citations": 23898
+        "pubs": 784,
+        "citations": 24036
       },
       "software": {
-        "pubs": 306,
-        "citations": 7297
+        "pubs": 304,
+        "citations": 7292
       },
       "unverified": {
-        "pubs": 2217,
-        "citations": 47308
+        "pubs": 2233,
+        "citations": 47371
       }
     },
     "datasets": {
-      "total": 326,
+      "total": 329,
       "byPlatform": {
         "EarthBank": 65,
         "AuScope Data Repository": 6,
-        "AusPass": 87,
+        "AusPass": 90,
         "NCI MT": 141,
         "NCI DAS": 4,
         "NCI MATE": 15,
@@ -56,7 +56,7 @@
       "source": "EarthBank DataCite records"
     },
     "stations": {
-      "total": 4200,
+      "total": 4230,
       "source": "AusPass FDSN station service"
     },
     "instruments": {
@@ -110,7 +110,7 @@
     "ausis": {
       "stations": 54,
       "active": 51,
-      "streaming": 0,
+      "streaming": 48,
       "networkDoi": "10.7914/SN/S1",
       "since": 2011
     },

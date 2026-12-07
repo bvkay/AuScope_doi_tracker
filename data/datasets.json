@@ -1,8 +1,8 @@
 {
   "metadata": {
     "type": "datasets",
-    "last_updated": "2026-12-02T14:04:46.654Z",
-    "total_count": 477
+    "last_updated": "2026-12-07T12:38:13.256Z",
+    "total_count": 480
   },
   "records": [
     {
@@ -1478,6 +1478,14 @@
       "type": "Seismic Network"
     },
     {
+      "code": "8G",
+      "name": "Broadband and node-type sensors deployed with the aim of understanding ice sheets, the ice-bedrock interface zone, and Earth-ice interactions in Dronning Maud Land and Coats Land, Antarctica.",
+      "year": 2024,
+      "doi": "10.7914/j9cq-xd60",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
       "code": "8J",
       "name": "SQEAL (South Queensland Eastern Australia Linkage, part of WOMBAT)",
       "year": 2012,
@@ -1498,6 +1506,14 @@
       "name": "MULGA",
       "year": 2016,
       "doi": "10.7914/SN/8M_2016",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
+      "code": "8T",
+      "name": "Broadband seismic network located around the flanks of the Denman Glacier, and adjacent areas, East Antarctica.",
+      "year": 2023,
+      "doi": "10.7914/fm8g-ka82",
       "platform": "AusPass",
       "type": "Seismic Network"
     },
@@ -1626,6 +1642,14 @@
       "name": "Casey-Wilkins Adaptable Array",
       "year": 2022,
       "doi": "10.7914/fa5t-3w59",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
+      "code": "ZB",
+      "name": "Broadband seismic network, aiming to provide data to constrain the plate tectonic foundations, ice sheet structures, and glacier processes of the Vanderford-Totten Glacier System.",
+      "year": 2024,
+      "doi": "10.7914/z5cs-gc70",
       "platform": "AusPass",
       "type": "Seismic Network"
     },
