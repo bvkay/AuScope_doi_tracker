@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-08T13:56:36.740Z",
+  "generated": "2026-12-09T06:20:24.532Z",
   "pillars": {
     "publications": {
-      "total": 3443,
-      "citations": 79301,
-      "verified": 46,
+      "total": 3374,
+      "citations": 78956,
+      "verified": 49,
       "candidate": 130,
       "attributed": {
-        "pubs": 784,
-        "citations": 24049
+        "pubs": 787,
+        "citations": 24102
       },
       "software": {
-        "pubs": 304,
+        "pubs": 305,
         "citations": 7294
       },
       "unverified": {
-        "pubs": 2355,
-        "citations": 47958
+        "pubs": 2282,
+        "citations": 47560
       }
     },
     "datasets": {
-      "total": 329,
+      "total": 324,
       "byPlatform": {
         "EarthBank": 65,
         "AuScope Data Repository": 6,
         "AusPass": 90,
-        "NCI MT": 141,
+        "NCI MT": 136,
         "NCI DAS": 4,
         "NCI MATE": 15,
         "NVCL": 8
       },
       "collections": {
-        "NCI MT": 100,
-        "NCI DAS": 3,
+        "NCI MT": 98,
+        "NCI DAS": 2,
         "NVCL": 1
       },
       "fairAvg": {
@@ -110,7 +110,7 @@
     "ausis": {
       "stations": 54,
       "active": 51,
-      "streaming": 49,
+      "streaming": 48,
       "networkDoi": "10.7914/SN/S1",
       "since": 2011
     },

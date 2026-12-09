@@ -1,8 +1,8 @@
 {
   "metadata": {
     "type": "datasets",
-    "last_updated": "2026-12-07T12:38:13.256Z",
-    "total_count": 480
+    "last_updated": "2026-12-09T05:58:11.669Z",
+    "total_count": 472
   },
   "records": [
     {
@@ -2714,10 +2714,10 @@
       "parentDoi": "10.25914/bzd5-n780"
     },
     {
-      "doi": "10.25914/x24a-4f52",
+      "doi": "",
       "name": "Magnetotelluric surveys of the Eyre Peninsula and Kangaroo Island, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) Extension (Level 0 products)",
       "authors": "",
-      "year": 2025,
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -2735,7 +2735,7 @@
       "type": "Dataset",
       "nciUuid": "f9610_7293_9440_0719",
       "childCount": 0,
-      "parentDoi": "10.25914/x24a-4f52"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/sdda-3d30",
@@ -2747,19 +2747,7 @@
       "type": "Dataset",
       "nciUuid": "f9165_8380_0765_3062",
       "childCount": 0,
-      "parentDoi": "10.25914/x24a-4f52"
-    },
-    {
-      "doi": "10.25914/0w9a-jw43",
-      "name": "Magnetotelluric surveys of the Eyre Peninsula and Kangaroo Island, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) Extension (Level 0 concatenated MTH5 time series per run)",
-      "authors": "Rees, Nigel, Hollmann, Hannes, Goleby, Bruce",
-      "year": 2025,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f2154_6324_3325_2732",
-      "childCount": 0,
-      "parentDoi": "10.25914/x24a-4f52"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/d2mf-h553",
@@ -2834,10 +2822,10 @@
       "parentDoi": "10.25914/bzd5-n780"
     },
     {
-      "doi": "10.25914/t2jj-xb16",
+      "doi": "",
       "name": "Magnetotelluric surveys of the Flinders Ranges, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (Level 0 products)",
       "authors": "",
-      "year": 2025,
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -2855,7 +2843,7 @@
       "type": "Dataset",
       "nciUuid": "f7862_3221_3087_1197",
       "childCount": 0,
-      "parentDoi": "10.25914/t2jj-xb16"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/9tva-fv38",
@@ -2867,19 +2855,7 @@
       "type": "Dataset",
       "nciUuid": "f3425_3884_3135_1762",
       "childCount": 0,
-      "parentDoi": "10.25914/t2jj-xb16"
-    },
-    {
-      "doi": "10.25914/jm8p-yn76",
-      "name": "Magnetotelluric surveys of the Flinders Ranges, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (Level 0 concatenated MTH5 time series per run)",
-      "authors": "Rees, Nigel, Hollmann, Hannes, Goleby, Bruce",
-      "year": 2025,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f4140_6441_2482_3926",
-      "childCount": 0,
-      "parentDoi": "10.25914/t2jj-xb16"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/barh-5z87",
@@ -2954,10 +2930,10 @@
       "parentDoi": "10.25914/bzd5-n780"
     },
     {
-      "doi": "10.25914/qkw4-me57",
+      "doi": "",
       "name": "Magnetotelluric surveys of the Gawler Craton, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (Level 0 products)",
       "authors": "",
-      "year": 2025,
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -2975,7 +2951,7 @@
       "type": "Dataset",
       "nciUuid": "f7815_9842_6214_0706",
       "childCount": 0,
-      "parentDoi": "10.25914/qkw4-me57"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/2wxz-xj05",
@@ -2987,7 +2963,7 @@
       "type": "Dataset",
       "nciUuid": "f8248_4913_5948_6800",
       "childCount": 0,
-      "parentDoi": "10.25914/qkw4-me57"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/z8xw-2t04",
@@ -2999,7 +2975,7 @@
       "type": "Dataset",
       "nciUuid": "f2604_9627_9709_5228",
       "childCount": 0,
-      "parentDoi": "10.25914/qkw4-me57"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/a2vr-2w35",
@@ -3038,18 +3014,6 @@
       "parentDoi": "10.25914/bnhe-3w04"
     },
     {
-      "doi": "10.25914/edtd-r822",
-      "name": "Magnetotelluric surveys of the Gawler Craton, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (GSSA Level 2 EDI transfer functions)",
-      "authors": "Thiel, Stephan, Brand, Kate E.",
-      "year": 2023,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f2375_0871_2570_5353",
-      "childCount": 0,
-      "parentDoi": "10.25914/tmwb-b993"
-    },
-    {
       "doi": "10.25914/6pbq-sc87",
       "name": "Magnetotelluric surveys of the Gawler Craton, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (packed raw time series archive)",
       "authors": "Graham Heinson, Goleby, Bruce, Brand, Kate E., Thiel, Stephan, Boren, Goran, Mawby, Philippa, Axford, Geoffrey",
@@ -3062,10 +3026,10 @@
       "parentDoi": "10.25914/bnhe-3w04"
     },
     {
-      "doi": "10.25914/8ytm-bn46",
+      "doi": "",
       "name": "Magnetotelluric surveys of the Northern Flinders Ranges, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP)",
       "authors": "",
-      "year": 2023,
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -3083,7 +3047,7 @@
       "type": "Dataset",
       "nciUuid": "f0499_9780_4390_8903",
       "childCount": 3,
-      "parentDoi": "10.25914/8ytm-bn46"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/cb2w-m511",
@@ -3131,7 +3095,7 @@
       "type": "Dataset",
       "nciUuid": "f8367_4642_9167_1313",
       "childCount": 1,
-      "parentDoi": "10.25914/8ytm-bn46"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/4t68-3916",
@@ -3146,18 +3110,6 @@
       "parentDoi": "10.25914/mqfy-fn71"
     },
     {
-      "doi": "10.25914/bxag-e029",
-      "name": "Magnetotelluric surveys of the Northern Flinders Ranges, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (Level 2 products)",
-      "authors": "",
-      "year": 2023,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f8809_5466_3134_8421",
-      "childCount": 1,
-      "parentDoi": "10.25914/8ytm-bn46"
-    },
-    {
       "doi": "10.25914/07yq-1486",
       "name": "Magnetotelluric surveys of the Northern Flinders Ranges, South Australia as part of the Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) (GSSA Level 2 EDI transfer functions)",
       "authors": "Thiel, Stephan, Brand, Kate E.",
@@ -3167,7 +3119,7 @@
       "type": "Dataset",
       "nciUuid": "f8110_6199_1765_7516",
       "childCount": 0,
-      "parentDoi": "10.25914/bxag-e029"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/pj9d-0w45",
@@ -3179,7 +3131,7 @@
       "type": "Dataset",
       "nciUuid": "f8135_7526_6092_0337",
       "childCount": 0,
-      "parentDoi": "10.25914/8ytm-bn46"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/r1yv-qe70",
@@ -3254,10 +3206,10 @@
       "parentDoi": "10.25914/c97s-td09"
     },
     {
-      "doi": "10.25914/wg8s-ph17",
+      "doi": "",
       "name": "Magnetotelluric surveys of mainland Tasmania and Flinders Island as part of the AusLAMP project, 2016 (Level 2 products)",
-      "authors": "Ostersen, Thomas, Reading, Anya, Duffett, Mark",
-      "year": 2023,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -3275,7 +3227,7 @@
       "type": "Dataset",
       "nciUuid": "f8770_3815_6380_3910",
       "childCount": 0,
-      "parentDoi": "10.25914/wg8s-ph17"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/pa4a-vb95",
@@ -3287,7 +3239,7 @@
       "type": "Dataset",
       "nciUuid": "f4399_4717_5515_3430",
       "childCount": 0,
-      "parentDoi": "10.25914/wg8s-ph17"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/m8bb-xx89",
@@ -3374,10 +3326,10 @@
       "parentDoi": "10.25914/d2zj-6r93"
     },
     {
-      "doi": "10.25914/yyg7-e549",
+      "doi": "",
       "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within South Australia, 2016 to 2018 (Level 0 concatenated NetCDF time series)",
-      "authors": "Graham Heinson",
-      "year": 2022,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -3494,18 +3446,6 @@
       "parentDoi": "10.25914/nkv1-p133"
     },
     {
-      "doi": "10.25914/4bqa-8n73",
-      "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within the Northern Territory, 2016 to 2018 (Level 0 concatenated ASCII time series per run)",
-      "authors": "Rees, Nigel",
-      "year": 2023,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f1071_2622_2768_2063",
-      "childCount": 0,
-      "parentDoi": "10.25914/nkv1-p133"
-    },
-    {
       "doi": "10.25914/5jat-s522",
       "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within the Northern Territory, 2016 to 2018 (Level 0 concatenated MTH5 time series per run)",
       "authors": "Rees, Nigel",
@@ -3614,18 +3554,6 @@
       "parentDoi": "10.25914/rrm2-b189"
     },
     {
-      "doi": "10.25914/hsg2-xr53",
-      "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within Western Australia, 2016 to 2018 (Level 0 products)",
-      "authors": "Graham Heinson",
-      "year": 2022,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f2209_1399_1623_3753",
-      "childCount": 4,
-      "parentDoi": "10.25914/9c6r-vt07"
-    },
-    {
       "doi": "10.25914/fs74-4g06",
       "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within Western Australia, 2016 to 2018 (Level 0 concatenated ASCII time series per day)",
       "authors": "Graham Heinson",
@@ -3635,7 +3563,7 @@
       "type": "Dataset",
       "nciUuid": "f0076_5078_8760_9705",
       "childCount": 0,
-      "parentDoi": "10.25914/hsg2-xr53"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/4gx2-as41",
@@ -3647,7 +3575,7 @@
       "type": "Dataset",
       "nciUuid": "f8344_8300_7574_9188",
       "childCount": 0,
-      "parentDoi": "10.25914/hsg2-xr53"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/9y8g-9x90",
@@ -3659,7 +3587,7 @@
       "type": "Dataset",
       "nciUuid": "f6810_0073_5770_9956",
       "childCount": 0,
-      "parentDoi": "10.25914/hsg2-xr53"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/45ya-yg14",
@@ -3671,7 +3599,7 @@
       "type": "Dataset",
       "nciUuid": "f6893_0987_4296_2909",
       "childCount": 0,
-      "parentDoi": "10.25914/hsg2-xr53"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/b6mr-9555",
@@ -3732,18 +3660,6 @@
       "nciUuid": "f1653_0666_0191_1310",
       "childCount": 0,
       "parentDoi": "10.25914/p8rw-4633"
-    },
-    {
-      "doi": "10.25914/aj1k-fj69",
-      "name": "Magnetotelluric surveys of the AusLAMP Musgraves Province within Western Australia, 2016 to 2018 (packed raw time series archive)",
-      "authors": "Graham Heinson",
-      "year": 2022,
-      "platform": "NCI",
-      "subset": "MT",
-      "type": "Dataset",
-      "nciUuid": "f0054_7163_4885_8239",
-      "childCount": 0,
-      "parentDoi": "10.25914/9c6r-vt07"
     },
     {
       "doi": "10.25914/nxxw-wd19",
@@ -3854,10 +3770,10 @@
       "parentDoi": "10.25914/fyrh-v157"
     },
     {
-      "doi": "10.25914/5cpp-dh20",
+      "doi": "",
       "name": "Magnetotelluric surveys for glacier process investigations in East Antarctica - Denman Transect (Level 2 products)",
-      "authors": "Manassero,  Maria Constanza, Selway, Kate, St�l, Tobias, Reading, Anya",
-      "year": 2025,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -3875,7 +3791,7 @@
       "type": "Dataset",
       "nciUuid": "f9014_5233_4092_1749",
       "childCount": 0,
-      "parentDoi": "10.25914/5cpp-dh20"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/8r85-2t36",
@@ -3938,10 +3854,10 @@
       "parentDoi": "10.4225/41/5a618c3ae30ab"
     },
     {
-      "doi": "10.25914/q9p9-q215",
+      "doi": "",
       "name": "Magnetotelluric surveys of New South Wales (long period)",
-      "authors": "Graham Heinson",
-      "year": 2022,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -3959,7 +3875,7 @@
       "type": "Dataset",
       "nciUuid": "f3255_8631_1527_1222",
       "childCount": 0,
-      "parentDoi": "10.25914/q9p9-q215"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a79331620a5c",
@@ -3971,7 +3887,7 @@
       "type": "Dataset",
       "nciUuid": "f4854_7468_8156_1783",
       "childCount": 0,
-      "parentDoi": "10.25914/q9p9-q215"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7933c881dbc",
@@ -4058,10 +3974,10 @@
       "parentDoi": "10.25914/hmcw-yx66"
     },
     {
-      "doi": "10.25914/5bea5a4790abf",
+      "doi": "",
       "name": "Magnetotelluric survey (time series) of the Beresford Spring, 2010",
-      "authors": "Graham Heinson",
-      "year": 2019,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -4154,10 +4070,10 @@
       "parentDoi": "10.25914/hmcw-yx66"
     },
     {
-      "doi": "10.25914/0s9d-8d34",
+      "doi": "",
       "name": "Magnetotelluric surveys of South Australia (long period)",
-      "authors": "Graham Heinson",
-      "year": 2022,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -4175,7 +4091,7 @@
       "type": "Dataset",
       "nciUuid": "f5690_3853_5111_1376",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7936e8be23e",
@@ -4187,7 +4103,7 @@
       "type": "Dataset",
       "nciUuid": "f2758_1893_6142_7998",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a793a9be546a",
@@ -4199,7 +4115,7 @@
       "type": "Dataset",
       "nciUuid": "f7411_9337_5144_6782",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7a2a4aa5ac6",
@@ -4211,7 +4127,7 @@
       "type": "Dataset",
       "nciUuid": "f8604_4628_7876_3622",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7a2b38afd16",
@@ -4223,7 +4139,7 @@
       "type": "Dataset",
       "nciUuid": "f2947_2974_5355_4724",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a793d8ce7b9f",
@@ -4235,7 +4151,7 @@
       "type": "Dataset",
       "nciUuid": "f2667_6129_8835_8241",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7a2aaf9f179",
@@ -4247,7 +4163,7 @@
       "type": "Dataset",
       "nciUuid": "f6255_3737_4382_1461",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a79352235280",
@@ -4259,7 +4175,7 @@
       "type": "Dataset",
       "nciUuid": "f3211_3544_3604_8321",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a793fd9965e1",
@@ -4271,19 +4187,19 @@
       "type": "Dataset",
       "nciUuid": "f3803_8989_5135_6300",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
-      "doi": "10.4225/41/5a793e3a2a432",
+      "doi": "",
       "name": "Magnetotelluric survey in Roxby Downs, SA, conducted in 2009",
-      "authors": "Graham Heinson",
-      "year": 2019,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
       "nciUuid": "f3943_6259_3739_8934",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a79359851799",
@@ -4295,7 +4211,7 @@
       "type": "Dataset",
       "nciUuid": "f7716_2136_7221_1329",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a793cf3914b0",
@@ -4307,7 +4223,7 @@
       "type": "Dataset",
       "nciUuid": "f2251_1833_1157_9991",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7937a1c0670",
@@ -4319,7 +4235,7 @@
       "type": "Dataset",
       "nciUuid": "f3110_9371_7634_9145",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a793c89a815d",
@@ -4331,7 +4247,7 @@
       "type": "Dataset",
       "nciUuid": "f4104_1257_3566_3912",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a79366bbdf90",
@@ -4343,7 +4259,7 @@
       "type": "Dataset",
       "nciUuid": "f5652_7712_4276_8823",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a79388f6a728",
@@ -4355,7 +4271,7 @@
       "type": "Dataset",
       "nciUuid": "f4053_7392_1661_3697",
       "childCount": 0,
-      "parentDoi": "10.25914/0s9d-8d34"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7a2b9f1f3dc",
@@ -4394,10 +4310,10 @@
       "parentDoi": "10.25914/0ped-yh77"
     },
     {
-      "doi": "10.4225/41/5a7a2c8449efc",
+      "doi": "",
       "name": "Magnetotelluric surveys in Victoria",
-      "authors": "Graham Heinson",
-      "year": 2019,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -4415,7 +4331,7 @@
       "type": "Dataset",
       "nciUuid": "f6650_9768_0798_3422",
       "childCount": 1,
-      "parentDoi": "10.4225/41/5a7a2c8449efc"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/5cc294e09b204",
@@ -4439,7 +4355,7 @@
       "type": "Dataset",
       "nciUuid": "f9948_1265_3879_3673",
       "childCount": 2,
-      "parentDoi": "10.4225/41/5a7a2c8449efc"
+      "parentDoi": ""
     },
     {
       "doi": "10.4225/41/5a7a2e3e3a0a5",
@@ -4514,10 +4430,10 @@
       "parentDoi": "10.25914/5b98b2782538c"
     },
     {
-      "doi": "10.25914/5bea5b1b825d7",
+      "doi": "",
       "name": "The Capricorn Orogen long-period magnetotelluric (MT) transect (time series)",
-      "authors": "Graham Heinson",
-      "year": 2019,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MT",
       "type": "Dataset",
@@ -4630,20 +4546,8 @@
       "subset": "DAS",
       "type": "Dataset",
       "nciUuid": "f1569_5260_6502_2433",
-      "childCount": 1,
-      "parentDoi": ""
-    },
-    {
-      "doi": "10.25914/nn3w-d141",
-      "name": "South Island Seismology at the Speed of Light Experiment (SISSLE) - Level 1 Decimated Data",
-      "authors": "Townend, John, Lai, Voon Hui, Miller, Meghan",
-      "year": 2026,
-      "platform": "NCI",
-      "subset": "DAS",
-      "type": "Dataset",
-      "nciUuid": "f2381_8931_8909_7373",
       "childCount": 0,
-      "parentDoi": "10.25914/tzyp-dy03"
+      "parentDoi": ""
     },
     {
       "doi": "10.25914/x7h8-4a33",
@@ -4694,13 +4598,13 @@
       "parentDoi": ""
     },
     {
-      "doi": "10.25914/4m82-y773",
+      "doi": "",
       "name": "Flexural isostatic response of continental-scale deltas to climatically driven sea level changes",
-      "authors": "Polanco, Sara, Blum, Michael, Salles, Tristan, Frederick, Bruce C., Farrington, Rebecca, Ding, Xuesong, Mather, Ben, Mallard, Claire A., Moresi, Louis-Noel",
-      "year": 2024,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MATE",
-      "type": "Model",
+      "type": "Dataset",
       "nciUuid": "f7744_0555_1713_0130",
       "childCount": 0,
       "parentDoi": ""
@@ -4814,13 +4718,13 @@
       "parentDoi": ""
     },
     {
-      "doi": "10.25914/aaen-nc33",
+      "doi": "",
       "name": "Timing of partial melting and granulite formation during the genesis of high to ultra high temperature terranes: Insight from numerical experiments",
-      "authors": "Cenki, Benedicte, Rey, Patrice, Arcay, Diane, Giordani, Julian",
-      "year": 2024,
+      "authors": "",
+      "year": null,
       "platform": "NCI",
       "subset": "MATE",
-      "type": "Model",
+      "type": "Dataset",
       "nciUuid": "f4131_4383_5223_1765",
       "childCount": 0,
       "parentDoi": ""

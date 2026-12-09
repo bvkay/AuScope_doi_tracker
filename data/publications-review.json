@@ -1,10 +1,10 @@
 {
   "metadata": {
     "type": "review",
-    "last_updated": "2026-12-07T12:39:15.847Z",
-    "total_count": 257,
+    "last_updated": "2026-12-09T05:59:00.181Z",
+    "total_count": 259,
     "by_tier": {
-      "candidate-review": 257
+      "candidate-review": 259
     }
   },
   "records": [
@@ -821,7 +821,6 @@
       "authorCount": 8,
       "institutions": [
         "Institute of Earth Sciences, Academia Sinica",
-        "Academia Sinica",
         "Centre National de la Recherche Scientifique",
         "Université de Montpellier",
         "Géosciences Montpellier",
@@ -842,7 +841,6 @@
       ],
       "rors": [
         "03c4nqn69",
-        "05bxb3784",
         "02feahw73",
         "051escj72",
         "024gts110",
@@ -1543,7 +1541,6 @@
       "authorCount": 4,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Géosciences Montpellier",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Macquarie University"
@@ -1554,7 +1551,6 @@
       ],
       "rors": [
         "02feahw73",
-        "051escj72",
         "024gts110",
         "03nk9pp38",
         "01sf06y89"
@@ -1778,6 +1774,7 @@
         "Géosciences Montpellier",
         "Macquarie University",
         "Université Clermont Auvergne",
+        "Observatoire de Physique du Globe de Clermont-Ferrand",
         "Laboratoire Magmas et Volcans",
         "Institut de Recherche pour le Développement"
       ],
@@ -1791,6 +1788,7 @@
         "024gts110",
         "01sf06y89",
         "01a8ajp46",
+        "01bch8q67",
         "02vnq7240",
         "05q3vnk25"
       ],
@@ -1829,6 +1827,7 @@
         "Centre de Recherches Pétrographiques et Géochimiques",
         "Université de Lorraine",
         "Macquarie University",
+        "Université de Montpellier",
         "Géosciences Montpellier"
       ],
       "countries": [
@@ -1840,6 +1839,7 @@
         "011nqat45",
         "04vfs2w97",
         "01sf06y89",
+        "051escj72",
         "024gts110"
       ],
       "authorIds": [
@@ -2196,6 +2196,39 @@
       "verifiedBy": [
         "orcid:0000-0002-8841-4384",
         "orcid:0000-0001-5494-2296"
+      ]
+    },
+    {
+      "doi": "10.1080/14432471.2021.1907919",
+      "title": "ASEG branch news",
+      "authors": "Ben Kay; Mark Duffett; Thong Huynh; Todd Mojesky; Marina Costelloe; Stephanie Kovach; James Alderman",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2021,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 7,
+      "institutions": [],
+      "countries": [],
+      "rors": [],
+      "authorIds": [
+        "https://openalex.org/A5075856575",
+        "https://openalex.org/A5102474634",
+        "https://openalex.org/A5073622473",
+        "https://openalex.org/A5020854086",
+        "https://openalex.org/A5017818817"
+      ],
+      "authorOrcids": [
+        "0000-0002-9738-7277"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0002-9738-7277"
       ]
     },
     {
@@ -3011,7 +3044,7 @@
       "journal": "Journal of Analytical Atomic Spectrometry",
       "publisher": "Royal Society of Chemistry",
       "year": 2020,
-      "cited": 88,
+      "cited": 87,
       "type": "article",
       "isOA": "No",
       "subject": "Analytical chemistry methods development; Geological and Geochemical Analysis; Laser-induced spectroscopy and plasma",
@@ -3048,7 +3081,7 @@
       "journal": "Journal of Archaeological Science",
       "publisher": "Elsevier BV",
       "year": 2020,
-      "cited": 44,
+      "cited": 39,
       "type": "article",
       "isOA": "No",
       "subject": "Metallurgy and Cultural Artifacts; Cultural Heritage Materials Analysis; Archaeology and Historical Studies",
@@ -3126,7 +3159,8 @@
         "Sidi Mohamed Ben Abdellah University",
         "Laboratoire HydroSciences Montpellier",
         "Institut de Recherche pour le Développement",
-        "Université Mohammed VI Polytechnique"
+        "Université Mohammed VI Polytechnique",
+        "Université Moulay Ismail de Meknes"
       ],
       "countries": [
         "FR",
@@ -3139,7 +3173,8 @@
         "04efg9a07",
         "00aycez97",
         "05q3vnk25",
-        "03xc55g68"
+        "03xc55g68",
+        "04cnscd67"
       ],
       "authorIds": [
         "https://openalex.org/A5019200880",
@@ -3295,7 +3330,6 @@
         "China University of Geosciences (Beijing)",
         "Universidad de Granada",
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Géosciences Montpellier"
       ],
       "countries": [
@@ -3311,7 +3345,6 @@
         "04q6c7p66",
         "04njjy449",
         "02feahw73",
-        "051escj72",
         "024gts110"
       ],
       "authorIds": [
@@ -3550,7 +3583,7 @@
       "journal": "University of California Press eBooks",
       "publisher": "University of California Press",
       "year": 2019,
-      "cited": 3,
+      "cited": 2,
       "type": "reference entry",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geological Studies and Exploration",
@@ -3715,6 +3748,7 @@
         "Géosciences Montpellier",
         "Institute of Geochemistry and Petrology",
         "Université de Lorraine",
+        "Université de Montpellier",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Macquarie University"
       ],
@@ -3739,6 +3773,7 @@
         "024gts110",
         "057rvn534",
         "04vfs2w97",
+        "051escj72",
         "03nk9pp38",
         "01sf06y89"
       ],
@@ -3896,6 +3931,7 @@
         "Macquarie University",
         "Goethe University Frankfurt",
         "Centre National de la Recherche Scientifique",
+        "Université de Montpellier",
         "Géosciences Montpellier",
         "Johannes Gutenberg University Mainz"
       ],
@@ -3909,6 +3945,7 @@
         "01sf06y89",
         "04cvxnb49",
         "02feahw73",
+        "051escj72",
         "024gts110",
         "023b0x485"
       ],
@@ -3951,6 +3988,7 @@
         "Centre de Recherches Pétrographiques et Géochimiques",
         "Université de Lorraine",
         "Macquarie University",
+        "Université de Montpellier",
         "Géosciences Montpellier"
       ],
       "countries": [
@@ -3962,6 +4000,7 @@
         "011nqat45",
         "04vfs2w97",
         "01sf06y89",
+        "051escj72",
         "024gts110"
       ],
       "authorIds": [
@@ -4141,7 +4180,7 @@
       "journal": "Public Health Nutrition",
       "publisher": "Cambridge University Press",
       "year": 2018,
-      "cited": 69,
+      "cited": 66,
       "type": "article",
       "isOA": "Yes",
       "subject": "Food Security and Health in Diverse Populations; Health disparities and outcomes; Employment and Welfare Studies",
@@ -4268,7 +4307,6 @@
       "authorCount": 5,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Australian Research Council",
         "Sorbonne Université",
         "Muséum national d'Histoire naturelle",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
@@ -4284,7 +4322,6 @@
       ],
       "rors": [
         "02feahw73",
-        "05mmh0f86",
         "02en5vm52",
         "03wkt5x30",
         "03nk9pp38",
@@ -4330,6 +4367,7 @@
       "authorCount": 7,
       "institutions": [
         "Centre National de la Recherche Scientifique",
+        "Université de Montpellier",
         "Géosciences Montpellier",
         "Bureau de Recherches Géologiques et Minières"
       ],
@@ -4338,6 +4376,7 @@
       ],
       "rors": [
         "02feahw73",
+        "051escj72",
         "024gts110",
         "05hnb7x64"
       ],
@@ -4381,6 +4420,7 @@
       "authorCount": 3,
       "institutions": [
         "Centre National de la Recherche Scientifique",
+        "Université de Montpellier",
         "Géosciences Montpellier",
         "Macquarie University"
       ],
@@ -4390,6 +4430,7 @@
       ],
       "rors": [
         "02feahw73",
+        "051escj72",
         "024gts110",
         "01sf06y89"
       ],
@@ -4428,6 +4469,7 @@
         "Max Planck Institute for Chemistry",
         "Macquarie University",
         "Centre National de la Recherche Scientifique",
+        "Université de Montpellier",
         "Géosciences Montpellier"
       ],
       "countries": [
@@ -4442,6 +4484,7 @@
         "02f5b7n18",
         "01sf06y89",
         "02feahw73",
+        "051escj72",
         "024gts110"
       ],
       "authorIds": [
@@ -4653,7 +4696,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2016,
-      "cited": 45,
+      "cited": 43,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; earthquake and tectonic studies; Geological and Geophysical Studies",
@@ -4742,7 +4785,7 @@
       "journal": "Seismological Research Letters",
       "publisher": "Seismological Society of America",
       "year": 2016,
-      "cited": 23,
+      "cited": 22,
       "type": "article",
       "isOA": "No",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Seismic Waves and Analysis",
@@ -4835,7 +4878,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2015,
-      "cited": 81,
+      "cited": 79,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; High-pressure geophysics and materials",
@@ -5306,7 +5349,6 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "Canadian Institute for Theoretical Astrophysics",
-        "Muséum national d'Histoire naturelle",
         "Institut de minéralogie, de physique des matériaux et de cosmochimie",
         "Géosciences Montpellier",
         "Université Montpellier 2"
@@ -5318,7 +5360,6 @@
       "rors": [
         "02feahw73",
         "0265wc016",
-        "03wkt5x30",
         "05abgg682",
         "024gts110",
         "00wh4bp03"
@@ -5380,7 +5421,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2014,
-      "cited": 150,
+      "cited": 148,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; earthquake and tectonic studies",
@@ -5391,6 +5432,7 @@
       "institutions": [
         "Roma Tre University",
         "University of Southern California",
+        "Istituto Nazionale di Geofisica e Vulcanologia",
         "ETH Zurich"
       ],
       "countries": [
@@ -5401,6 +5443,7 @@
       "rors": [
         "05vf0dg29",
         "03taz7m60",
+        "00qps9a02",
         "05a28rw58"
       ],
       "authorIds": [
@@ -5889,7 +5932,6 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "University of Sciences and Technology Houari Boumediene",
-        "Université de Montpellier",
         "Géosciences Montpellier",
         "Université Montpellier 2"
       ],
@@ -5900,7 +5942,6 @@
       "rors": [
         "02feahw73",
         "02kb89c09",
-        "051escj72",
         "024gts110",
         "00wh4bp03"
       ],
@@ -6040,7 +6081,7 @@
       "title": "Sustainable Management of our Basin Contained Crustal Services - An Australian Perspective",
       "authors": "Tim Rawling; Mike Sandiford",
       "journal": "Proceedings",
-      "publisher": "",
+      "publisher": "EAGE Publications bv",
       "year": 2013,
       "cited": 0,
       "type": "conference paper",
@@ -6169,13 +6210,15 @@
       ],
       "authorCount": 5,
       "institutions": [
-        "University of Southern California"
+        "University of Southern California",
+        "Cabot (United States)"
       ],
       "countries": [
         "US"
       ],
       "rors": [
-        "03taz7m60"
+        "03taz7m60",
+        "00ag9jk61"
       ],
       "authorIds": [
         "https://openalex.org/A5026672994",
@@ -6211,13 +6254,15 @@
       ],
       "authorCount": 4,
       "institutions": [
-        "University of Southern California"
+        "University of Southern California",
+        "Aeras"
       ],
       "countries": [
         "US"
       ],
       "rors": [
-        "03taz7m60"
+        "03taz7m60",
+        "015facm29"
       ],
       "authorIds": [
         "https://openalex.org/A5087522464",
@@ -6336,10 +6381,8 @@
       "authorCount": 5,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "University of Toronto",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
         "Canadian Institute for Theoretical Astrophysics",
-        "Muséum national d'Histoire naturelle",
         "École Normale Supérieure - PSL",
         "Géosciences Montpellier",
         "Université Montpellier 2",
@@ -6353,10 +6396,8 @@
       ],
       "rors": [
         "02feahw73",
-        "03dbr7087",
         "00nwtj239",
         "0265wc016",
-        "03wkt5x30",
         "05a0dhs15",
         "024gts110",
         "00wh4bp03",
@@ -6457,9 +6498,9 @@
       "authorCount": 6,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Géosciences Montpellier",
         "École Normale Supérieure de Kouba",
+        "Université Montpellier 2",
         "University of Sciences and Technology Houari Boumediene",
         "University of Abou Bekr Belkaïd"
       ],
@@ -6469,9 +6510,9 @@
       ],
       "rors": [
         "02feahw73",
-        "051escj72",
         "024gts110",
         "03kh2rb68",
+        "00wh4bp03",
         "02kb89c09",
         "00jsjm362"
       ],
@@ -6625,7 +6666,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2012,
-      "cited": 54,
+      "cited": 53,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; earthquake and tectonic studies",
@@ -6807,7 +6848,7 @@
       "journal": "Lithos",
       "publisher": "Elsevier BV",
       "year": 2012,
-      "cited": 211,
+      "cited": 210,
       "type": "review",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
@@ -6934,6 +6975,7 @@
       "authorCount": 3,
       "institutions": [
         "Centre National de la Recherche Scientifique",
+        "Histoire Naturelle des Humanités Préhistoriques",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
         "Muséum national d'Histoire naturelle",
         "Géosciences Montpellier",
@@ -6945,6 +6987,7 @@
       ],
       "rors": [
         "02feahw73",
+        "00c3ta789",
         "00nwtj239",
         "03wkt5x30",
         "024gts110",
@@ -6973,7 +7016,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2012,
-      "cited": 302,
+      "cited": 298,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -7282,7 +7325,6 @@
         "Université Montpellier 2",
         "Macquarie University",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
-        "Muséum national d'Histoire naturelle",
         "Centre de Recherches Pétrographiques et Géochimiques"
       ],
       "countries": [
@@ -7295,7 +7337,6 @@
         "00wh4bp03",
         "01sf06y89",
         "00nwtj239",
-        "03wkt5x30",
         "011nqat45"
       ],
       "authorIds": [
@@ -7518,7 +7559,6 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
-        "Muséum national d'Histoire naturelle",
         "Géosciences Montpellier",
         "Université Montpellier 2"
       ],
@@ -7528,7 +7568,6 @@
       "rors": [
         "02feahw73",
         "00nwtj239",
-        "03wkt5x30",
         "024gts110",
         "00wh4bp03"
       ],
@@ -7638,7 +7677,7 @@
       "journal": "Solid Earth",
       "publisher": "Copernicus Publications",
       "year": 2010,
-      "cited": 612,
+      "cited": 610,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geothermal Energy Systems and Applications; Geological and Geochemical Analysis",
@@ -7852,7 +7891,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 87,
+      "cited": 84,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; High-pressure geophysics and materials",
@@ -7862,7 +7901,6 @@
       "authorCount": 5,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Géosciences Montpellier",
         "Université Montpellier 2",
         "Macquarie University"
@@ -7873,7 +7911,6 @@
       ],
       "rors": [
         "02feahw73",
-        "051escj72",
         "024gts110",
         "00wh4bp03",
         "01sf06y89"
@@ -7970,7 +8007,8 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "Muséum national d'Histoire naturelle",
-        "Géosciences Montpellier"
+        "Géosciences Montpellier",
+        "Université Montpellier 2"
       ],
       "countries": [
         "FR"
@@ -7978,7 +8016,8 @@
       "rors": [
         "02feahw73",
         "03wkt5x30",
-        "024gts110"
+        "024gts110",
+        "00wh4bp03"
       ],
       "authorIds": [
         "https://openalex.org/A5107837163",
@@ -8334,8 +8373,8 @@
         "Centre National de la Recherche Scientifique",
         "Muséum national d'Histoire naturelle",
         "University of Bonn",
-        "Université de Montpellier",
-        "Géosciences Montpellier"
+        "Géosciences Montpellier",
+        "Université Montpellier 2"
       ],
       "countries": [
         "FR",
@@ -8345,8 +8384,8 @@
         "02feahw73",
         "03wkt5x30",
         "041nas322",
-        "051escj72",
-        "024gts110"
+        "024gts110",
+        "00wh4bp03"
       ],
       "authorIds": [
         "https://openalex.org/A5107837163",
@@ -8370,7 +8409,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 2008,
-      "cited": 115,
+      "cited": 114,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Astro and Planetary Science",
@@ -8636,7 +8675,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2007,
-      "cited": 427,
+      "cited": 425,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Astro and Planetary Science",
@@ -9355,7 +9394,6 @@
         "Macquarie University",
         "Carnegie Institution for Science",
         "Muséum national d'Histoire naturelle",
-        "Carnegie Observatories",
         "Department of Terrestrial Magnetism"
       ],
       "countries": [
@@ -9371,7 +9409,6 @@
         "01sf06y89",
         "04jr01610",
         "03wkt5x30",
-        "03h4zjr91",
         "04hawj979"
       ],
       "authorIds": [
@@ -9414,16 +9451,19 @@
       ],
       "authorCount": 7,
       "institutions": [
+        "Centre National de la Recherche Scientifique",
         "Natural History Museum",
         "The Open University",
         "Imperial College London",
         "Washington University in St. Louis"
       ],
       "countries": [
+        "FR",
         "GB",
         "US"
       ],
       "rors": [
+        "02feahw73",
         "039zvsn29",
         "05mzfcs16",
         "041kmwe10",
@@ -9470,7 +9510,6 @@
         "Universidad de Jaén",
         "ETH Zurich",
         "The Open University",
-        "Université de Montpellier",
         "Université Montpellier 2"
       ],
       "countries": [
@@ -9484,7 +9523,6 @@
         "0122p5f64",
         "05a28rw58",
         "05mzfcs16",
-        "051escj72",
         "00wh4bp03"
       ],
       "authorIds": [
@@ -9676,7 +9714,7 @@
       "journal": "Chemical Geology",
       "publisher": "Elsevier BV",
       "year": 2004,
-      "cited": 164,
+      "cited": 160,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Astro and Planetary Science",
@@ -9742,14 +9780,17 @@
       "authorCount": 4,
       "institutions": [
         "Natural History Museum",
-        "The Open University"
+        "The Open University",
+        "Université Paris-Sud"
       ],
       "countries": [
-        "GB"
+        "GB",
+        "FR"
       ],
       "rors": [
         "039zvsn29",
-        "05mzfcs16"
+        "05mzfcs16",
+        "028rypz17"
       ],
       "authorIds": [
         "https://openalex.org/A5018340676",
@@ -9953,7 +9994,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2003,
-      "cited": 140,
+      "cited": 139,
       "type": "article",
       "isOA": "Yes",
       "subject": "Paleontology and Stratigraphy of Fossils; Analytical chemistry methods development; Geochemistry and Elemental Analysis",
@@ -10005,6 +10046,7 @@
       "institutions": [
         "Johnson Space Center",
         "Centre de Spectrométrie Nucléaire et de Spectrométrie de Masse",
+        "Lockheed Martin (United States)",
         "The Open University"
       ],
       "countries": [
@@ -10015,6 +10057,7 @@
       "rors": [
         "04xx4z452",
         "007wh4e50",
+        "026er9r08",
         "05mzfcs16"
       ],
       "authorIds": [
@@ -10211,10 +10254,12 @@
       "authorCount": 7,
       "institutions": [
         "Centre National de la Recherche Scientifique",
+        "Institut de physique du globe de Paris",
         "The Open University",
         "Laboratoire Magmas et Volcans",
         "Université Blaise Pascal",
-        "Commissariat à l'Énergie Atomique et aux Énergies Alternatives"
+        "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+        "CEA Paris-Saclay - Etablissement de Saclay"
       ],
       "countries": [
         "FR",
@@ -10222,10 +10267,12 @@
       ],
       "rors": [
         "02feahw73",
+        "004gzqz66",
         "05mzfcs16",
         "02vnq7240",
         "0119hgk08",
-        "00jjx8s55"
+        "00jjx8s55",
+        "01fv25t22"
       ],
       "authorIds": [
         "https://openalex.org/A5090504767",
@@ -10244,6 +10291,47 @@
       "attribution": "candidate-review",
       "verifiedBy": [
         "orcid:0000-0002-0832-6625"
+      ]
+    },
+    {
+      "doi": "10.1142/s0218396x01000838",
+      "title": "A COMPARATIVE STUDY OF EXPLICIT DIFFERENTIAL OPERATORS ON ARBITRARY GRIDS",
+      "authors": "Martin Käser; Heiner Igel; Malcolm Sambridge; Jean Braun",
+      "journal": "Journal of Theoretical and Computational Acoustics",
+      "publisher": "World Scientific",
+      "year": 2001,
+      "cited": 22,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Advanced Numerical Methods in Computational Mathematics; Computational Fluid Dynamics and Aerodynamics; Singular Perturbation, Asymptotics and Difference Schemes",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Ludwig-Maximilians-Universität München"
+      ],
+      "countries": [
+        "DE"
+      ],
+      "rors": [
+        "05591te55"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5073614233",
+        "https://openalex.org/A5088160421",
+        "https://openalex.org/A5026543595",
+        "https://openalex.org/A5007061034"
+      ],
+      "authorOrcids": [
+        "0000-0003-2944-7159",
+        "0000-0002-7242-6399",
+        "0000-0003-2858-3175",
+        "0000-0002-7341-6344"
+      ],
+      "attribution": "candidate-review",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175"
       ]
     },
     {
@@ -10312,7 +10400,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 2001,
-      "cited": 293,
+      "cited": 290,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
@@ -10323,7 +10411,6 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
-        "Muséum national d'Histoire naturelle",
         "Université Montpellier 2",
         "Macquarie University"
       ],
@@ -10334,7 +10421,6 @@
       "rors": [
         "02feahw73",
         "00nwtj239",
-        "03wkt5x30",
         "00wh4bp03",
         "01sf06y89"
       ],
@@ -10368,7 +10454,6 @@
       "authorCount": 3,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Université Montpellier 2",
         "Macquarie University"
       ],
@@ -10378,7 +10463,6 @@
       ],
       "rors": [
         "02feahw73",
-        "051escj72",
         "00wh4bp03",
         "01sf06y89"
       ],
@@ -10625,7 +10709,6 @@
       "institutions": [
         "Macquarie University",
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Université Montpellier 2"
       ],
       "countries": [
@@ -10635,7 +10718,6 @@
       "rors": [
         "01sf06y89",
         "02feahw73",
-        "051escj72",
         "00wh4bp03"
       ],
       "authorIds": [
@@ -10670,10 +10752,8 @@
       "authorCount": 7,
       "institutions": [
         "Centre National de la Recherche Scientifique",
-        "Université de Montpellier",
         "Université Montpellier 2",
         "Laboratoire de Minéralogie & Cosmochimie du Muséum",
-        "Muséum national d'Histoire naturelle",
         "Centre de Recherches Pétrographiques et Géochimiques",
         "Macquarie University"
       ],
@@ -10683,10 +10763,8 @@
       ],
       "rors": [
         "02feahw73",
-        "051escj72",
         "00wh4bp03",
         "00nwtj239",
-        "03wkt5x30",
         "011nqat45",
         "01sf06y89"
       ],
@@ -10737,7 +10815,6 @@
         "University of Toyama",
         "Chiba University",
         "Earthquake Research Institute, University of Tokyo",
-        "The University of Tokyo",
         "University of Washington"
       ],
       "countries": [
@@ -10751,12 +10828,12 @@
         "02feahw73",
         "01b8h3982",
         "007dbrz84",
+        "0372th171",
         "01kpzv902",
         "04v7hvq31",
         "0445phv87",
         "01hjzeq58",
         "027j3zg65",
-        "057zh3y96",
         "00cvxb145"
       ],
       "authorIds": [
@@ -10794,7 +10871,7 @@
       "journal": "Surveys in Geophysics",
       "publisher": "Springer Science+Business Media",
       "year": 1999,
-      "cited": 74,
+      "cited": 71,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -10829,7 +10906,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 1999,
-      "cited": 29,
+      "cited": 27,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -10928,7 +11005,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 1998,
-      "cited": 92,
+      "cited": 90,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods; Numerical methods in inverse problems",
