@@ -369,7 +369,7 @@
             + pane('mapping', renderMapping(mapping))
             + pane('fuji', renderFuji(fair))
             + pane('related', renderRelated(related))
-            + pane('citations', renderCitations(a, citations))
+            + pane('citations', renderCitations(citations, detail.citing || []))
             + pane('raw', '<pre class="raw-json">' + syntaxHighlightJson(JSON.stringify(a, null, 2)) + '</pre>');
     }
     function tabButton(id, label, badge, active) { return '<button class="detail-tab' + (active ? ' active' : '') + '" data-pane="' + id + '">' + label + (badge !== '' ? ' <span class="badge-count">' + escapeHtml(badge) + '</span>' : '') + '</button>'; }
@@ -427,9 +427,12 @@
         if (!items.length) return '<div class="empty-state">No related identifiers declared.</div>';
         return '<table class="rel-table"><thead><tr><th>Relation</th><th>Identifier</th><th>Type</th><th>Resource</th></tr></thead><tbody>' + items.map(function(x) { var id=x.relatedIdentifier||''; var link=(x.relatedIdentifierType||'').toUpperCase()==='DOI'?'<a href="https://doi.org/'+escapeAttr(id)+'" target="_blank" rel="noopener">'+escapeHtml(id)+'</a>':escapeHtml(id); return '<tr><td><span class="rel-type">'+cell(x.relationType)+'</span></td><td>'+link+'</td><td>'+cell(x.relatedIdentifierType)+'</td><td>'+cell(x.resourceTypeGeneral)+'</td></tr>'; }).join('') + '</tbody></table>';
     }
-    function renderCitations(a, count) {
-        var citedBy=(a.relatedIdentifiers||[]).filter(function(x){ return /^(IsCitedBy|IsReferencedBy)$/.test(x.relationType||''); });
-        return '<div class="summary-banner good"><strong>' + count.toLocaleString('en-AU') + ' citations</strong> reported by DataCite.</div>' + (citedBy.length ? renderRelated(citedBy) : '<div class="empty-state">No citing works are declared in relatedIdentifiers.</div>');
+    function renderCitations(count, citing) {
+        var banner = '<div class="summary-banner good"><strong>' + count.toLocaleString('en-AU') + ' citations</strong> reported by DataCite.</div>';
+        if (!citing.length) return banner + (count ? '<div class="empty-state">DataCite gave the count but not the list of citing works.</div>' : '');
+        return banner + '<table class="rel-table"><thead><tr><th>Citing work</th></tr></thead><tbody>' + citing.map(function(doi) {
+            return '<tr><td><a href="https://doi.org/' + escapeAttr(doi) + '" target="_blank" rel="noopener">' + escapeHtml(doi) + '</a></td></tr>';
+        }).join('') + '</tbody></table>';
     }
 
     function cell(v) { return v == null || v === '' ? '&mdash;' : escapeHtml(v); }
@@ -559,7 +562,11 @@
             .then(function(resp) { if (!resp.ok) throw new Error('DataCite HTTP ' + resp.status); return resp.json(); })
             .then(function(data) {
                 var attrs = data.data && data.data.attributes ? data.data.attributes : {};
-                detailCache[key] = { attrs:attrs, mapping:mappingChecks(attrs) };
+                // The works behind citationCount. DataCite lists them beside the
+                // attributes; relatedIdentifiers holds only what the dataset's owner declared.
+                var cites = data.data && data.data.relationships && data.data.relationships.citations;
+                var citing = ((cites && cites.data) || []).map(function(x) { return x.id; }).filter(Boolean);
+                detailCache[key] = { attrs:attrs, mapping:mappingChecks(attrs), citing:citing };
                 r.license = licenceFromRights(attrs.rightsList);
                 if (openKey === key) render();
             }).catch(function(err) {
