@@ -1,15 +1,7 @@
 {
-  "generated": "2026-12-09T06:20:00.594Z",
+  "generated": "2026-12-14T19:06:48.529Z",
   "note": "candidate-strong works not in the corpus — human review before adding (rejected works filtered out)",
   "records": [
-    {
-      "doi": "10.1093/gji/ggag002",
-      "title": "Transport-map proposals for efficient Markov Chain Monte Carlo",
-      "year": 2026,
-      "journal": "Geophysical Journal International",
-      "authors": "Fabrizio Magrini; Malcolm Sambridge",
-      "cited": 0
-    },
     {
       "doi": "10.5194/egusphere-egu26-3644",
       "title": "CoFI - The Common Framework for Inference: A software platform for experimentation, education and application of geophysical inversion tools",
@@ -187,6 +179,14 @@
       "cited": 0
     },
     {
+      "doi": "10.5281/zenodo.25110525",
+      "title": "Three-dimensional magnetotelluric resistivity models beneath the Flinders Ranges, South Australia",
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": "Relly Margiono; Graham Heinson",
+      "cited": 0
+    },
+    {
       "doi": "10.5194/egusphere-egu24-12690",
       "title": "Model Atlas of the Earth (M@TE): advancing the interoperability of digital twins",
       "year": 2025,
@@ -248,7 +248,7 @@
       "year": 2025,
       "journal": "Geophysical Research Letters",
       "authors": "Siyuan Zhao; Phil R. Cummins; S. McClusky; Meghan S. Miller",
-      "cited": 8
+      "cited": 9
     },
     {
       "doi": "10.1785/0220250077",
@@ -275,6 +275,14 @@
       "cited": 1
     },
     {
+      "doi": "10.1029/2025gc012317",
+      "title": "Temporal Evolution of Seismicity in the Central Southern Alps, New Zealand: Evidence for Rainfall‐Triggered Seismicity",
+      "year": 2025,
+      "journal": "Geochemistry Geophysics Geosystems",
+      "authors": "Konstantinos Michailos; Calum John Chamberlain; Guy D. H. Simpson; Simon C. Cox; John Townend; Lauren Vargo; Nicolas Oestreicher; Meghan S. Miller",
+      "cited": 1
+    },
+    {
       "doi": "10.5194/egusphere-egu25-2956",
       "title": "Significant anisotropic fabric across South Western Australia and the Yilgarn Craton revealed by the new WA Array",
       "year": 2025,
@@ -283,12 +291,12 @@
       "cited": 0
     },
     {
-      "doi": "10.1029/2025gc012317",
-      "title": "Temporal Evolution of Seismicity in the Central Southern Alps, New Zealand: Evidence for Rainfall‐Triggered Seismicity",
+      "doi": "10.3354/meps14986",
+      "title": "Challenging traditional methods of age estimation: elemental and isotopic characterisation of speartooth shark Glyphis glyphis vertebrae",
       "year": 2025,
-      "journal": "Geochemistry Geophysics Geosystems",
-      "authors": "Konstantinos Michailos; Calum John Chamberlain; Guy D. H. Simpson; Simon C. Cox; John Townend; Lauren Vargo; Nicolas Oestreicher; Meghan S. Miller",
-      "cited": 0
+      "journal": "Marine Ecology Progress Series",
+      "authors": "Hilary M. K. Lewis; Michael I. Grant; Olivier Alard; Peter M. Kyne; Huiqing Huang; Yoann Gréau; Alastair V. Harry; Grant Johnson; Amy Kirke; Brandon Mahan",
+      "cited": 2
     },
     {
       "doi": "10.1038/s43247-025-03026-1",
@@ -297,14 +305,6 @@
       "journal": "Communications Earth & Environment",
       "authors": "Chad J. Peel; Geoffrey H. Howarth; Gelu Costin; Olivier Alard; Stephen Foley",
       "cited": 2
-    },
-    {
-      "doi": "10.3354/meps14986",
-      "title": "Challenging traditional methods of age estimation: elemental and isotopic characterisation of speartooth shark Glyphis glyphis vertebrae",
-      "year": 2025,
-      "journal": "Marine Ecology Progress Series",
-      "authors": "Hilary M. K. Lewis; Michael I. Grant; Olivier Alard; Peter M. Kyne; Huiqing Huang; Yoann Gréau; Alastair V. Harry; Grant Johnson; Amy Kirke; Brandon Mahan",
-      "cited": 1
     },
     {
       "doi": "10.5194/egusphere-egu25-10999",
@@ -432,7 +432,7 @@
       "year": 2024,
       "journal": "Journal of Geophysical Research Machine Learning and Computation",
       "authors": "Sebastian GA Konietzny; Voon Hui Lai; Meghan S. Miller; John Townend; Stefan Harmeling",
-      "cited": 19
+      "cited": 18
     },
     {
       "doi": "10.1016/j.rse.2024.114063",
@@ -440,7 +440,7 @@
       "year": 2024,
       "journal": "Remote Sensing of Environment",
       "authors": "Siyuan Zhao; S. McClusky; Phil R. Cummins; Meghan S. Miller",
-      "cited": 13
+      "cited": 14
     },
     {
       "doi": "10.1029/2023gl104935",
@@ -455,7 +455,7 @@
       "title": "Opening of the North Atlantic Ocean and the rise of Scandinavian mountains",
       "year": 2024,
       "journal": "Geology",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "cited": 6
     },
     {
@@ -515,14 +515,6 @@
       "cited": 2
     },
     {
-      "doi": "10.22541/essoar.170689115.50644908/v2",
-      "title": "Investigating the Lid Effect in the Generation of Ocean Island Basalts",
-      "year": 2024,
-      "journal": "ESS Open Archive",
-      "authors": "Shihao Jiang; Rhys Hawkins; Mark Hoggard; D. Rhodri Davies; I. H. Campbell",
-      "cited": 0
-    },
-    {
       "doi": "10.1029/2023sw003758",
       "title": "Geoelectric Field Estimations During Geomagnetic Storm in North China From SinoProbe Magnetotelluric Impedances",
       "year": 2024,
@@ -544,7 +536,7 @@
       "year": 2023,
       "journal": "Hydrology and earth system sciences",
       "authors": "Jared Magyar; Malcolm Sambridge",
-      "cited": 21
+      "cited": 22
     },
     {
       "doi": "10.1017/9781009180412.003",
@@ -640,7 +632,7 @@
       "year": 2023,
       "journal": "Gondwana Research",
       "authors": "William L. Griffin; Luca Bindi; Fernando Cámara; Chi Ma; Sarah Gain; Martin Saunders; Olivier Alard; Jin-Xiang Huang; Jeremy Shaw; C. Meredith; Vered Toledo; Suzanne Yvette O'Reilly",
-      "cited": 12
+      "cited": 13
     },
     {
       "doi": "10.7185/gold2023.18876",
@@ -664,7 +656,7 @@
       "year": 2023,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Viktoria E. Trautner; Stephen Stackhouse; Alice R. Turner; Paula Koelemeijer; D. Rhodri Davies; Alba San José Méndez; Niccolò Satta; Alexander Kurnosov; Hanns‐Peter Liermann; Hauke Marquardt",
-      "cited": 19
+      "cited": 20
     },
     {
       "doi": "10.5194/egusphere-egu23-4710",
@@ -720,7 +712,7 @@
       "year": 2022,
       "journal": "Geophysical Journal International",
       "authors": "Matthias Scheiter; Andrew P. Valentine; Malcolm Sambridge",
-      "cited": 24
+      "cited": 25
     },
     {
       "doi": "10.21105/joss.04217",
@@ -775,7 +767,7 @@
       "title": "Ocean break-up and related mountain rise controlled by a continentalcrustal root",
       "year": 2022,
       "journal": "EGU General Assembly Conference Abstracts",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "cited": 0
     },
     {
@@ -863,7 +855,7 @@
       "title": "Evidence for the Innermost Inner Core: Robust Parameter Search for Radially Varying Anisotropy Using the Neighborhood Algorithm",
       "year": 2021,
       "journal": "Journal of Geophysical Research Solid Earth",
-      "authors": "J. Stephenson; ‪Hrvoje Tkalčić; Malcolm Sambridge",
+      "authors": "J. Stephenson; Hrvoje Tkalčić; Malcolm Sambridge",
       "cited": 34
     },
     {
@@ -871,8 +863,8 @@
       "title": "Small-scale heterogeneity in the lowermost mantle beneath Alaska and northern Pacific revealed from shear-wave triplications",
       "year": 2021,
       "journal": "Earth and Planetary Science Letters",
-      "authors": "Yuwei Li; Meghan S. Miller; ‪Hrvoje Tkalčić; Malcolm Sambridge",
-      "cited": 10
+      "authors": "Yuwei Li; Meghan S. Miller; Hrvoje Tkalčić; Malcolm Sambridge",
+      "cited": 9
     },
     {
       "doi": "10.1016/j.chemgeo.2021.120640",
@@ -904,7 +896,7 @@
       "year": 2021,
       "journal": "Geophysical Research Letters",
       "authors": "Ping Zhang; Meghan S. Miller",
-      "cited": 31
+      "cited": 30
     },
     {
       "doi": "10.1029/2021jb022139",
@@ -951,7 +943,7 @@
       "title": "Opening of the north-eastern Atlantic and onshore mountain rise controlled by Fennoscandian deep structure",
       "year": 2021,
       "journal": "EGU General Assembly Conference Abstracts",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "cited": 1
     },
     {
@@ -968,7 +960,7 @@
       "year": 2021,
       "journal": "Geoscientific model development",
       "authors": "Stephan C. Kramer; D. Rhodri Davies; C. R. Wilson",
-      "cited": 34
+      "cited": 33
     },
     {
       "doi": "10.1029/2021gc009717",
@@ -976,7 +968,7 @@
       "year": 2021,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Patrick Ball; Karol Czarnota; Nicky J. White; Marthe Klöcking; D. Rhodri Davies",
-      "cited": 29
+      "cited": 28
     },
     {
       "doi": "10.1029/2020gc009267",
@@ -1048,7 +1040,7 @@
       "year": 2020,
       "journal": "Nature",
       "authors": "Malcolm Sambridge; Andrew Jackson",
-      "cited": 46
+      "cited": 43
     },
     {
       "doi": "10.1007/978-3-030-10475-7_192-1",
@@ -1088,7 +1080,7 @@
       "year": 2020,
       "journal": "Geological Society of America Bulletin",
       "authors": "Trevor S. Waldien; Sarah M. Roeske; Jeffrey A. Benowitz; Evan Twelker; Meghan S. Miller",
-      "cited": 18
+      "cited": 19
     },
     {
       "doi": "10.1126/science.abc3134",
@@ -1121,14 +1113,6 @@
       "journal": "Earth and Planetary Science Letters",
       "authors": "Fanny Garel; Catherine Thoraval; Andréa Tommasi; Sylvie Demouchy; D. Rhodri Davies",
       "cited": 14
-    },
-    {
-      "doi": "10.1002/essoar.10504315.1",
-      "title": "Linking Lithospheric Structure, Mantle Flow and Intra-Plate Volcanism",
-      "year": 2020,
-      "journal": "ESS Open Archive",
-      "authors": "Thomas Duvernay; D. Rhodri Davies; Christopher Mathews; Angus H. Gibson; Stephan C. Kramer",
-      "cited": 1
     },
     {
       "doi": "10.46427/gold2020.636",
@@ -1208,15 +1192,7 @@
       "year": 2019,
       "journal": "Geophysical Journal International",
       "authors": "Andrew P. Valentine; Malcolm Sambridge",
-      "cited": 65
-    },
-    {
-      "doi": "10.1093/gji/ggz521",
-      "title": "Gaussian process models—II. Lessons for discrete inversion",
-      "year": 2019,
-      "journal": "Geophysical Journal International",
-      "authors": "Andrew P. Valentine; Malcolm Sambridge",
-      "cited": 23
+      "cited": 64
     },
     {
       "doi": "10.1093/gji/ggz044",
@@ -1224,7 +1200,15 @@
       "year": 2019,
       "journal": "Geophysical Journal International",
       "authors": "Roberto Benavente; Jan Dettmer; Phil R. Cummins; Malcolm Sambridge",
-      "cited": 21
+      "cited": 22
+    },
+    {
+      "doi": "10.1093/gji/ggz521",
+      "title": "Gaussian process models—II. Lessons for discrete inversion",
+      "year": 2019,
+      "journal": "Geophysical Journal International",
+      "authors": "Andrew P. Valentine; Malcolm Sambridge",
+      "cited": 22
     },
     {
       "doi": "10.3390/w11071463",
@@ -1240,7 +1224,7 @@
       "year": 2019,
       "journal": "Bulletin of the Seismological Society of America",
       "authors": "Rhys Hawkins; Malcolm Sambridge",
-      "cited": 9
+      "cited": 10
     },
     {
       "doi": "10.1029/2018gl081585",
@@ -1296,7 +1280,7 @@
       "year": 2019,
       "journal": "Nature Geoscience",
       "authors": "D. Rhodri Davies; Andrew P. Valentine; Stephan C. Kramer; Nicholas Rawlinson; Mark Hoggard; C. M. Eakin; C. R. Wilson",
-      "cited": 110
+      "cited": 108
     },
     {
       "doi": "10.1016/j.epsl.2019.05.037",
@@ -1304,7 +1288,7 @@
       "year": 2019,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Oliver Nebel; Paolo A. Sossi; Antoine Bénard; Richard Arculus; Gregory M. Yaxley; Jon Woodhead; D. Rhodri Davies; Saskia Ruttor",
-      "cited": 78
+      "cited": 76
     },
     {
       "doi": "10.1016/j.epsl.2019.116013",
@@ -1328,7 +1312,7 @@
       "year": 2019,
       "journal": "Earth Planets and Space",
       "authors": "Aixa M. Rivera-Rios; Bing Zhou; Graham Heinson; Lars Krieger",
-      "cited": 25
+      "cited": 24
     },
     {
       "doi": "10.1080/22020586.2019.12073138",
@@ -1360,7 +1344,7 @@
       "year": 2018,
       "journal": "Journal of Climate",
       "authors": "Julia Pfeffer; Paul Tregoning; Anthony Purcell; Malcolm Sambridge",
-      "cited": 20
+      "cited": 19
     },
     {
       "doi": "10.5194/tc-12-3187-2018",
@@ -1384,7 +1368,7 @@
       "year": 2018,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Robert Martin‐Short; R. M. Allen; I. D. Bastow; Robert W. Porritt; Meghan S. Miller",
-      "cited": 85
+      "cited": 84
     },
     {
       "doi": "10.1130/l701.1",
@@ -1392,7 +1376,7 @@
       "year": 2018,
       "journal": "Lithosphere",
       "authors": "Meghan S. Miller; Leland J. O'Driscoll; Robert W. Porritt; Sarah M. Roeske",
-      "cited": 56
+      "cited": 55
     },
     {
       "doi": "10.1785/0220180222",
@@ -1424,7 +1408,7 @@
       "year": 2018,
       "journal": "Geophysical Research Letters",
       "authors": "Ingo Stotz; Giampiero Iaffaldano; D. Rhodri Davies",
-      "cited": 82
+      "cited": 83
     },
     {
       "doi": "10.1016/j.epsl.2018.04.056",
@@ -1448,7 +1432,7 @@
       "year": 2018,
       "journal": "Earth and Planetary Science Letters",
       "authors": "T. D. Jones; D. Rhodri Davies; Paolo A. Sossi",
-      "cited": 45
+      "cited": 44
     },
     {
       "doi": "10.1038/s41561-018-0110-z",
@@ -1472,7 +1456,7 @@
       "year": 2018,
       "journal": "Pure and Applied Geophysics",
       "authors": "Dennis Conway; Janelle Simpson; Yohannes Lemma Didana; Joseph Rugari; Graham Heinson",
-      "cited": 34
+      "cited": 33
     },
     {
       "doi": "10.1007/s00024-018-1784-2",
@@ -1536,14 +1520,14 @@
       "year": 2017,
       "journal": "Exploration Geophysics",
       "authors": "Rhys Hawkins; Ross C. Brodie; Malcolm Sambridge",
-      "cited": 52
+      "cited": 53
     },
     {
       "doi": "10.1002/2016jb013692",
       "title": "Attenuation tomography of the upper inner core",
       "year": 2017,
       "journal": "Journal of Geophysical Research Solid Earth",
-      "authors": "Tanja Pejić; ‪Hrvoje Tkalčić; Malcolm Sambridge; Vernon F. Cormier; Roberto Benavente",
+      "authors": "Tanja Pejić; Hrvoje Tkalčić; Malcolm Sambridge; Vernon F. Cormier; Roberto Benavente",
       "cited": 24
     },
     {
@@ -1552,15 +1536,7 @@
       "year": 2017,
       "journal": "Geothermics",
       "authors": "Marcus W. Haynes; F. G. Horowitz; Malcolm Sambridge; Ed J. Gerner; Graeme Beardsmore",
-      "cited": 19
-    },
-    {
-      "doi": "10.31223/osf.io/jatfq",
-      "title": "How do we understand and visualize uncertainty?",
-      "year": 2017,
-      "journal": "EarthArXiv (California Digital Library)",
-      "authors": "Malcolm Sambridge; Caroline Beghein; Frederik J. Simons; Roel Snieder",
-      "cited": 0
+      "cited": 18
     },
     {
       "doi": "10.1002/2017tc004526",
@@ -1576,7 +1552,7 @@
       "year": 2017,
       "journal": "Computers & Geosciences",
       "authors": "Robert W. Porritt; Meghan S. Miller",
-      "cited": 43
+      "cited": 44
     },
     {
       "doi": "10.1130/abs/2017am-305345",
@@ -1592,7 +1568,7 @@
       "year": 2017,
       "journal": "Nature",
       "authors": "T. D. Jones; D. Rhodri Davies; I. H. Campbell; Giampiero Iaffaldano; Gregory M. Yaxley; Stephan C. Kramer; C. R. Wilson",
-      "cited": 72
+      "cited": 73
     },
     {
       "doi": "10.1002/2017gl074911",
@@ -1664,7 +1640,7 @@
       "year": 2016,
       "journal": "Journal of Geophysical Research Solid Earth",
       "authors": "Jan Dettmer; Rhys Hawkins; Phil R. Cummins; M. J. Hossen; Malcolm Sambridge; Ryota Hino; Daisuke Inazu",
-      "cited": 50
+      "cited": 51
     },
     {
       "doi": "10.1002/2016jb012901",
@@ -1696,7 +1672,7 @@
       "year": 2016,
       "journal": "Journal of Petrology",
       "authors": "Paolo A. Sossi; Stephen M. Eggins; R.W. Nesbitt; Oliver Nebel; Janet Hergt; I. H. Campbell; Hugh St.C. O'Neill; Martin Julian Van Kranendonk; D. Rhodri Davies",
-      "cited": 177
+      "cited": 178
     },
     {
       "doi": "10.1016/j.epsl.2016.12.011",
@@ -1712,7 +1688,7 @@
       "year": 2016,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Navid Hedjazian; Fanny Garel; D. Rhodri Davies; É. Kaminski",
-      "cited": 41
+      "cited": 40
     },
     {
       "doi": "10.1002/2015gc006125",
@@ -1720,7 +1696,7 @@
       "year": 2016,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "D. Rhodri Davies; G. Le Voci; Saskia D. B. Goes; Stephan C. Kramer; C. R. Wilson",
-      "cited": 38
+      "cited": 37
     },
     {
       "doi": "10.1002/2016gc006527",
@@ -1760,7 +1736,7 @@
       "year": 2016,
       "journal": "Geothermics",
       "authors": "Yohannes Lemma Didana; Graham Heinson; Stephan Thiel; Lars Krieger",
-      "cited": 38
+      "cited": 39
     },
     {
       "doi": "10.1002/2016gl071351",
@@ -1896,7 +1872,7 @@
       "year": 2015,
       "journal": "Scientific Reports",
       "authors": "Renaud Joannes‐Boyau; Thomas Bodin; Anja Scheffers; Malcolm Sambridge; Simon Matthias May",
-      "cited": 55
+      "cited": 54
     },
     {
       "doi": "10.1016/j.precamres.2015.08.010",
@@ -1904,7 +1880,7 @@
       "year": 2015,
       "journal": "Precambrian Research",
       "authors": "Mark Jessell; Graham Begg; Meghan S. Miller",
-      "cited": 105
+      "cited": 106
     },
     {
       "doi": "10.1038/nature14903",
@@ -1920,7 +1896,7 @@
       "year": 2015,
       "journal": "Springer eBooks",
       "authors": "D. Rhodri Davies; Saskia D. B. Goes; Harriet C. P. Lau",
-      "cited": 137
+      "cited": 134
     },
     {
       "doi": "10.1002/2015gc005807",
@@ -1928,7 +1904,7 @@
       "year": 2015,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Nicola Tosi; Claudia Stein; Lena Noack; Christian Hüttig; Petra Maierová; Henri Samuel; D. Rhodri Davies; C. R. Wilson; Stephan C. Kramer; Cédric Thieulot; Anne Glerum; Menno Fraters; Wim Spakman; Antoine Rozel; Paul James Tackley",
-      "cited": 102
+      "cited": 103
     },
     {
       "doi": "10.1016/j.epsl.2015.11.016",
@@ -1944,7 +1920,7 @@
       "year": 2015,
       "journal": "Geophysical Journal International",
       "authors": "Sebastian Schnaidt; Graham Heinson",
-      "cited": 33
+      "cited": 34
     },
     {
       "doi": "10.1093/gji/ggv116",
@@ -1952,7 +1928,7 @@
       "year": 2015,
       "journal": "Geophysical Journal International",
       "authors": "Alison Kirkby; Graham Heinson; Simon Holford; Stephan Thiel",
-      "cited": 24
+      "cited": 25
     },
     {
       "doi": "10.1190/tle35010064.1",
@@ -1960,7 +1936,7 @@
       "year": 2015,
       "journal": "The Leading Edge",
       "authors": "Nigel Rees; Simon Carter; Graham Heinson; Lars Krieger; Dennis Conway; Goran Boren; Chris Matthews",
-      "cited": 15
+      "cited": 16
     },
     {
       "doi": "10.4236/jamp.2015.33047",
@@ -1979,19 +1955,19 @@
       "cited": 3
     },
     {
-      "doi": "10.1071/aseg2015ab052",
-      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
-      "year": 2015,
-      "journal": "ASEG Extended Abstracts",
-      "authors": "Sebastian Schnaidt; Graham Heinson",
-      "cited": 1
-    },
-    {
       "doi": "10.1190/ice2015-2209947",
       "title": "Magnetotelluric Monitoring of a Hydraulic Fracturing in Moomba, South Australia",
       "year": 2015,
       "journal": "",
       "authors": "Graham Heinson; Simon Carter; Lars Krieger; Goran Boren; Chris Matthews",
+      "cited": 1
+    },
+    {
+      "doi": "10.1071/aseg2015ab052",
+      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
+      "year": 2015,
+      "journal": "ASEG Extended Abstracts",
+      "authors": "Sebastian Schnaidt; Graham Heinson",
       "cited": 1
     },
     {
@@ -2056,7 +2032,7 @@
       "year": 2014,
       "journal": "Advances in geophysics",
       "authors": "Nicholas Rawlinson; Andreas Fichtner; Malcolm Sambridge; M. K. Young",
-      "cited": 239
+      "cited": 245
     },
     {
       "doi": "10.1016/j.palaeo.2014.07.023",
@@ -2064,7 +2040,7 @@
       "year": 2014,
       "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
       "authors": "Rainer Grün; Stephen M. Eggins; Leslie P. J. Kinsley; Hannah Moseley; Malcolm Sambridge",
-      "cited": 140
+      "cited": 141
     },
     {
       "doi": "10.1016/j.epsl.2014.11.052",
@@ -2072,7 +2048,7 @@
       "year": 2014,
       "journal": "Earth and Planetary Science Letters",
       "authors": "D. Rhodri Davies; Saskia D. B. Goes; Malcolm Sambridge",
-      "cited": 110
+      "cited": 111
     },
     {
       "doi": "10.1109/tgrs.2014.2313129",
@@ -2088,7 +2064,7 @@
       "year": 2014,
       "journal": "Nature",
       "authors": "Louis N. Moresi; Peter Betts; Meghan S. Miller; R. A. Cayley",
-      "cited": 300
+      "cited": 302
     },
     {
       "doi": "10.1016/j.gsf.2014.07.002",
@@ -2112,7 +2088,7 @@
       "year": 2014,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Fanny Garel; Saskia D. B. Goes; D. Rhodri Davies; J. H. Davies; Stephan C. Kramer; C. R. Wilson",
-      "cited": 217
+      "cited": 216
     },
     {
       "doi": "10.1130/g36093.1",
@@ -2128,7 +2104,7 @@
       "year": 2014,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "G. Le Voci; D. Rhodri Davies; Saskia D. B. Goes; Stephan C. Kramer; C. R. Wilson",
-      "cited": 44
+      "cited": 43
     },
     {
       "doi": "10.1016/j.gr.2014.07.013",
@@ -2144,7 +2120,7 @@
       "year": 2014,
       "journal": "Geophysical Research Letters",
       "authors": "Yohannes Lemma Didana; Stephan Thiel; Graham Heinson",
-      "cited": 44
+      "cited": 45
     },
     {
       "doi": "10.1016/j.jvolgeores.2014.10.002",
@@ -2192,31 +2168,31 @@
       "year": 2013,
       "journal": "Geophysical Journal International",
       "authors": "Malcolm Sambridge",
-      "cited": 333
+      "cited": 344
     },
     {
       "doi": "10.1098/rsta.2011.0547",
       "title": "Transdimensional inference in the geosciences",
       "year": 2013,
       "journal": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
-      "authors": "Malcolm Sambridge; Thomas Bodin; Kerry Gallagher; ‪Hrvoje Tkalčić",
-      "cited": 187
+      "authors": "Malcolm Sambridge; Thomas Bodin; Kerry Gallagher; Hrvoje Tkalčić",
+      "cited": 193
     },
     {
       "doi": "10.1038/ngeo1813",
       "title": "The shuffling rotation of the Earth’s inner core revealed by earthquake doublets",
       "year": 2013,
       "journal": "Nature Geoscience",
-      "authors": "‪Hrvoje Tkalčić; M. K. Young; Thomas Bodin; Silvie Ngo; Malcolm Sambridge",
-      "cited": 90
+      "authors": "Hrvoje Tkalčić; M. K. Young; Thomas Bodin; Silvie Ngo; Malcolm Sambridge",
+      "cited": 93
     },
     {
       "doi": "10.1002/jgrb.50391",
       "title": "GlobalPwave tomography of Earth's lowermost mantle from partition modeling",
       "year": 2013,
       "journal": "Journal of Geophysical Research Solid Earth",
-      "authors": "M. K. Young; ‪Hrvoje Tkalčić; Thomas Bodin; Malcolm Sambridge",
-      "cited": 35
+      "authors": "M. K. Young; Hrvoje Tkalčić; Thomas Bodin; Malcolm Sambridge",
+      "cited": 36
     },
     {
       "doi": "10.1016/j.epsl.2013.02.014",
@@ -2224,7 +2200,7 @@
       "year": 2013,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Giampiero Iaffaldano; Thomas Bodin; Malcolm Sambridge",
-      "cited": 32
+      "cited": 33
     },
     {
       "doi": "10.5194/se-4-357-2013",
@@ -2232,7 +2208,7 @@
       "year": 2013,
       "journal": "Solid Earth",
       "authors": "Christophe Zaroli; Malcolm Sambridge; Jean Lévêque; E. Debayle; Guust Nolet",
-      "cited": 20
+      "cited": 23
     },
     {
       "doi": "10.1785/0120130004",
@@ -2247,7 +2223,7 @@
       "title": "Assessing uncertainty in geophysical problems — Introduction",
       "year": 2013,
       "journal": "Geophysics",
-      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Tenorio",
+      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Edward Tenorio",
       "cited": 11
     },
     {
@@ -2255,8 +2231,8 @@
       "title": "On the nature of the P-wave velocity gradient in the inner core beneath Central America",
       "year": 2013,
       "journal": "Journal of Earth Science",
-      "authors": "‪Hrvoje Tkalčić; Thomas Bodin; M. K. Young; Malcolm Sambridge",
-      "cited": 7
+      "authors": "Hrvoje Tkalčić; Thomas Bodin; M. K. Young; Malcolm Sambridge",
+      "cited": 8
     },
     {
       "doi": "10.5194/gmd-6-1095-2013",
@@ -2272,7 +2248,7 @@
       "year": 2013,
       "journal": "Australian Journal of Earth Sciences",
       "authors": "Simon P. Johnson; Alan M. Thorne; Ian Tyler; Russell J Korsch; Brian L. N. Kennett; Huntly N. C. Cutten; James Goodwin; O. Blay; Richard S. Blewett; Aurore Joly; Mike Dentith; Alan Aitken; Josef Holzschuh; M. Salmon; Anya M. Reading; Graham Heinson; Goran Boren; J. Ross; Ross D. Costelloe; T. Fomin",
-      "cited": 144
+      "cited": 148
     },
     {
       "doi": "10.1190/geo2012-0275.1",
@@ -2280,7 +2256,7 @@
       "year": 2013,
       "journal": "Geophysics",
       "authors": "Jared R Peacock; Stephan Thiel; Graham Heinson; Peter Reid",
-      "cited": 91
+      "cited": 92
     },
     {
       "doi": "10.1002/grl.50486",
@@ -2392,7 +2368,7 @@
       "year": 2012,
       "journal": "Geophysical Journal International",
       "authors": "Thomas Bodin; Malcolm Sambridge; Nicholas Rawlinson; P. Arroucau",
-      "cited": 284
+      "cited": 290
     },
     {
       "doi": "10.1121/1.4757639",
@@ -2400,7 +2376,7 @@
       "year": 2012,
       "journal": "The Journal of the Acoustical Society of America",
       "authors": "Stan E. Dosso; Charles W. Holland; Malcolm Sambridge",
-      "cited": 115
+      "cited": 117
     },
     {
       "doi": "10.1016/j.quageo.2012.02.010",
@@ -2408,7 +2384,7 @@
       "year": 2012,
       "journal": "Quaternary Geochronology",
       "authors": "Malcolm Sambridge; Rainer Grün; Stephen M. Eggins",
-      "cited": 73
+      "cited": 72
     },
     {
       "doi": "10.1071/aseg2012ab095",
@@ -2416,7 +2392,7 @@
       "year": 2012,
       "journal": "ASEG Extended Abstracts",
       "authors": "Ross C. Brodie; Malcolm Sambridge",
-      "cited": 47
+      "cited": 48
     },
     {
       "doi": "10.1016/j.chemgeo.2012.04.024",
@@ -2424,7 +2400,7 @@
       "year": 2012,
       "journal": "Chemical Geology",
       "authors": "Robert Anczkiewicz; Matthew F. Thirlwall; Olivier Alard; Nick W. Rogers; Chris Clark",
-      "cited": 51
+      "cited": 52
     },
     {
       "doi": "10.1071/aseg2012ab195",
@@ -2448,7 +2424,7 @@
       "year": 2011,
       "journal": "Australian Journal of Earth Sciences",
       "authors": "R. A. Cayley; Russell J Korsch; D. H. Moore; Ross D. Costelloe; A. Nakamura; C. E. Willman; Tim Rawling; Vince J. Morand; Phil Skladzien; P. J. O'Shea",
-      "cited": 128
+      "cited": 129
     },
     {
       "doi": "10.1016/j.epsl.2011.09.015",
@@ -2456,7 +2432,7 @@
       "year": 2011,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Kerry Gallagher; Thomas Bodin; Malcolm Sambridge; Dominik Jakob Weiss; Malin E. Kylander; David J. Large",
-      "cited": 130
+      "cited": 132
     },
     {
       "doi": "10.1029/2010jb007745",
@@ -2499,19 +2475,19 @@
       "cited": 22
     },
     {
-      "doi": "10.1109/escience.2011.25",
-      "title": "Evolving Inversion Methods in Geophysics with Cloud Computing - A Case Study of an eScience Collaboration",
-      "year": 2011,
-      "journal": "IEEE International Conference on eScience",
-      "authors": "J. Craig Mudge; Pinaki Chandrasekhar; Graham Heinson; Stephan Thiel",
-      "cited": 16
-    },
-    {
       "doi": "10.1029/2010rs004523",
       "title": "Worldwide extremely low frequency magnetic field sensor network for sprite studies",
       "year": 2011,
       "journal": "Radio Science",
       "authors": "Toby Whitley; Martin Füllekrug; Michael J. Rycroft; Alec J. Bennett; Frank K. Wyatt; Don Elliott; Graham Heinson; Adrian P. Hitchman; Andrew Lewis; Ramotholo R Sefako; Pieter Fourie; Jaci Dyers; Alan W. P. Thomson; Simon Flower",
+      "cited": 15
+    },
+    {
+      "doi": "10.1109/escience.2011.25",
+      "title": "Evolving Inversion Methods in Geophysics with Cloud Computing - A Case Study of an eScience Collaboration",
+      "year": 2011,
+      "journal": "IEEE International Conference on eScience",
+      "authors": "J. Craig Mudge; Pinaki Chandrasekhar; Graham Heinson; Stephan Thiel",
       "cited": 15
     },
     {
@@ -2560,15 +2536,15 @@
       "year": 2010,
       "journal": "Science",
       "authors": "Wouter P. Schellart; D. R. Stegman; Rebecca Farrington; J. Freeman; Louis N. Moresi",
-      "cited": 114
+      "cited": 112
     },
     {
       "doi": "10.1029/2010gl044830",
       "title": "Benford's law in the natural sciences",
       "year": 2010,
       "journal": "Geophysical Research Letters",
-      "authors": "Malcolm Sambridge; ‪Hrvoje Tkalčić; Andrew Jackson",
-      "cited": 163
+      "authors": "Malcolm Sambridge; Hrvoje Tkalčić; Andrew Jackson",
+      "cited": 161
     },
     {
       "doi": "10.1016/j.epsl.2010.01.036",
@@ -2576,7 +2552,7 @@
       "year": 2010,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Martin Wille; Jill N. Sutton; Michael J. Ellwood; Malcolm Sambridge; William A. Maher; Stephen M. Eggins; Michelle Kelly",
-      "cited": 112
+      "cited": 111
     },
     {
       "doi": "10.1029/2009gl041974",
@@ -2584,15 +2560,15 @@
       "year": 2010,
       "journal": "Geophysical Research Letters",
       "authors": "P. Arroucau; Nicholas Rawlinson; Malcolm Sambridge",
-      "cited": 58
+      "cited": 60
     },
     {
       "doi": "10.1111/j.1365-246x.2010.04897.x",
       "title": "Seismic moment tensor inversion using a 3-D structural model: applications for the Australian region",
       "year": 2010,
       "journal": "Geophysical Journal International",
-      "authors": "Myall Hingee; ‪Hrvoje Tkalčić; Andreas Fichtner; Malcolm Sambridge",
-      "cited": 55
+      "authors": "Myall Hingee; Hrvoje Tkalčić; Andreas Fichtner; Malcolm Sambridge",
+      "cited": 54
     },
     {
       "doi": "10.1111/j.1365-246x.2010.04667.x",
@@ -2616,7 +2592,7 @@
       "year": 2010,
       "journal": "ASEG Extended Abstracts",
       "authors": "Anya M. Reading; Thomas Bodin; Malcolm Sambridge; Stephanie Howe; Michael J. Roach",
-      "cited": 3
+      "cited": 4
     },
     {
       "doi": "10.1081/22020586.2010.12041868",
@@ -2632,7 +2608,7 @@
       "year": 2010,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Tetsuo Matsuno; Nobukazu Seama; R. L. Evans; Alan Dana Chave; Kiyoshi Baba; Antony White; Tada‐nori Goto; Graham Heinson; Goran Boren; Asami Yoneda; Hisashi Utada",
-      "cited": 91
+      "cited": 92
     },
     {
       "doi": "10.1029/2009jb006698",
@@ -2704,7 +2680,7 @@
       "year": 2009,
       "journal": "Tectonophysics",
       "authors": "D. R. Stegman; Rebecca Farrington; Fabio A. Capitanio; Wouter P. Schellart",
-      "cited": 187
+      "cited": 192
     },
     {
       "doi": "10.1016/j.tecto.2009.10.008",
@@ -2712,7 +2688,7 @@
       "year": 2009,
       "journal": "Tectonophysics",
       "authors": "Rebecca Farrington; D. R. Stegman; Louis N. Moresi; Mike Sandiford; Dave A. May",
-      "cited": 56
+      "cited": 57
     },
     {
       "doi": "10.1016/j.marpetgeo.2009.01.003",
@@ -2720,7 +2696,7 @@
       "year": 2009,
       "journal": "Marine and Petroleum Geology",
       "authors": "Kerry Gallagher; Karl Charvin; Søren B. Nielsen; Malcolm Sambridge; John Stephenson",
-      "cited": 341
+      "cited": 348
     },
     {
       "doi": "10.1088/0266-5611/25/5/055009",
@@ -2728,7 +2704,7 @@
       "year": 2009,
       "journal": "Inverse Problems",
       "authors": "Thomas Bodin; Malcolm Sambridge; Kerry Gallagher",
-      "cited": 91
+      "cited": 93
     },
     {
       "doi": "10.1071/aseg2009ab061",
@@ -2800,7 +2776,7 @@
       "year": 2008,
       "journal": "Tectonophysics",
       "authors": "M. A. McLean; Tim Rawling; Peter Betts; Glen Phillips; Chris J.L. Wilson",
-      "cited": 29
+      "cited": 30
     },
     {
       "doi": "10.2113/gsecongeo.103.5.1029",
@@ -2816,7 +2792,7 @@
       "year": 2008,
       "journal": "Physics of The Earth and Planetary Interiors",
       "authors": "Mark OzBench; Klaus Regenauer‐Lieb; D. R. Stegman; Gabriele Morra; Rebecca Farrington; Alina Jane Hale; Dave A. May; J. Freeman; Laurent Bourgouin; H.‐B. Mühlhaus; Louis N. Moresi",
-      "cited": 55
+      "cited": 56
     },
     {
       "doi": "10.2138/am.2008.2656",
@@ -2848,7 +2824,7 @@
       "year": 2008,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Juerg Hauser; Malcolm Sambridge; Nicholas Rawlinson",
-      "cited": 26
+      "cited": 27
     },
     {
       "doi": "10.1111/j.1365-246x.2008.03810.x",
@@ -2856,15 +2832,15 @@
       "year": 2008,
       "journal": "Geophysical Journal International",
       "authors": "Nicholas Rawlinson; Malcolm Sambridge; Erdinc Saygin",
-      "cited": 25
+      "cited": 26
     },
     {
       "doi": "10.1029/2007tc002143",
       "title": "Kinematics of slab tear faults during subduction segmentation and implications for Italian magmatism",
       "year": 2008,
       "journal": "Tectonics",
-      "authors": "Gideon Rosenbaum; Massimo Gasparon; Francesco Pio Lucente; Angelο Peccerillo; Meghan S. Miller",
-      "cited": 424
+      "authors": "Gideon Rosenbaum; Massimo Gasparon; Francesco Pio Lucente; Angelo Peccerillo; Meghan S. Miller",
+      "cited": 426
     },
     {
       "doi": "10.1130/2006.2419(06)",
@@ -2872,7 +2848,7 @@
       "year": 2007,
       "journal": "Geological Society of America eBooks",
       "authors": "Suzanne L. Baldwin; Tim Rawling; Paul G. Fitzgerald",
-      "cited": 58
+      "cited": 59
     },
     {
       "doi": "10.1111/j.1365-246x.2007.03400.x",
@@ -2984,7 +2960,7 @@
       "year": 2006,
       "journal": "Geophysical Journal International",
       "authors": "Malcolm Sambridge; Kerry Gallagher; Andrew Jackson; Peter C. Rickwood",
-      "cited": 390
+      "cited": 396
     },
     {
       "doi": "10.1111/j.1365-246x.2006.03078.x",
@@ -3000,7 +2976,7 @@
       "year": 2006,
       "journal": "Geophysics",
       "authors": "Ross C. Brodie; Malcolm Sambridge",
-      "cited": 115
+      "cited": 116
     },
     {
       "doi": "10.1190/1.2202654",
@@ -3040,7 +3016,7 @@
       "year": 2006,
       "journal": "ASEG Extended Abstracts",
       "authors": "Ross C. Brodie; Malcolm Sambridge",
-      "cited": 6
+      "cited": 7
     },
     {
       "doi": "10.3997/2214-4609.201402500",
@@ -3072,7 +3048,7 @@
       "year": 2006,
       "journal": "Journal of Geophysical Research Atmospheres",
       "authors": "Meghan S. Miller; Brian L. N. Kennett; Virginia Toy",
-      "cited": 117
+      "cited": 121
     },
     {
       "doi": "10.1029/2005gc001110",
@@ -3080,7 +3056,7 @@
       "year": 2006,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Meghan S. Miller; A. Gorbatov; Brian L. N. Kennett",
-      "cited": 78
+      "cited": 82
     },
     {
       "doi": "10.1016/j.pepi.2006.01.007",
@@ -3120,7 +3096,7 @@
       "year": 2006,
       "journal": "Geochemistry Geophysics Geosystems",
       "authors": "Klaus Peter Jochum; Brigitte Stoll; Kirstin Herwig; Matthias Willbold; Albrecht W. Hofmann; Marghaleray Amini; Susanne Aarburg; Wafa Abouchami; Eric W.G. Hellebrand; B. Mocek; Ingrid Raczek; Andreas Stracke; Olivier Alard; Claudia Bouman; Stefan Becker; Marc Dücking; Helene Brätz; Reiner Klemd; Deon de Bruin; Dante Canil; David H. Cornell; Jan C.M. De Hoog; Claude Dalpé; Leonid V. Danyushevsky; Anton Eisenhauer; Yongjun Gao; J. E. Snow; Nora Groschopf; Detlef Günther; Christopher Latkoczy; Marcel Guillong; Erik H. Hauri; Heidi E. Höfer; Yann Lahaye; Kersten H Horz; Dorrit E. Jacob; Simone A. Kasemann; Adam J.R. Kent; Thomas E Ludwig; Thomas Zack; Paul R.D. Mason; Anette Meixner; Martin Rösner; K. Misawa; Barbara P. Nash; Jörg A. Pfänder; Wayne R. Premo; Weidong Sun; Massimo Tiepolo; Riccardo Vannucci; Torsten Walter Vennemann; Dave Wayne; Jon Woodhead",
-      "cited": 948
+      "cited": 950
     },
     {
       "doi": "10.1130/g22222.1",
@@ -3128,7 +3104,7 @@
       "year": 2006,
       "journal": "Geology",
       "authors": "Graham Heinson; Nicholas G Direen; Rob M. Gill",
-      "cited": 143
+      "cited": 144
     },
     {
       "doi": "10.1029/2005gl025328",
@@ -3136,7 +3112,7 @@
       "year": 2006,
       "journal": "Geophysical Research Letters",
       "authors": "Kate Selway; Graham Heinson; Martin Hand",
-      "cited": 25
+      "cited": 24
     },
     {
       "doi": "10.1071/eg06231",
@@ -3168,7 +3144,7 @@
       "year": 2005,
       "journal": "Geophysical monograph",
       "authors": "Malcolm Sambridge; Nicholas Rawlinson",
-      "cited": 36
+      "cited": 37
     },
     {
       "doi": "10.2118/93146-ms",
@@ -3184,7 +3160,7 @@
       "year": 2005,
       "journal": "All Days",
       "authors": "Hirofumi Okano; Gillian Elizabeth Pickup; Michael Andrew Christie; Sam Subbey; Malcolm Sambridge; Hashem Monfared",
-      "cited": 12
+      "cited": 14
     },
     {
       "doi": "10.1111/j.1365-246x.2005.02567.x",
@@ -3200,7 +3176,7 @@
       "year": 2005,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Meghan S. Miller; A. Gorbatov; Brian L. N. Kennett",
-      "cited": 82
+      "cited": 81
     },
     {
       "doi": "10.1016/j.chemgeo.2005.09.029",
@@ -3208,15 +3184,7 @@
       "year": 2005,
       "journal": "Chemical Geology",
       "authors": "Norman J. Pearson; William L. Griffin; Olivier Alard; Suzanne Yvette O'Reilly",
-      "cited": 80
-    },
-    {
-      "doi": "10.1190/1.2057981",
-      "title": "Marine self-potential gradient exploration of the continental margin",
-      "year": 2005,
-      "journal": "Geophysics",
-      "authors": "Graham Heinson; Antony White; David J. Robinson; Nader Fathianpour",
-      "cited": 30
+      "cited": 82
     },
     {
       "doi": "10.1016/j.jappgeo.2005.03.002",
@@ -3225,6 +3193,14 @@
       "journal": "Journal of Applied Geophysics",
       "authors": "Brian Barrett; Graham Heinson; Michael A. Hatch; Andrew Telfer",
       "cited": 30
+    },
+    {
+      "doi": "10.1190/1.2057981",
+      "title": "Marine self-potential gradient exploration of the continental margin",
+      "year": 2005,
+      "journal": "Geophysics",
+      "authors": "Graham Heinson; Antony White; David J. Robinson; Nader Fathianpour",
+      "cited": 29
     },
     {
       "doi": "10.1080/08120090500304281",
@@ -3272,7 +3248,7 @@
       "year": 2004,
       "journal": "Geophysical Journal International",
       "authors": "Nicholas Rawlinson; Malcolm Sambridge",
-      "cited": 505
+      "cited": 507
     },
     {
       "doi": "10.1190/1.1801950",
@@ -3280,7 +3256,7 @@
       "year": 2004,
       "journal": "Geophysics",
       "authors": "Nicholas Rawlinson; Malcolm Sambridge",
-      "cited": 241
+      "cited": 242
     },
     {
       "doi": "10.1029/2003jb002652",
@@ -3288,7 +3264,7 @@
       "year": 2004,
       "journal": "Journal of Geophysical Research Atmospheres",
       "authors": "E. Debayle; Malcolm Sambridge",
-      "cited": 124
+      "cited": 126
     },
     {
       "doi": "10.1016/j.petrol.2004.02.011",
@@ -3296,7 +3272,7 @@
       "year": 2004,
       "journal": "Journal of Petroleum Science and Engineering",
       "authors": "Sam Subbey; Michael Andrew Christie; Malcolm Sambridge",
-      "cited": 81
+      "cited": 83
     },
     {
       "doi": "10.1111/j.1365-246x.2003.02137.x",
@@ -3323,6 +3299,14 @@
       "cited": 8
     },
     {
+      "doi": "10.1029/2003gc000653",
+      "title": "Tomoeye: A Matlab package for visualization of three‐dimensional tomographic models",
+      "year": 2004,
+      "journal": "Geochemistry Geophysics Geosystems",
+      "authors": "A. Gorbatov; Ajay C. Limaye; Malcolm Sambridge",
+      "cited": 5
+    },
+    {
       "doi": "10.1071/aseg2004ab014",
       "title": "Holistically calibrating, processing and inverting frequency domain AEM surveys",
       "year": 2004,
@@ -3331,20 +3315,12 @@
       "cited": 5
     },
     {
-      "doi": "10.1029/2003gc000653",
-      "title": "Tomoeye: A Matlab package for visualization of three‐dimensional tomographic models",
-      "year": 2004,
-      "journal": "Geochemistry Geophysics Geosystems",
-      "authors": "A. Gorbatov; Ajay C. Limaye; Malcolm Sambridge",
-      "cited": 3
-    },
-    {
       "doi": "10.1016/j.epsl.2004.05.018",
       "title": "Imaging changes in morphology, geometry, and physical properties of the subducting Pacific plate along the Izu–Bonin–Mariana arc",
       "year": 2004,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Meghan S. Miller; Brian L. N. Kennett; Gordon Stuart Lister",
-      "cited": 79
+      "cited": 78
     },
     {
       "doi": "10.1016/j.tecto.2004.07.060",
@@ -3352,7 +3328,7 @@
       "year": 2004,
       "journal": "Tectonophysics",
       "authors": "Steven Constable; Graham Heinson",
-      "cited": 44
+      "cited": 47
     },
     {
       "doi": "10.1007/s10040-004-0356-y",
@@ -3400,7 +3376,7 @@
       "year": 2003,
       "journal": "Advances in geophysics",
       "authors": "Nicholas Rawlinson; Malcolm Sambridge",
-      "cited": 283
+      "cited": 294
     },
     {
       "doi": "10.1029/2001gc000213",
@@ -3416,7 +3392,7 @@
       "year": 2003,
       "journal": "SPE Reservoir Simulation Conference",
       "authors": "Sam Subbey; Mike Christie; Malcolm Sambridge",
-      "cited": 69
+      "cited": 68
     },
     {
       "doi": "10.1029/2003gl018090",
@@ -3424,7 +3400,7 @@
       "year": 2003,
       "journal": "Geophysical Research Letters",
       "authors": "Anya M. Reading; Brian L. N. Kennett; Malcolm Sambridge",
-      "cited": 59
+      "cited": 63
     },
     {
       "doi": "10.1046/j.1365-246x.2003.01983.x",
@@ -3464,7 +3440,7 @@
       "year": 2003,
       "journal": "Environmental Geology",
       "authors": "Fritjof Fagerlund; Graham Heinson",
-      "cited": 76
+      "cited": 78
     },
     {
       "doi": "10.11120/plan.2003.00110016",
@@ -3528,7 +3504,7 @@
       "year": 2002,
       "journal": "Journal of Structural Geology",
       "authors": "Tim Rawling; Gordon Stuart Lister",
-      "cited": 56
+      "cited": 62
     },
     {
       "doi": "10.1029/2000rg000089",
@@ -3536,7 +3512,7 @@
       "year": 2002,
       "journal": "Reviews of Geophysics",
       "authors": "Malcolm Sambridge; Klaus Mosegaard",
-      "cited": 936
+      "cited": 960
     },
     {
       "doi": "10.1088/0266-5611/18/3/201",
@@ -3544,7 +3520,7 @@
       "year": 2002,
       "journal": "Inverse Problems",
       "authors": "Klaus Mosegaard; Malcolm Sambridge",
-      "cited": 383
+      "cited": 388
     },
     {
       "doi": "10.1029/2001jb000498",
@@ -3552,7 +3528,7 @@
       "year": 2002,
       "journal": "Journal of Geophysical Research Atmospheres",
       "authors": "J. Arthur Snoke; Malcolm Sambridge",
-      "cited": 47
+      "cited": 45
     },
     {
       "doi": "10.1029/2000jb000035",
@@ -3568,7 +3544,7 @@
       "year": 2002,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Olivier Alard; William L. Griffin; Norman J. Pearson; Jean-Pierre Lorand; Suzanne Yvette O'Reilly",
-      "cited": 247
+      "cited": 248
     },
     {
       "doi": "10.1016/s0016-7037(01)00823-7",
@@ -3576,7 +3552,7 @@
       "year": 2002,
       "journal": "Geochimica et Cosmochimica Acta",
       "authors": "Norman J. Pearson; Olivier Alard; William L. Griffin; Simon E. Jackson; Suzanne Yvette O'Reilly",
-      "cited": 193
+      "cited": 194
     },
     {
       "doi": "10.1071/eg02115",
@@ -3592,7 +3568,7 @@
       "year": 2001,
       "journal": "Geological Society London Special Publications",
       "authors": "Gordon Stuart Lister; Marnie A. Forster; Tim Rawling",
-      "cited": 117
+      "cited": 124
     },
     {
       "doi": "10.1007/pl00001158",
@@ -3600,7 +3576,7 @@
       "year": 2001,
       "journal": "Pure and Applied Geophysics",
       "authors": "Malcolm Sambridge; Brian L. N. Kennett",
-      "cited": 106
+      "cited": 107
     },
     {
       "doi": "10.1088/0266-5611/17/3/302",
@@ -3608,7 +3584,7 @@
       "year": 2001,
       "journal": "Inverse Problems",
       "authors": "Malcolm Sambridge",
-      "cited": 101
+      "cited": 105
     },
     {
       "doi": "10.1007/978-3-0348-8250-7_15",
@@ -3624,7 +3600,7 @@
       "year": 2001,
       "journal": "Earth and Planetary Science Letters",
       "authors": "Ambre Luguet; Olivier Alard; Jean-Pierre Lorand; Norman J. Pearson; C.G. Ryan; Suzanne Yvette O'Reilly",
-      "cited": 178
+      "cited": 179
     },
     {
       "doi": "10.1046/j.1365-246x.2001.00514.x",
@@ -3648,7 +3624,7 @@
       "year": 2000,
       "journal": "Geophysical Journal International",
       "authors": "T. Nicholson; Malcolm Sambridge; Ólafur Guðmundsson",
-      "cited": 56
+      "cited": 57
     },
     {
       "doi": "10.1029/2000gl011559",
@@ -3664,7 +3640,7 @@
       "year": 2000,
       "journal": "Nature",
       "authors": "Olivier Alard; William L. Griffin; Jean-Pierre Lorand; Simon E. Jackson; Suzanne Yvette O'Reilly",
-      "cited": 519
+      "cited": 521
     },
     {
       "doi": "10.1029/2000gl011473",
@@ -3672,7 +3648,7 @@
       "year": 2000,
       "journal": "Geophysical Research Letters",
       "authors": "Graham Heinson; Steven Constable; Antony White",
-      "cited": 42
+      "cited": 43
     },
     {
       "doi": "10.1071/eg00052",
@@ -3688,7 +3664,7 @@
       "year": 2000,
       "journal": "Exploration Geophysics",
       "authors": "Igor Popkov; Antony White; Graham Heinson; Steven Constable; Peter Milligan; Frederick E. M. Lilley",
-      "cited": 10
+      "cited": 11
     },
     {
       "doi": "10.1144/gsl.sp.1999.154.01.05",
@@ -3704,7 +3680,7 @@
       "year": 1999,
       "journal": "Geophysical Journal International",
       "authors": "Malcolm Sambridge",
-      "cited": 1751
+      "cited": 1780
     },
     {
       "doi": "10.1046/j.1365-246x.1999.00900.x",
@@ -3712,7 +3688,7 @@
       "year": 1999,
       "journal": "Geophysical Journal International",
       "authors": "Malcolm Sambridge",
-      "cited": 952
+      "cited": 972
     },
     {
       "doi": "10.1029/97jb02488",
@@ -3720,7 +3696,7 @@
       "year": 1998,
       "journal": "Journal of Geophysical Research Atmospheres",
       "authors": "Ólafur Guðmundsson; Malcolm Sambridge",
-      "cited": 468
+      "cited": 474
     },
     {
       "doi": "10.1088/0266-5611/14/3/005",
@@ -3744,7 +3720,7 @@
       "year": 1997,
       "journal": "Basin Research",
       "authors": "Jean Braun; Malcolm Sambridge",
-      "cited": 446
+      "cited": 458
     },
     {
       "doi": "10.1016/s0016-7037(97)00130-0",
@@ -3752,7 +3728,7 @@
       "year": 1997,
       "journal": "Geochimica et Cosmochimica Acta",
       "authors": "Malcolm Sambridge; David D Lambert",
-      "cited": 47
+      "cited": 48
     }
   ]
 }

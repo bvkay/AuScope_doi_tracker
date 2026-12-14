@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:20:24.658Z",
+  "generated": "2026-12-14T19:07:12.127Z",
   "records": [
     {
       "name": "GPlates",
@@ -12,7 +12,7 @@
       ],
       "status": "active",
       "note": "",
-      "publications": 274,
+      "publications": 275,
       "citations": 8117,
       "earliestYear": 2012,
       "latestYear": 2026,
@@ -278,6 +278,16 @@
           "evidence": "text-software"
         },
         {
+          "doi": "10.1126/sciadv.aeg2420",
+          "title": "Latitude-constrained low-18O magmatism links plate motion to Earth's hydrosphere-lithosphere cycle.",
+          "authors": "Yu Huang; Xiao‐Lei Wang; Ilya N. Bindeman; Christopher J. Spencer; Ross N. Mitchell; Zhi-Qin Xu",
+          "year": 2026,
+          "journal": "Science Advances",
+          "cited": 0,
+          "oa": true,
+          "evidence": "text-software"
+        },
+        {
           "doi": "10.1038/s41467-026-75597-2",
           "title": "Latitudinal manganese gradient dynamics associated with Earth's major ice ages.",
           "authors": "Xubin Wang; Alexandre Pohl; Rosalind E. M. Rickaby; Zunli Lu",
@@ -314,16 +324,6 @@
           "year": 2026,
           "journal": "Nature Communications",
           "cited": 2,
-          "oa": true,
-          "evidence": "text-software"
-        },
-        {
-          "doi": "10.1029/2026gb009144",
-          "title": "Modeled Changes in Marine Primary Productivity During the Middle Miocene Warming",
-          "authors": "Julia Campbell; Christopher J. Poulsen; Jorijntje Henderiks; Joseph D. Asanbe; Anjana Kuinkel; R. Paul Acosta",
-          "year": 2026,
-          "journal": "Global Biogeochemical Cycles",
-          "cited": 0,
           "oa": true,
           "evidence": "text-software"
         },
@@ -415,6 +415,16 @@
           "journal": "PLOS One",
           "cited": 1,
           "oa": false,
+          "evidence": "text-software"
+        },
+        {
+          "doi": "10.1126/sciadv.aeh6184",
+          "title": "Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism.",
+          "authors": "Arthur Vicentini de Oliveira; Denis Fougerouse; Uwe Kirscher; Hugo K.H. Olierook; Axel Karl Schmitt; Dawid Szymanowski; Bruno Vieira Ribeiro; Luc S. Doucet; Peter D. Kinny; Anderson Matias dos Santos; Artur Deditius",
+          "year": 2026,
+          "journal": "Science Advances",
+          "cited": 0,
+          "oa": true,
           "evidence": "text-software"
         },
         {
@@ -2769,8 +2779,8 @@
       "status": "active",
       "note": "",
       "publications": 52,
-      "citations": 437,
-      "earliestYear": 2020,
+      "citations": 441,
+      "earliestYear": 2019,
       "latestYear": 2026,
       "records": [
         {
@@ -2834,16 +2844,6 @@
           "evidence": "text-software"
         },
         {
-          "doi": "10.6084/m9.figshare.33193566",
-          "title": "Our Journey from Underworld2 to Underworld3",
-          "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
-          "year": 2026,
-          "journal": "Figshare",
-          "cited": 0,
-          "oa": true,
-          "evidence": "text-software"
-        },
-        {
           "doi": "10.1029/2025gc012769",
           "title": "Subduction System Response to Ribbon Collision: Implications on the Intra‐Plate Force Balance and the Style of Slab Deformation",
           "authors": "Andres Felipe Rodriguez Corcho; Sara Polanco; Dan Sandiford; Rebecca Farrington; Louis N. Moresi",
@@ -2869,7 +2869,7 @@
           "authors": "Fabio A Capitanio; Thyagarajulu Gollapalli; Radhakrishna Munukutla; Juan Carlos Graciosa; Zuhair Mohd; Adam Beall; Luca Dal Zilio",
           "year": 2025,
           "journal": "Nature Communications",
-          "cited": 5,
+          "cited": 6,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -3259,7 +3259,7 @@
           "authors": "Andres Felipe Rodriguez Corcho; Sara Morón; Rebecca Farrington; Romain Beucher; Camilo Montes; Louis N. Moresi",
           "year": 2022,
           "journal": "Geochemistry Geophysics Geosystems",
-          "cited": 3,
+          "cited": 4,
           "oa": true,
           "evidence": "candidate"
         },
@@ -3289,7 +3289,17 @@
           "authors": "John Mansour; Julian Giordani; Louis N. Moresi; Romain Beucher; Owen L. Kaluza; Mirko Velić; Rebecca Farrington; Steve Quenette; Adam Beall",
           "year": 2020,
           "journal": "The Journal of Open Source Software",
-          "cited": 79,
+          "cited": 81,
+          "oa": true,
+          "evidence": "candidate"
+        },
+        {
+          "doi": "10.59350/2nhnt-the20",
+          "title": "Viscoelasticity in Underworld2",
+          "authors": "Rebecca Farrington",
+          "year": 2019,
+          "journal": "",
+          "cited": 0,
           "oa": true,
           "evidence": "candidate"
         }
@@ -3435,7 +3445,7 @@
       "status": "retired",
       "note": "Developed at the University of Queensland. AuScope-funded in earlier years; no longer funded or maintained.",
       "publications": 5,
-      "citations": 52,
+      "citations": 53,
       "earliestYear": 2008,
       "latestYear": 2026,
       "records": [
@@ -3465,7 +3475,7 @@
           "authors": "Lutz Gross; A. Soueid Ahmed; A. Revil",
           "year": 2021,
           "journal": "Geophysical Journal International",
-          "cited": 21,
+          "cited": 22,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -3621,7 +3631,7 @@
       "openIssues": 4,
       "createdAt": "2026-05-18T10:25:20Z",
       "updatedAt": "2026-11-12T15:58:05Z",
-      "pushedAt": "2026-12-09T05:47:59Z"
+      "pushedAt": "2026-12-14T15:29:09Z"
     },
     {
       "name": "AuScope-Cat",
@@ -3743,11 +3753,11 @@
       "archived": false,
       "fork": false,
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "openIssues": 0,
       "createdAt": "2026-12-02T01:27:20Z",
       "updatedAt": "2026-12-02T01:28:28Z",
-      "pushedAt": "2026-12-02T01:28:23Z"
+      "pushedAt": "2026-12-14T06:43:44Z"
     },
     {
       "name": "AuScope-RAiD-Registry",
@@ -4733,7 +4743,7 @@
     }
   ],
   "githubMetadata": {
-    "generated": "2026-12-09T06:20:03.426Z",
+    "generated": "2026-12-14T19:06:51.206Z",
     "organisation": "AuScope",
     "organisationUrl": "https://github.com/AuScope",
     "source": "https://api.github.com/orgs/AuScope/repos",

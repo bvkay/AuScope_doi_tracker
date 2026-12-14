@@ -1,11 +1,11 @@
 {
   "metadata": {
     "type": "verified",
-    "last_updated": "2026-12-09T05:59:00.174Z",
-    "total_count": 699,
+    "last_updated": "2026-12-14T18:28:32.697Z",
+    "total_count": 697,
     "by_tier": {
       "verified": 92,
-      "candidate-strong": 607
+      "candidate-strong": 605
     }
   },
   "records": [
@@ -3145,7 +3145,8 @@
         "0000-0001-5494-2296",
         "0009-0001-8528-430X",
         "0000-0002-8550-5256",
-        "0000-0003-4094-7891"
+        "0000-0003-4094-7891",
+        "0009-0001-0465-6555"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -4248,7 +4249,7 @@
         "University of Wisconsin–Madison",
         "Friedrich-Alexander-Universität Erlangen-Nürnberg",
         "University of Leeds",
-        "Planetary Science Institute",
+        "Northwest University",
         "University of Hong Kong",
         "Centre National de la Recherche Scientifique",
         "Aix-Marseille Université",
@@ -4282,7 +4283,7 @@
         "01y2jtd41",
         "00f7hpc57",
         "024mrxd33",
-        "05vvg9554",
+        "00z3td547",
         "02zhqgq86",
         "02feahw73",
         "035xkbk20",
@@ -4754,6 +4755,44 @@
       ]
     },
     {
+      "doi": "10.5281/zenodo.25110525",
+      "title": "Three-dimensional magnetotelluric resistivity models beneath the Flinders Ranges, South Australia",
+      "authors": "Relly Margiono; Graham Heinson",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Adelaide University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "028g18b61"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5076542320",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0001-7926-3599",
+        "0000-0001-7106-0789"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:028g18b61"
+      ]
+    },
+    {
       "doi": "10.5194/egusphere-egu24-14052",
       "title": "Who has got what where? FAIR-ly coordinating multiple levels of geophysical data products over distributed Research Infrastructures (RIs) to meet diverse computational needs and capabilities of users.",
       "authors": "Lesley A. I. Wyborn; Nigel Rees; Jo Croucher; Hannes Hollmann; Rebecca Farrington; B. J. K. Evans; Stephan Thiel; Mark L. Duffett; Tim Rawling",
@@ -4772,8 +4811,7 @@
         "Australian National University",
         "National Computational Infrastructure",
         "AuScope",
-        "Commonwealth Scientific and Industrial Research Organisation",
-        "Mineral Resources"
+        "Commonwealth Scientific and Industrial Research Organisation"
       ],
       "countries": [
         "AU"
@@ -4782,8 +4820,7 @@
         "019wvm592",
         "04yx6dh41",
         "04s1m4564",
-        "03qn8fb07",
-        "039b65w79"
+        "03qn8fb07"
       ],
       "authorIds": [
         "https://openalex.org/A5004401344",
@@ -5583,7 +5620,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2025,
-      "cited": 8,
+      "cited": 9,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -5857,6 +5894,66 @@
       ]
     },
     {
+      "doi": "10.1029/2025gc012317",
+      "title": "Temporal Evolution of Seismicity in the Central Southern Alps, New Zealand: Evidence for Rainfall‐Triggered Seismicity",
+      "authors": "Konstantinos Michailos; Calum John Chamberlain; Guy D. H. Simpson; Simon C. Cox; John Townend; Lauren Vargo; Nicolas Oestreicher; Meghan S. Miller",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2025,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "earthquake and tectonic studies; Geotechnical and Geomechanical Engineering; Earthquake Detection and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "Australian National University",
+        "Victoria University of Wellington",
+        "University of Geneva",
+        "GNS Science",
+        "WSL Institute for Snow and Avalanche Research SLF"
+      ],
+      "countries": [
+        "AU",
+        "NZ",
+        "CH"
+      ],
+      "rors": [
+        "019wvm592",
+        "0040r6f76",
+        "01swzsf04",
+        "03vaqfv64",
+        "04pzmmv39"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5037812826",
+        "https://openalex.org/A5017030162",
+        "https://openalex.org/A5049407165",
+        "https://openalex.org/A5032480654",
+        "https://openalex.org/A5048107638",
+        "https://openalex.org/A5059842854",
+        "https://openalex.org/A5076056588",
+        "https://openalex.org/A5026672994"
+      ],
+      "authorOrcids": [
+        "0000-0003-3011-6939",
+        "0000-0003-2317-2609",
+        "0000-0003-3734-7246",
+        "0000-0001-5899-8035",
+        "0000-0002-7017-620X",
+        "0000-0001-7037-0451",
+        "0000-0003-2686-5769",
+        "0000-0001-5494-2296"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-5494-2296",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1785/0220250046",
       "title": "Illuminating Subsurface Structures Beneath Lake George Fault Zone, Southeast Australia with Traffic Noise",
       "authors": "Chengxin Jiang; Meghan S. Miller",
@@ -5946,66 +6043,6 @@
       ]
     },
     {
-      "doi": "10.1029/2025gc012317",
-      "title": "Temporal Evolution of Seismicity in the Central Southern Alps, New Zealand: Evidence for Rainfall‐Triggered Seismicity",
-      "authors": "Konstantinos Michailos; Calum John Chamberlain; Guy D. H. Simpson; Simon C. Cox; John Townend; Lauren Vargo; Nicolas Oestreicher; Meghan S. Miller",
-      "journal": "Geochemistry Geophysics Geosystems",
-      "publisher": "Wiley",
-      "year": 2025,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Geotechnical and Geomechanical Engineering; Earthquake Detection and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 8,
-      "institutions": [
-        "Australian National University",
-        "Victoria University of Wellington",
-        "University of Geneva",
-        "GNS Science",
-        "WSL Institute for Snow and Avalanche Research SLF"
-      ],
-      "countries": [
-        "AU",
-        "NZ",
-        "CH"
-      ],
-      "rors": [
-        "019wvm592",
-        "0040r6f76",
-        "01swzsf04",
-        "03vaqfv64",
-        "04pzmmv39"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5037812826",
-        "https://openalex.org/A5017030162",
-        "https://openalex.org/A5049407165",
-        "https://openalex.org/A5032480654",
-        "https://openalex.org/A5048107638",
-        "https://openalex.org/A5059842854",
-        "https://openalex.org/A5076056588",
-        "https://openalex.org/A5026672994"
-      ],
-      "authorOrcids": [
-        "0000-0003-3011-6939",
-        "0000-0003-2317-2609",
-        "0000-0003-3734-7246",
-        "0000-0001-5899-8035",
-        "0000-0002-7017-620X",
-        "0000-0001-7037-0451",
-        "0000-0003-2686-5769",
-        "0000-0001-5494-2296"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-5494-2296",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1029/2025gl117119",
       "title": "Building Blocks of Cratonic Lithosphere in Southwestern Australia: Early Results of WA Array",
       "authors": "Vadim Levin; Huaiyu Yuan; Ruth Murdie; Klaus Gessner; R. Quentin de Gromard; Meghan S. Miller",
@@ -6056,65 +6093,13 @@
       ]
     },
     {
-      "doi": "10.1038/s43247-025-03026-1",
-      "title": "Open- versus closed-system magmatism on Mars revealed by shergottites",
-      "authors": "Chad J. Peel; Geoffrey H. Howarth; Gelu Costin; Olivier Alard; Stephen Foley",
-      "journal": "Communications Earth & Environment",
-      "publisher": "Nature Portfolio",
-      "year": 2025,
-      "cited": 2,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Astro and Planetary Science; Planetary Science and Exploration; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "University of Cape Town",
-        "Rice University",
-        "Australian National University",
-        "Macquarie University"
-      ],
-      "countries": [
-        "ZA",
-        "US",
-        "AU"
-      ],
-      "rors": [
-        "03p74gp79",
-        "008zs3103",
-        "019wvm592",
-        "01sf06y89"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5007575176",
-        "https://openalex.org/A5091026813",
-        "https://openalex.org/A5040395903",
-        "https://openalex.org/A5034349319",
-        "https://openalex.org/A5015162425"
-      ],
-      "authorOrcids": [
-        "0000-0002-5414-489X",
-        "0000-0001-5008-2399",
-        "0000-0003-3054-7886",
-        "0000-0002-0832-6625",
-        "0000-0001-7510-0223"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-0832-6625",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.3354/meps14986",
       "title": "Challenging traditional methods of age estimation: elemental and isotopic characterisation of speartooth shark Glyphis glyphis vertebrae",
       "authors": "Hilary M. K. Lewis; Michael I. Grant; Olivier Alard; Peter M. Kyne; Huiqing Huang; Yoann Gréau; Alastair V. Harry; Grant Johnson; Amy Kirke; Brandon Mahan",
       "journal": "Marine Ecology Progress Series",
       "publisher": "Inter-Research",
       "year": 2025,
-      "cited": 1,
+      "cited": 2,
       "type": "article",
       "isOA": "Yes",
       "subject": "Ichthyology and Marine Biology; Marine and fisheries research; Fish Biology and Ecology Studies",
@@ -6174,6 +6159,58 @@
         "0000-0002-6503-3976",
         "0000-0001-5612-2785",
         "0000-0002-5371-0730"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0002-0832-6625",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1038/s43247-025-03026-1",
+      "title": "Open- versus closed-system magmatism on Mars revealed by shergottites",
+      "authors": "Chad J. Peel; Geoffrey H. Howarth; Gelu Costin; Olivier Alard; Stephen Foley",
+      "journal": "Communications Earth & Environment",
+      "publisher": "Nature Portfolio",
+      "year": 2025,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Planetary Science and Exploration; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "University of Cape Town",
+        "Rice University",
+        "Australian National University",
+        "Macquarie University"
+      ],
+      "countries": [
+        "ZA",
+        "US",
+        "AU"
+      ],
+      "rors": [
+        "03p74gp79",
+        "008zs3103",
+        "019wvm592",
+        "01sf06y89"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5007575176",
+        "https://openalex.org/A5091026813",
+        "https://openalex.org/A5040395903",
+        "https://openalex.org/A5034349319",
+        "https://openalex.org/A5015162425"
+      ],
+      "authorOrcids": [
+        "0000-0002-5414-489X",
+        "0000-0001-5008-2399",
+        "0000-0003-3054-7886",
+        "0000-0002-0832-6625",
+        "0000-0001-7510-0223"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -6253,7 +6290,6 @@
       "authorCount": 8,
       "institutions": [
         "Hiroshima University",
-        "Tokyo Institute of Technology",
         "Institute of Science Tokyo",
         "Australian National University",
         "Tohoku University",
@@ -6266,7 +6302,6 @@
       ],
       "rors": [
         "03t78wx29",
-        "0112mx960",
         "05dqf9946",
         "019wvm592",
         "01dq60k83",
@@ -7283,7 +7318,7 @@
       "journal": "Earth Surface Dynamics",
       "publisher": "Copernicus Publications",
       "year": 2024,
-      "cited": 6,
+      "cited": 7,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological formations and processes; Geological and Geophysical Studies; Geology and Paleoclimatology Research",
@@ -7921,7 +7956,7 @@
       "journal": "The Seismic Record",
       "publisher": "Seismological Society of America",
       "year": 2024,
-      "cited": 23,
+      "cited": 22,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geophysics and Sensor Technology",
@@ -7972,7 +8007,7 @@
       "journal": "Journal of Geophysical Research Machine Learning and Computation",
       "publisher": "Wiley",
       "year": 2024,
-      "cited": 19,
+      "cited": 18,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismology and Earthquake Studies; Image and Signal Denoising Methods",
@@ -8069,7 +8104,7 @@
       "journal": "Remote Sensing of Environment",
       "publisher": "Elsevier BV",
       "year": 2024,
-      "cited": 13,
+      "cited": 14,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Synthetic Aperture Radar (SAR) Applications and Techniques; Earthquake and Disaster Impact Studies",
@@ -8246,7 +8281,7 @@
     {
       "doi": "10.1130/g52735.1",
       "title": "Opening of the North Atlantic Ocean and the rise of Scandinavian mountains",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "journal": "Geology",
       "publisher": "Geological Society of America",
       "year": 2024,
@@ -8724,53 +8759,6 @@
       ]
     },
     {
-      "doi": "10.22541/essoar.170689115.50644908/v2",
-      "title": "Investigating the Lid Effect in the Generation of Ocean Island Basalts",
-      "authors": "Shihao Jiang; Rhys Hawkins; Mark Hoggard; D. Rhodri Davies; I. H. Campbell",
-      "journal": "ESS Open Archive",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "preprint",
-      "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University",
-        "Lyon 1 Université"
-      ],
-      "countries": [
-        "AU",
-        "FR"
-      ],
-      "rors": [
-        "019wvm592",
-        "029brtt94"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5057469316",
-        "https://openalex.org/A5046498993",
-        "https://openalex.org/A5046180202",
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5005758630"
-      ],
-      "authorOrcids": [
-        "0009-0002-2931-5340",
-        "0000-0001-7295-6691",
-        "0000-0003-4310-3862",
-        "0000-0002-7662-9468",
-        "0000-0001-8578-0154"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1029/2023sw003758",
       "title": "Geoelectric Field Estimations During Geomagnetic Storm in North China From SinoProbe Magnetotelluric Impedances",
       "authors": "Qihe Shao; Ying Liu; Yinhe Luo; Graham Heinson; Yixian Xu; Jinsong Du; Chao Chen",
@@ -8831,7 +8819,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2024,
-      "cited": 7,
+      "cited": 6,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Modeling and Analysis",
@@ -9141,7 +9129,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 27,
+      "cited": 29,
       "type": "article",
       "isOA": "Yes",
       "subject": "Research Data Management Practices; Scientific Computing and Data Management; Data Analysis and Archiving",
@@ -9963,7 +9951,7 @@
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2023,
-      "cited": 9,
+      "cited": 10,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -10045,7 +10033,7 @@
       "journal": "Hydrology and earth system sciences",
       "publisher": "Copernicus Publications",
       "year": 2023,
-      "cited": 21,
+      "cited": 22,
       "type": "article",
       "isOA": "Yes",
       "subject": "Hydrology and Watershed Management Studies; Environmental Monitoring and Data Management; Soil Moisture and Remote Sensing",
@@ -10944,7 +10932,7 @@
       "journal": "Gondwana Research",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 12,
+      "cited": 13,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Mineralogy and Gemology Studies",
@@ -11123,7 +11111,7 @@
       "journal": "Elsevier eBooks",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 39,
+      "cited": 38,
       "type": "book chapter",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geophysics and Gravity Measurements",
@@ -11257,7 +11245,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 19,
+      "cited": 20,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Astro and Planetary Science",
@@ -11639,7 +11627,7 @@
       "journal": "Geostandards and Geoanalytical Research",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 39,
+      "cited": 37,
       "type": "article",
       "isOA": "Yes",
       "subject": "Research Data Management Practices; Geological and Geochemical Analysis; Scientific Computing and Data Management",
@@ -12000,7 +11988,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 3,
+      "cited": 4,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide",
@@ -12100,7 +12088,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2022,
-      "cited": 24,
+      "cited": 25,
       "type": "article",
       "isOA": "Yes",
       "subject": "Markov Chains and Monte Carlo Methods; Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods",
@@ -12528,7 +12516,7 @@
     {
       "doi": "10.5194/egusphere-egu22-6661",
       "title": "Ocean break-up and related mountain rise controlled by a continentalcrustal root",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "journal": "EGU General Assembly Conference Abstracts",
       "publisher": "Copernicus Publications",
       "year": 2022,
@@ -12742,7 +12730,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 35,
+      "cited": 34,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -12807,15 +12795,13 @@
         "Géoazur",
         "Institut de Recherche pour le Développement",
         "University of French Guiana",
-        "Australian National University",
-        "British Geological Survey"
+        "Australian National University"
       ],
       "countries": [
         "FR",
         "GP",
         "GF",
-        "AU",
-        "GB"
+        "AU"
       ],
       "rors": [
         "02feahw73",
@@ -12827,8 +12813,7 @@
         "05xtktk35",
         "05q3vnk25",
         "00nb39k71",
-        "019wvm592",
-        "04a7gbp98"
+        "019wvm592"
       ],
       "authorIds": [
         "https://openalex.org/A5065020467",
@@ -12951,7 +12936,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 16,
+      "cited": 14,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies",
@@ -13843,7 +13828,7 @@
     {
       "doi": "10.1029/2020jb020545",
       "title": "Evidence for the Innermost Inner Core: Robust Parameter Search for Radially Varying Anisotropy Using the Neighborhood Algorithm",
-      "authors": "J. Stephenson; ‪Hrvoje Tkalčić; Malcolm Sambridge",
+      "authors": "J. Stephenson; Hrvoje Tkalčić; Malcolm Sambridge",
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2021,
@@ -13883,7 +13868,7 @@
     {
       "doi": "10.1029/2020jb021557",
       "title": "Lowermost Mantle Shear‐Velocity Structure From Hierarchical Trans‐Dimensional Bayesian Tomography",
-      "authors": "Sima Mousavi; ‪Hrvoje Tkalčić; Rhys Hawkins; Malcolm Sambridge",
+      "authors": "Sima Mousavi; Hrvoje Tkalčić; Rhys Hawkins; Malcolm Sambridge",
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2021,
@@ -13928,11 +13913,11 @@
     {
       "doi": "10.1016/j.epsl.2021.116768",
       "title": "Small-scale heterogeneity in the lowermost mantle beneath Alaska and northern Pacific revealed from shear-wave triplications",
-      "authors": "Yuwei Li; Meghan S. Miller; ‪Hrvoje Tkalčić; Malcolm Sambridge",
+      "authors": "Yuwei Li; Meghan S. Miller; Hrvoje Tkalčić; Malcolm Sambridge",
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2021,
-      "cited": 10,
+      "cited": 9,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
@@ -14105,7 +14090,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2021,
-      "cited": 31,
+      "cited": 30,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Geological and Geophysical Studies; earthquake and tectonic studies",
@@ -14396,7 +14381,7 @@
     {
       "doi": "10.5194/egusphere-egu21-15825",
       "title": "Opening of the north-eastern Atlantic and onshore mountain rise controlled by Fennoscandian deep structure",
-      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; ‪Hrvoje Tkalčić; Hans Thybo",
+      "authors": "Anna Makushkina; Benoît Tauzin; Meghan S. Miller; Hrvoje Tkalčić; Hans Thybo",
       "journal": "EGU General Assembly Conference Abstracts",
       "publisher": "Copernicus Publications",
       "year": 2021,
@@ -14618,7 +14603,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2021,
-      "cited": 54,
+      "cited": 53,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies",
@@ -14665,7 +14650,7 @@
       "journal": "Geoscientific model development",
       "publisher": "Copernicus Publications",
       "year": 2021,
-      "cited": 34,
+      "cited": 33,
       "type": "article",
       "isOA": "Yes",
       "subject": "Advanced Numerical Methods in Computational Mathematics; High-pressure geophysics and materials; Computational Fluid Dynamics and Aerodynamics",
@@ -14713,7 +14698,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2021,
-      "cited": 29,
+      "cited": 28,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
@@ -15363,7 +15348,7 @@
       "journal": "The Journal of Open Source Software",
       "publisher": "Open Journals",
       "year": 2020,
-      "cited": 82,
+      "cited": 81,
       "type": "article",
       "isOA": "Yes",
       "subject": "Computational Physics and Python Applications; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -15421,7 +15406,7 @@
       "journal": "Tectonics",
       "publisher": "Wiley",
       "year": 2020,
-      "cited": 37,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies Worldwide; High-pressure geophysics and materials",
@@ -15612,7 +15597,7 @@
       "journal": "Nature",
       "publisher": "Nature Portfolio",
       "year": 2020,
-      "cited": 46,
+      "cited": 43,
       "type": "article",
       "isOA": "No",
       "subject": "Benford’s Law and Fraud Detection; Data-Driven Disease Surveillance; Misinformation and Its Impacts",
@@ -15696,7 +15681,7 @@
       "journal": "Science",
       "publisher": "American Association for the Advancement of Science",
       "year": 2020,
-      "cited": 433,
+      "cited": 434,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Noise Effects and Management; Seismology and Earthquake Studies",
@@ -16214,7 +16199,7 @@
       "journal": "Geological Society of America Bulletin",
       "publisher": "Geological Society of America",
       "year": 2020,
-      "cited": 18,
+      "cited": 19,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological Studies and Exploration; Geological and Geophysical Studies",
@@ -16593,53 +16578,6 @@
         "0000-0002-6457-1852",
         "0000-0001-5023-4655",
         "0000-0002-7662-9468"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0002-7662-9468",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1002/essoar.10504315.1",
-      "title": "Linking Lithospheric Structure, Mantle Flow and Intra-Plate Volcanism",
-      "authors": "Thomas Duvernay; D. Rhodri Davies; Christopher Mathews; Angus H. Gibson; Stephan C. Kramer",
-      "journal": "ESS Open Archive",
-      "publisher": "",
-      "year": 2020,
-      "cited": 1,
-      "type": "preprint",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University",
-        "Imperial College London"
-      ],
-      "countries": [
-        "AU",
-        "GB"
-      ],
-      "rors": [
-        "019wvm592",
-        "041kmwe10"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5034174459",
-        "https://openalex.org/A5072460934",
-        "https://openalex.org/A5038417709",
-        "https://openalex.org/A5083117393",
-        "https://openalex.org/A5075797728"
-      ],
-      "authorOrcids": [
-        "0000-0001-6809-438X",
-        "0000-0002-7662-9468",
-        "0000-0001-7540-3515",
-        "0000-0001-7577-3604",
-        "0000-0002-9193-5092"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -17339,59 +17277,39 @@
       ]
     },
     {
-      "doi": "10.31223/osf.io/b7rj9",
-      "title": "The fingerprints of flexure in slab seismicity",
-      "authors": "Dan Sandiford; Louis N. Moresi; Mike Sandiford; Rebecca Farrington; Ting Yang",
-      "journal": "EarthArXiv (California Digital Library)",
-      "publisher": "California Digital Library",
+      "doi": "10.59350/2nhnt-the20",
+      "title": "Viscoelasticity in Underworld2",
+      "authors": "Rebecca Farrington",
+      "journal": "",
+      "publisher": "",
       "year": 2019,
       "cited": 0,
-      "type": "preprint",
+      "type": "other",
       "isOA": "Yes",
-      "subject": "earthquake and tectonic studies; Geological and Geophysical Studies Worldwide; High-pressure geophysics and materials",
+      "subject": "Rheology and Fluid Dynamics Studies; Advanced Numerical Methods in Computational Mathematics; High-pressure geophysics and materials",
       "sources": [
         "OpenAlex (verified)"
       ],
-      "authorCount": 5,
+      "authorCount": 1,
       "institutions": [
-        "University of Tasmania",
-        "The University of Melbourne",
-        "GFZ Helmholtz Centre for Geosciences",
-        "Institute for Marine and Antarctic Studies",
-        "Australian National University",
-        "Southern University of Science and Technology"
+        "The University of Melbourne"
       ],
       "countries": [
-        "AU",
-        "DE",
-        "CN"
+        "AU"
       ],
       "rors": [
-        "01nfmeh72",
-        "01ej9dk98",
-        "04z8jg394",
-        "00arpt780",
-        "019wvm592",
-        "049tv2d57"
+        "01ej9dk98"
       ],
       "authorIds": [
-        "https://openalex.org/A5067369864",
-        "https://openalex.org/A5027423843",
-        "https://openalex.org/A5026326429",
-        "https://openalex.org/A5016284891",
-        "https://openalex.org/A5016788195"
+        "https://openalex.org/A5016284891"
       ],
       "authorOrcids": [
-        "0000-0002-2207-6837",
-        "0000-0003-3685-174X",
-        "0000-0002-9757-745X",
-        "0000-0002-2594-6965",
-        "0000-0002-3433-0898"
+        "0000-0002-2594-6965"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
         "orcid:0000-0002-2594-6965",
-        "partner-ror:01nfmeh72"
+        "partner-ror:01ej9dk98"
       ]
     },
     {
@@ -17492,7 +17410,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2019,
-      "cited": 69,
+      "cited": 72,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological Modeling and Analysis; Seismic Imaging and Inversion Techniques",
@@ -17553,48 +17471,10 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2019,
-      "cited": 65,
+      "cited": 64,
       "type": "article",
       "isOA": "No",
       "subject": "Gaussian Processes and Bayesian Inference; Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5030571261",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0001-6134-9351",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1093/gji/ggz521",
-      "title": "Gaussian process models—II. Lessons for discrete inversion",
-      "authors": "Andrew P. Valentine; Malcolm Sambridge",
-      "journal": "Geophysical Journal International",
-      "publisher": "Oxford University Press",
-      "year": 2019,
-      "cited": 23,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems; Geophysical and Geoelectrical Methods",
       "sources": [
         "OpenAlex (verified)"
       ],
@@ -17629,7 +17509,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2019,
-      "cited": 21,
+      "cited": 22,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -17673,9 +17553,47 @@
       ]
     },
     {
+      "doi": "10.1093/gji/ggz521",
+      "title": "Gaussian process models—II. Lessons for discrete inversion",
+      "authors": "Andrew P. Valentine; Malcolm Sambridge",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2019,
+      "cited": 22,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5030571261",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0001-6134-9351",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1029/2018jb016400",
       "title": "Transdimensional Bayesian Attenuation Tomography of the Upper Inner Core",
-      "authors": "Tanja Pejić; Rhys Hawkins; Malcolm Sambridge; ‪Hrvoje Tkalčić",
+      "authors": "Tanja Pejić; Rhys Hawkins; Malcolm Sambridge; Hrvoje Tkalčić",
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2019,
@@ -17775,7 +17693,7 @@
       "journal": "Bulletin of the Seismological Society of America",
       "publisher": "Seismological Society of America",
       "year": 2019,
-      "cited": 9,
+      "cited": 10,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geophysics and Sensor Technology",
@@ -17821,7 +17739,7 @@
     {
       "doi": "10.1080/22020586.2019.12073163",
       "title": "AusArray: Toward updatable, high-resolution seismic velocity models of the Australian lithosphere",
-      "authors": "A. Gorbatov; Karol Czarnota; Marcus W. Haynes; Rakib Hassan; Babak Hejrani; Jason Zhao; M. Salmon; Malcolm Sambridge; ‪Hrvoje Tkalčić; Huaiyu Yuan; Nicholas Rawlinson; Anya M. Reading; Brian L. N. Kennett",
+      "authors": "A. Gorbatov; Karol Czarnota; Marcus W. Haynes; Rakib Hassan; Babak Hejrani; Jason Zhao; M. Salmon; Malcolm Sambridge; Hrvoje Tkalčić; Huaiyu Yuan; Nicholas Rawlinson; Anya M. Reading; Brian L. N. Kennett",
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2019,
@@ -18238,7 +18156,7 @@
       "journal": "Nature Geoscience",
       "publisher": "Nature Portfolio",
       "year": 2019,
-      "cited": 110,
+      "cited": 108,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geophysics and Gravity Measurements",
@@ -18298,7 +18216,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2019,
-      "cited": 78,
+      "cited": 76,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; High-pressure geophysics and materials",
@@ -18488,7 +18406,7 @@
       "journal": "Earth Planets and Space",
       "publisher": "Springer Nature",
       "year": 2019,
-      "cited": 25,
+      "cited": 24,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Electromagnetic Simulation and Numerical Methods; Electromagnetic Scattering and Analysis",
@@ -18774,7 +18692,7 @@
     {
       "doi": "10.1002/2018gl077244",
       "title": "Earth's Correlation Wavefield: Late Coda Correlation",
-      "authors": "Thanh‐Son Phạm; ‪Hrvoje Tkalčić; Malcolm Sambridge; Brian L. N. Kennett",
+      "authors": "Thanh‐Son Phạm; Hrvoje Tkalčić; Malcolm Sambridge; Brian L. N. Kennett",
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2018,
@@ -18858,7 +18776,7 @@
       "journal": "Journal of Climate",
       "publisher": "American Meteorological Society",
       "year": 2018,
-      "cited": 20,
+      "cited": 19,
       "type": "article",
       "isOA": "Yes",
       "subject": "Oceanographic and Atmospheric Processes; Climate variability and models; Geophysics and Gravity Measurements",
@@ -19004,7 +18922,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2018,
-      "cited": 85,
+      "cited": 84,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; earthquake and tectonic studies; Geological and Geophysical Studies",
@@ -19058,7 +18976,7 @@
       "journal": "Lithosphere",
       "publisher": "GeoScienceWorld",
       "year": 2018,
-      "cited": 56,
+      "cited": 55,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Seismic Waves and Analysis; Geological Studies and Exploration",
@@ -19249,7 +19167,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2018,
-      "cited": 82,
+      "cited": 83,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies",
@@ -19402,7 +19320,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2018,
-      "cited": 45,
+      "cited": 44,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Astro and Planetary Science",
@@ -19591,7 +19509,7 @@
       "journal": "Pure and Applied Geophysics",
       "publisher": "Birkhäuser",
       "year": 2018,
-      "cited": 34,
+      "cited": 33,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Markov Chains and Monte Carlo Methods; Geological Modeling and Analysis",
@@ -20240,7 +20158,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2017,
-      "cited": 52,
+      "cited": 53,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Numerical methods in inverse problems",
@@ -20277,7 +20195,7 @@
     {
       "doi": "10.1002/2016jb013692",
       "title": "Attenuation tomography of the upper inner core",
-      "authors": "Tanja Pejić; ‪Hrvoje Tkalčić; Malcolm Sambridge; Vernon F. Cormier; Roberto Benavente",
+      "authors": "Tanja Pejić; Hrvoje Tkalčić; Malcolm Sambridge; Vernon F. Cormier; Roberto Benavente",
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2017,
@@ -20291,15 +20209,18 @@
       "authorCount": 5,
       "institutions": [
         "Australian National University",
-        "University of Connecticut"
+        "University of Connecticut",
+        "Research Center for Integrated Disaster Risk Management"
       ],
       "countries": [
         "AU",
-        "US"
+        "US",
+        "CL"
       ],
       "rors": [
         "019wvm592",
-        "02der9h97"
+        "02der9h97",
+        "05mgnvf25"
       ],
       "authorIds": [
         "https://openalex.org/A5069294174",
@@ -20328,7 +20249,7 @@
       "journal": "Geothermics",
       "publisher": "Elsevier BV",
       "year": 2017,
-      "cited": 19,
+      "cited": 18,
       "type": "article",
       "isOA": "No",
       "subject": "Geothermal Energy Systems and Applications; Urban Heat Island Mitigation; Soil Moisture and Remote Sensing",
@@ -20362,56 +20283,6 @@
         "0000-0001-8352-2602",
         "0000-0003-2858-3175",
         "0000-0003-4812-1146"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.31223/osf.io/jatfq",
-      "title": "How do we understand and visualize uncertainty?",
-      "authors": "Malcolm Sambridge; Caroline Beghein; Frederik J. Simons; Roel Snieder",
-      "journal": "EarthArXiv (California Digital Library)",
-      "publisher": "California Digital Library",
-      "year": 2017,
-      "cited": 0,
-      "type": "preprint",
-      "isOA": "Yes",
-      "subject": "Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University",
-        "Colorado School of Mines",
-        "University College London",
-        "Arizona State University"
-      ],
-      "countries": [
-        "AU",
-        "US",
-        "GB"
-      ],
-      "rors": [
-        "019wvm592",
-        "04raf6v53",
-        "02jx3x895",
-        "03efmqc40"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5026543595",
-        "https://openalex.org/A5089653076",
-        "https://openalex.org/A5090527256",
-        "https://openalex.org/A5117416175"
-      ],
-      "authorOrcids": [
-        "0000-0003-2858-3175",
-        "0000-0002-3158-2213",
-        "0000-0003-2021-6645",
-        "0000-0003-1445-0857"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -20501,7 +20372,7 @@
       "journal": "Computers & Geosciences",
       "publisher": "Elsevier BV",
       "year": 2017,
-      "cited": 43,
+      "cited": 44,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Seismology and Earthquake Studies",
@@ -20600,7 +20471,7 @@
       "journal": "Nature",
       "publisher": "Nature Portfolio",
       "year": 2017,
-      "cited": 72,
+      "cited": 73,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -21099,7 +20970,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2016,
-      "cited": 50,
+      "cited": 51,
       "type": "article",
       "isOA": "Yes",
       "subject": "Earthquake and Tsunami Effects; earthquake and tectonic studies; Seismic Waves and Analysis",
@@ -21276,7 +21147,7 @@
       "journal": "Journal of Petrology",
       "publisher": "Oxford University Press",
       "year": 2016,
-      "cited": 177,
+      "cited": 178,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Astro and Planetary Science",
@@ -21380,7 +21251,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2016,
-      "cited": 41,
+      "cited": 40,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques",
@@ -21433,7 +21304,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2016,
-      "cited": 38,
+      "cited": 37,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -21659,7 +21530,7 @@
       "journal": "Geothermics",
       "publisher": "Elsevier BV",
       "year": 2016,
-      "cited": 38,
+      "cited": 39,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geothermal Energy Systems and Applications; CO2 Sequestration and Geologic Interactions",
@@ -21801,7 +21672,7 @@
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2016,
-      "cited": 24,
+      "cited": 25,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -22655,7 +22526,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 103,
+      "cited": 105,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -22693,7 +22564,7 @@
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2015,
-      "cited": 55,
+      "cited": 54,
       "type": "article",
       "isOA": "Yes",
       "subject": "Benford’s Law and Fraud Detection; Tropical and Extratropical Cyclones Research; Statistical Mechanics and Entropy",
@@ -22754,7 +22625,7 @@
       "journal": "Precambrian Research",
       "publisher": "Elsevier BV",
       "year": 2015,
-      "cited": 105,
+      "cited": 106,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geophysical and Geoelectrical Methods",
@@ -22850,7 +22721,7 @@
       "journal": "Springer eBooks",
       "publisher": "Springer Nature",
       "year": 2015,
-      "cited": 137,
+      "cited": 134,
       "type": "book chapter",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Astro and Planetary Science",
@@ -22896,7 +22767,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2015,
-      "cited": 102,
+      "cited": 103,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -23049,11 +22920,11 @@
     {
       "doi": "10.1038/srep18416",
       "title": "Strong, Multi-Scale Heterogeneity in Earth’s Lowermost Mantle",
-      "authors": "‪Hrvoje Tkalčić; M. K. Young; Jack B. Muir; D. Rhodri Davies; Maurizio Mattesini",
+      "authors": "Hrvoje Tkalčić; M. K. Young; Jack B. Muir; D. Rhodri Davies; Maurizio Mattesini",
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2015,
-      "cited": 38,
+      "cited": 40,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -23152,7 +23023,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 33,
+      "cited": 34,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological Modeling and Analysis",
@@ -23189,7 +23060,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 24,
+      "cited": 25,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological Modeling and Analysis; Geophysical Methods and Applications",
@@ -23235,7 +23106,7 @@
       "journal": "The Leading Edge",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2015,
-      "cited": 15,
+      "cited": 16,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Hydraulic Fracturing and Reservoir Analysis; Hydrocarbon exploration and reservoir analysis",
@@ -23352,43 +23223,6 @@
       ]
     },
     {
-      "doi": "10.1071/aseg2015ab052",
-      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
-      "authors": "Sebastian Schnaidt; Graham Heinson",
-      "journal": "ASEG Extended Abstracts",
-      "publisher": "Taylor & Francis",
-      "year": 2015,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Advanced Multi-Objective Optimization Algorithms; Geophysical Methods and Applications",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5017051914",
-        "https://openalex.org/A5089578866"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1071/aseg2015ab202",
       "title": "Magnetotelluric imaging zone in western Victoria of a Palaeozoic Andean margin subduction",
       "authors": "Michael Stepan; Kate Robertson; Graham Heinson; Phillip Skladzien; David Taylor; Goran Boren",
@@ -23466,6 +23300,43 @@
         "0000-0001-7106-0789",
         "0000-0002-1832-8245",
         "0000-0002-7743-7812"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1071/aseg2015ab052",
+      "title": "Pareto Efficient Multi-objective Joint Optimisation of EM Data",
+      "authors": "Sebastian Schnaidt; Graham Heinson",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2015,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Advanced Multi-Objective Optimization Algorithms; Geophysical Methods and Applications",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5017051914",
+        "https://openalex.org/A5089578866"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -23899,9 +23770,9 @@
       "journal": "Journal of Metamorphic Geology",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 101,
+      "cited": 102,
       "type": "article",
-      "isOA": "No",
+      "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; High-pressure geophysics and materials",
       "sources": [
         "OpenAlex (verified)"
@@ -23912,7 +23783,6 @@
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Australian National University",
         "University of Minnesota",
-        "University of Minnesota System",
         "Centre National de la Recherche Scientifique",
         "Sorbonne Université",
         "Institut de minéralogie, de physique des matériaux et de cosmochimie",
@@ -23930,7 +23800,6 @@
         "03nk9pp38",
         "019wvm592",
         "017zqws13",
-        "03grvy078",
         "02feahw73",
         "02en5vm52",
         "05abgg682",
@@ -24009,7 +23878,7 @@
       "journal": "Proceedings of the National Academy of Sciences",
       "publisher": "National Academy of Sciences",
       "year": 2014,
-      "cited": 3016,
+      "cited": 3031,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Marine and environmental studies; Geological formations and processes",
@@ -24058,7 +23927,7 @@
       "journal": "Advances in geophysics",
       "publisher": "Elsevier BV",
       "year": 2014,
-      "cited": 239,
+      "cited": 245,
       "type": "book chapter",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Geophysical and Geoelectrical Methods",
@@ -24109,7 +23978,7 @@
       "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
       "publisher": "Elsevier BV",
       "year": 2014,
-      "cited": 140,
+      "cited": 141,
       "type": "article",
       "isOA": "No",
       "subject": "Archaeology and ancient environmental studies; Geological and Geochemical Analysis; Pleistocene-Era Hominins and Archaeology",
@@ -24151,7 +24020,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2014,
-      "cited": 112,
+      "cited": 115,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -24196,7 +24065,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2014,
-      "cited": 110,
+      "cited": 111,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies",
@@ -24240,7 +24109,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 38,
+      "cited": 41,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -24270,6 +24139,49 @@
         "0000-0003-1750-1576",
         "0000-0001-7295-6691",
         "0000-0002-7393-6112",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
+      "doi": "10.1002/2014jb010947",
+      "title": "Is there a link between geomagnetic reversal frequency and paleointensity? A Bayesian approach",
+      "authors": "Elizabeth Ingham; David Heslop; Andrew P. Roberts; Rhys Hawkins; Malcolm Sambridge",
+      "journal": "Journal of Geophysical Research Solid Earth",
+      "publisher": "Wiley",
+      "year": 2014,
+      "cited": 31,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geomagnetism and Paleomagnetism Studies; Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5004028699",
+        "https://openalex.org/A5076686586",
+        "https://openalex.org/A5100765596",
+        "https://openalex.org/A5046498993",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0001-8245-0555",
+        "0000-0003-0566-8117",
+        "0000-0001-7295-6691",
         "0000-0003-2858-3175"
       ],
       "attribution": "candidate-strong",
@@ -24324,7 +24236,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 28,
+      "cited": 27,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
@@ -24348,49 +24260,6 @@
       ],
       "authorOrcids": [
         "0000-0003-1750-1576",
-        "0000-0001-7295-6691",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
-      "doi": "10.1002/2014jb010947",
-      "title": "Is there a link between geomagnetic reversal frequency and paleointensity? A Bayesian approach",
-      "authors": "Elizabeth Ingham; David Heslop; Andrew P. Roberts; Rhys Hawkins; Malcolm Sambridge",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publisher": "Wiley",
-      "year": 2014,
-      "cited": 28,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geomagnetism and Paleomagnetism Studies; Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5004028699",
-        "https://openalex.org/A5076686586",
-        "https://openalex.org/A5100765596",
-        "https://openalex.org/A5046498993",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0001-8245-0555",
-        "0000-0003-0566-8117",
         "0000-0001-7295-6691",
         "0000-0003-2858-3175"
       ],
@@ -24451,7 +24320,7 @@
       "journal": "Nature",
       "publisher": "Nature Portfolio",
       "year": 2014,
-      "cited": 300,
+      "cited": 302,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -24604,7 +24473,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 217,
+      "cited": 216,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies Worldwide; Geological and Geochemical Analysis",
@@ -24701,7 +24570,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 44,
+      "cited": 43,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide",
@@ -24794,7 +24663,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2014,
-      "cited": 44,
+      "cited": 45,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geothermal Energy Systems and Applications",
@@ -25067,7 +24936,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2013,
-      "cited": 333,
+      "cited": 344,
       "type": "article",
       "isOA": "Yes",
       "subject": "Markov Chains and Monte Carlo Methods; Seismic Imaging and Inversion Techniques; Theoretical and Computational Physics",
@@ -25099,11 +24968,11 @@
     {
       "doi": "10.1098/rsta.2011.0547",
       "title": "Transdimensional inference in the geosciences",
-      "authors": "Malcolm Sambridge; Thomas Bodin; Kerry Gallagher; ‪Hrvoje Tkalčić",
+      "authors": "Malcolm Sambridge; Thomas Bodin; Kerry Gallagher; Hrvoje Tkalčić",
       "journal": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
       "publisher": "Royal Society",
       "year": 2013,
-      "cited": 187,
+      "cited": 193,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods; Seismic Waves and Analysis",
@@ -25151,11 +25020,11 @@
     {
       "doi": "10.1038/ngeo1813",
       "title": "The shuffling rotation of the Earth’s inner core revealed by earthquake doublets",
-      "authors": "‪Hrvoje Tkalčić; M. K. Young; Thomas Bodin; Silvie Ngo; Malcolm Sambridge",
+      "authors": "Hrvoje Tkalčić; M. K. Young; Thomas Bodin; Silvie Ngo; Malcolm Sambridge",
       "journal": "Nature Geoscience",
       "publisher": "Nature Portfolio",
       "year": 2013,
-      "cited": 90,
+      "cited": 93,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Seismic Waves and Analysis",
@@ -25196,11 +25065,11 @@
     {
       "doi": "10.1002/jgrb.50391",
       "title": "GlobalPwave tomography of Earth's lowermost mantle from partition modeling",
-      "authors": "M. K. Young; ‪Hrvoje Tkalčić; Thomas Bodin; Malcolm Sambridge",
+      "authors": "M. K. Young; Hrvoje Tkalčić; Thomas Bodin; Malcolm Sambridge",
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2013,
-      "cited": 35,
+      "cited": 36,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -25244,7 +25113,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2013,
-      "cited": 32,
+      "cited": 33,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
@@ -25287,7 +25156,7 @@
       "journal": "Solid Earth",
       "publisher": "Copernicus Publications",
       "year": 2013,
-      "cited": 20,
+      "cited": 23,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems; Seismic Waves and Analysis",
@@ -25386,7 +25255,7 @@
     {
       "doi": "10.1190/geo2013-0425-spsein.1",
       "title": "Assessing uncertainty in geophysical problems — Introduction",
-      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Tenorio",
+      "authors": "A. Fournier; Klaus Mosegaard; Henning Omre; Malcolm Sambridge; Luis Edward Tenorio",
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2013,
@@ -25441,11 +25310,11 @@
     {
       "doi": "10.1007/s12583-013-0365-7",
       "title": "On the nature of the P-wave velocity gradient in the inner core beneath Central America",
-      "authors": "‪Hrvoje Tkalčić; Thomas Bodin; M. K. Young; Malcolm Sambridge",
+      "authors": "Hrvoje Tkalčić; Thomas Bodin; M. K. Young; Malcolm Sambridge",
       "journal": "Journal of Earth Science",
       "publisher": "Springer Science+Business Media",
       "year": 2013,
-      "cited": 7,
+      "cited": 8,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -25543,7 +25412,7 @@
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Taylor & Francis",
       "year": 2013,
-      "cited": 144,
+      "cited": 148,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological Studies and Exploration; Geological and Geophysical Studies",
@@ -25623,7 +25492,7 @@
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2013,
-      "cited": 91,
+      "cited": 92,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geothermal Energy Systems and Applications; Electrical and Bioimpedance Tomography",
@@ -26243,7 +26112,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2012,
-      "cited": 525,
+      "cited": 529,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -26292,7 +26161,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2012,
-      "cited": 284,
+      "cited": 290,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Numerical methods in inverse problems",
@@ -26337,7 +26206,7 @@
       "journal": "The Journal of the Acoustical Society of America",
       "publisher": "Acoustical Society of America",
       "year": 2012,
-      "cited": 115,
+      "cited": 117,
       "type": "article",
       "isOA": "No",
       "subject": "Markov Chains and Monte Carlo Methods; Underwater Acoustics Research; Seismic Imaging and Inversion Techniques",
@@ -26385,7 +26254,7 @@
       "journal": "Quaternary Geochronology",
       "publisher": "Elsevier BV",
       "year": 2012,
-      "cited": 73,
+      "cited": 72,
       "type": "article",
       "isOA": "No",
       "subject": "Archaeology and ancient environmental studies; Forensic Anthropology and Bioarchaeology Studies; Geological and Geochemical Analysis",
@@ -26425,7 +26294,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2012,
-      "cited": 60,
+      "cited": 62,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological Modeling and Analysis; Markov Chains and Monte Carlo Methods; Seismic Imaging and Inversion Techniques",
@@ -26470,7 +26339,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2012,
-      "cited": 57,
+      "cited": 60,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geomagnetism and Paleomagnetism Studies",
@@ -26513,7 +26382,7 @@
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2012,
-      "cited": 47,
+      "cited": 48,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Markov Chains and Monte Carlo Methods",
@@ -26552,7 +26421,7 @@
       "journal": "Chemical Geology",
       "publisher": "Elsevier BV",
       "year": 2012,
-      "cited": 51,
+      "cited": 52,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geochemistry and Elemental Analysis",
@@ -26835,7 +26704,7 @@
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Taylor & Francis",
       "year": 2011,
-      "cited": 128,
+      "cited": 129,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies; Geological Studies and Exploration; Geological and Geochemical Analysis",
@@ -26930,7 +26799,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2011,
-      "cited": 130,
+      "cited": 132,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Markov Chains and Monte Carlo Methods; Soil and Environmental Studies",
@@ -27209,46 +27078,6 @@
       ]
     },
     {
-      "doi": "10.1109/escience.2011.25",
-      "title": "Evolving Inversion Methods in Geophysics with Cloud Computing - A Case Study of an eScience Collaboration",
-      "authors": "J. Craig Mudge; Pinaki Chandrasekhar; Graham Heinson; Stephan Thiel",
-      "journal": "IEEE International Conference on eScience",
-      "publisher": "Institute of Electrical and Electronics Engineers",
-      "year": 2011,
-      "cited": 16,
-      "type": "conference paper",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Cloud Computing and Resource Management; Distributed and Parallel Computing Systems",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5069468591",
-        "https://openalex.org/A5059248820",
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5009015433"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789",
-        "0000-0002-8678-412X"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
-      ]
-    },
-    {
       "doi": "10.1029/2010rs004523",
       "title": "Worldwide extremely low frequency magnetic field sensor network for sprite studies",
       "authors": "Toby Whitley; Martin Füllekrug; Michael J. Rycroft; Alec J. Bennett; Frank K. Wyatt; Don Elliott; Graham Heinson; Adrian P. Hitchman; Andrew Lewis; Ramotholo R Sefako; Pieter Fourie; Jaci Dyers; Alan W. P. Thomson; Simon Flower",
@@ -27265,7 +27094,6 @@
       "authorCount": 14,
       "institutions": [
         "University of Bath",
-        "Center of Advanced European Studies and Research",
         "Met Office",
         "Scripps Institution of Oceanography",
         "University of California San Diego",
@@ -27276,14 +27104,12 @@
       ],
       "countries": [
         "GB",
-        "DE",
         "US",
         "AU",
         "ZA"
       ],
       "rors": [
         "002h8g185",
-        "05350h943",
         "01ch2yn61",
         "04v7hvq31",
         "0168r3w48",
@@ -27317,6 +27143,46 @@
         "0000-0003-3904-6754",
         "0000-0002-7677-5158",
         "0000-0002-8173-0181"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
+      "doi": "10.1109/escience.2011.25",
+      "title": "Evolving Inversion Methods in Geophysics with Cloud Computing - A Case Study of an eScience Collaboration",
+      "authors": "J. Craig Mudge; Pinaki Chandrasekhar; Graham Heinson; Stephan Thiel",
+      "journal": "IEEE International Conference on eScience",
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "year": 2011,
+      "cited": 15,
+      "type": "conference paper",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Cloud Computing and Resource Management; Distributed and Parallel Computing Systems",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5069468591",
+        "https://openalex.org/A5059248820",
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5009015433"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789",
+        "0000-0002-8678-412X"
       ],
       "attribution": "candidate-strong",
       "verifiedBy": [
@@ -27563,7 +27429,7 @@
       "journal": "Science",
       "publisher": "American Association for the Advancement of Science",
       "year": 2010,
-      "cited": 114,
+      "cited": 112,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geochemical Analysis",
@@ -27611,11 +27477,11 @@
     {
       "doi": "10.1029/2010gl044830",
       "title": "Benford's law in the natural sciences",
-      "authors": "Malcolm Sambridge; ‪Hrvoje Tkalčić; Andrew Jackson",
+      "authors": "Malcolm Sambridge; Hrvoje Tkalčić; Andrew Jackson",
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2010,
-      "cited": 163,
+      "cited": 161,
       "type": "article",
       "isOA": "Yes",
       "subject": "Benford’s Law and Fraud Detection; Statistical Mechanics and Entropy; Complex Systems and Time Series Analysis",
@@ -27660,9 +27526,9 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2010,
-      "cited": 112,
+      "cited": 111,
       "type": "article",
-      "isOA": "No",
+      "isOA": "Yes",
       "subject": "Paleontology and Stratigraphy of Fossils; Marine Sponges and Natural Products; Geochemistry and Elemental Analysis",
       "sources": [
         "OpenAlex (verified)"
@@ -27713,7 +27579,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2010,
-      "cited": 58,
+      "cited": 60,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
@@ -27749,11 +27615,11 @@
     {
       "doi": "10.1111/j.1365-246x.2010.04897.x",
       "title": "Seismic moment tensor inversion using a 3-D structural model: applications for the Australian region",
-      "authors": "Myall Hingee; ‪Hrvoje Tkalčić; Andreas Fichtner; Malcolm Sambridge",
+      "authors": "Myall Hingee; Hrvoje Tkalčić; Andreas Fichtner; Malcolm Sambridge",
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2010,
-      "cited": 55,
+      "cited": 54,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; earthquake and tectonic studies; Seismic Waves and Analysis",
@@ -27886,7 +27752,7 @@
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2010,
-      "cited": 3,
+      "cited": 4,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Geological Modeling and Analysis; Hydrocarbon exploration and reservoir analysis",
@@ -27981,7 +27847,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2010,
-      "cited": 91,
+      "cited": 92,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; High-pressure geophysics and materials",
@@ -28460,7 +28326,7 @@
       "journal": "Tectonophysics",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 187,
+      "cited": 192,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies",
@@ -28504,7 +28370,7 @@
       "journal": "Tectonophysics",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 56,
+      "cited": 57,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -28555,7 +28421,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2009,
-      "cited": 506,
+      "cited": 512,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods; Seismic Waves and Analysis",
@@ -28593,7 +28459,7 @@
       "journal": "Marine and Petroleum Geology",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 341,
+      "cited": 348,
       "type": "article",
       "isOA": "No",
       "subject": "Markov Chains and Monte Carlo Methods; Geological Modeling and Analysis; Statistical Methods and Bayesian Inference",
@@ -28649,7 +28515,7 @@
       "journal": "Inverse Problems",
       "publisher": "IOP Publishing",
       "year": 2009,
-      "cited": 91,
+      "cited": 93,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems; Markov Chains and Monte Carlo Methods",
@@ -28696,7 +28562,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2009,
-      "cited": 27,
+      "cited": 28,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -29072,7 +28938,7 @@
       "journal": "Tectonophysics",
       "publisher": "Elsevier BV",
       "year": 2008,
-      "cited": 29,
+      "cited": 30,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological Studies and Exploration",
@@ -29155,7 +29021,7 @@
       "journal": "Physics of The Earth and Planetary Interiors",
       "publisher": "Elsevier BV",
       "year": 2008,
-      "cited": 55,
+      "cited": 56,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -29349,7 +29215,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2008,
-      "cited": 26,
+      "cited": 27,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; earthquake and tectonic studies",
@@ -29389,7 +29255,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2008,
-      "cited": 25,
+      "cited": 26,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Numerical methods in inverse problems",
@@ -29425,11 +29291,11 @@
     {
       "doi": "10.1029/2007tc002143",
       "title": "Kinematics of slab tear faults during subduction segmentation and implications for Italian magmatism",
-      "authors": "Gideon Rosenbaum; Massimo Gasparon; Francesco Pio Lucente; Angelο Peccerillo; Meghan S. Miller",
+      "authors": "Gideon Rosenbaum; Massimo Gasparon; Francesco Pio Lucente; Angelo Peccerillo; Meghan S. Miller",
       "journal": "Tectonics",
       "publisher": "Wiley",
       "year": 2008,
-      "cited": 424,
+      "cited": 426,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies Worldwide; Geological and Geochemical Analysis; earthquake and tectonic studies",
@@ -29479,7 +29345,7 @@
       "journal": "Geological Society of America eBooks",
       "publisher": "Geological Society of America",
       "year": 2007,
-      "cited": 58,
+      "cited": 59,
       "type": "book chapter",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -30069,7 +29935,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2006,
-      "cited": 390,
+      "cited": 396,
       "type": "article",
       "isOA": "Yes",
       "subject": "Markov Chains and Monte Carlo Methods; Geophysical and Geoelectrical Methods; Seismic Imaging and Inversion Techniques",
@@ -30158,7 +30024,7 @@
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2006,
-      "cited": 115,
+      "cited": 116,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -30388,7 +30254,7 @@
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2006,
-      "cited": 6,
+      "cited": 7,
       "type": "conference abstract",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -30546,7 +30412,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2006,
-      "cited": 117,
+      "cited": 121,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -30589,7 +30455,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2006,
-      "cited": 78,
+      "cited": 82,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques",
@@ -30792,7 +30658,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2006,
-      "cited": 948,
+      "cited": 950,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Scientific Measurement and Uncertainty Evaluation; Analytical chemistry methods development",
@@ -30994,7 +30860,7 @@
       "journal": "Geology",
       "publisher": "Geological Society of America",
       "year": 2006,
-      "cited": 143,
+      "cited": 144,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geochemistry and Geologic Mapping; Geological and Geochemical Analysis",
@@ -31033,7 +30899,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2006,
-      "cited": 25,
+      "cited": 24,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -31197,7 +31063,7 @@
       "journal": "Geophysical monograph",
       "publisher": "American Geophysical Union",
       "year": 2005,
-      "cited": 36,
+      "cited": 37,
       "type": "book chapter",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; High-pressure geophysics and materials",
@@ -31258,6 +31124,8 @@
       "authorIds": [
         "https://openalex.org/A5052947516",
         "https://openalex.org/A5103571240",
+        "https://openalex.org/A5072944264",
+        "https://openalex.org/A5046865830",
         "https://openalex.org/A5026543595"
       ],
       "authorOrcids": [
@@ -31276,7 +31144,7 @@
       "journal": "All Days",
       "publisher": "",
       "year": 2005,
-      "cited": 12,
+      "cited": 14,
       "type": "conference paper",
       "isOA": "No",
       "subject": "Reservoir Engineering and Simulation Methods; Enhanced Oil Recovery Techniques; Advanced Mathematical Modeling in Engineering",
@@ -31375,7 +31243,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2005,
-      "cited": 82,
+      "cited": 81,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
@@ -31385,18 +31253,15 @@
       "authorCount": 3,
       "institutions": [
         "Australian National University",
-        "Japan Agency for Marine-Earth Science and Technology",
-        "International Foundation for Research in Experimental Economics"
+        "Japan Agency for Marine-Earth Science and Technology"
       ],
       "countries": [
         "AU",
-        "JP",
-        "US"
+        "JP"
       ],
       "rors": [
         "019wvm592",
-        "059qg2m13",
-        "00qcdw388"
+        "059qg2m13"
       ],
       "authorIds": [
         "https://openalex.org/A5026672994",
@@ -31421,7 +31286,7 @@
       "journal": "Chemical Geology",
       "publisher": "Elsevier BV",
       "year": 2005,
-      "cited": 80,
+      "cited": 82,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; High-pressure geophysics and materials",
@@ -31466,13 +31331,52 @@
       ]
     },
     {
+      "doi": "10.1016/j.jappgeo.2005.03.002",
+      "title": "River sediment salt-load detection using a water-borne transient electromagnetic system",
+      "authors": "Brian Barrett; Graham Heinson; Michael A. Hatch; Andrew Telfer",
+      "journal": "Journal of Applied Geophysics",
+      "publisher": "Elsevier BV",
+      "year": 2005,
+      "cited": 30,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Adelaide"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "rors": [
+        "00892tw58"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5089578866",
+        "https://openalex.org/A5086429074",
+        "https://openalex.org/A5025166378"
+      ],
+      "authorOrcids": [
+        "0000-0001-7106-0789",
+        "0000-0002-7419-8545"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0001-7106-0789",
+        "partner-ror:00892tw58"
+      ]
+    },
+    {
       "doi": "10.1190/1.2057981",
       "title": "Marine self-potential gradient exploration of the continental margin",
       "authors": "Graham Heinson; Antony White; David J. Robinson; Nader Fathianpour",
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2005,
-      "cited": 30,
+      "cited": 29,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -31511,45 +31415,6 @@
       "verifiedBy": [
         "orcid:0000-0001-7106-0789",
         "partner-ror:04ge02x20"
-      ]
-    },
-    {
-      "doi": "10.1016/j.jappgeo.2005.03.002",
-      "title": "River sediment salt-load detection using a water-borne transient electromagnetic system",
-      "authors": "Brian Barrett; Graham Heinson; Michael A. Hatch; Andrew Telfer",
-      "journal": "Journal of Applied Geophysics",
-      "publisher": "Elsevier BV",
-      "year": 2005,
-      "cited": 30,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Groundwater flow and contamination studies",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "The University of Adelaide"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "rors": [
-        "00892tw58"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5089578866",
-        "https://openalex.org/A5086429074",
-        "https://openalex.org/A5025166378"
-      ],
-      "authorOrcids": [
-        "0000-0001-7106-0789",
-        "0000-0002-7419-8545"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0001-7106-0789",
-        "partner-ror:00892tw58"
       ]
     },
     {
@@ -31737,8 +31602,7 @@
       "institutions": [
         "Isfahan University of Technology",
         "The University of Adelaide",
-        "Flinders University",
-        "University of South Australia"
+        "Flinders University"
       ],
       "countries": [
         "IR",
@@ -31747,8 +31611,7 @@
       "rors": [
         "00af3sa43",
         "00892tw58",
-        "01kpzv902",
-        "01p93h210"
+        "01kpzv902"
       ],
       "authorIds": [
         "https://openalex.org/A5061006654",
@@ -31772,7 +31635,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2004,
-      "cited": 505,
+      "cited": 507,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Advanced Numerical Methods in Computational Mathematics",
@@ -31810,7 +31673,7 @@
       "journal": "Geophysics",
       "publisher": "Society of Exploration Geophysicists",
       "year": 2004,
-      "cited": 241,
+      "cited": 242,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Geophysical and Geoelectrical Methods",
@@ -31848,7 +31711,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2004,
-      "cited": 124,
+      "cited": 126,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geophysics and Sensor Technology",
@@ -31891,7 +31754,7 @@
       "journal": "Journal of Petroleum Science and Engineering",
       "publisher": "Elsevier BV",
       "year": 2004,
-      "cited": 81,
+      "cited": 83,
       "type": "article",
       "isOA": "No",
       "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Groundwater flow and contamination studies",
@@ -32046,6 +31909,49 @@
       ]
     },
     {
+      "doi": "10.1029/2003gc000653",
+      "title": "Tomoeye: A Matlab package for visualization of three‐dimensional tomographic models",
+      "authors": "A. Gorbatov; Ajay C. Limaye; Malcolm Sambridge",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2004,
+      "cited": 5,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Seismic Imaging and Inversion Techniques; Computer Graphics and Visualization Techniques; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex (verified)"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Japan Agency for Marine-Earth Science and Technology",
+        "Australian National University"
+      ],
+      "countries": [
+        "JP",
+        "AU"
+      ],
+      "rors": [
+        "059qg2m13",
+        "019wvm592"
+      ],
+      "authorIds": [
+        "https://openalex.org/A5056536822",
+        "https://openalex.org/A5085783853",
+        "https://openalex.org/A5026543595"
+      ],
+      "authorOrcids": [
+        "0000-0002-2530-1606",
+        "0000-0001-6478-2935",
+        "0000-0003-2858-3175"
+      ],
+      "attribution": "candidate-strong",
+      "verifiedBy": [
+        "orcid:0000-0003-2858-3175",
+        "partner-ror:019wvm592"
+      ]
+    },
+    {
       "doi": "10.1071/aseg2004ab014",
       "title": "Holistically calibrating, processing and inverting frequency domain AEM surveys",
       "authors": "Ross C. Brodie; Malcolm Sambridge",
@@ -32085,56 +31991,13 @@
       ]
     },
     {
-      "doi": "10.1029/2003gc000653",
-      "title": "Tomoeye: A Matlab package for visualization of three‐dimensional tomographic models",
-      "authors": "A. Gorbatov; Ajay C. Limaye; Malcolm Sambridge",
-      "journal": "Geochemistry Geophysics Geosystems",
-      "publisher": "Wiley",
-      "year": 2004,
-      "cited": 3,
-      "type": "article",
-      "isOA": "No",
-      "subject": "Seismic Imaging and Inversion Techniques; Computer Graphics and Visualization Techniques; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex (verified)"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Japan Agency for Marine-Earth Science and Technology",
-        "Australian National University"
-      ],
-      "countries": [
-        "JP",
-        "AU"
-      ],
-      "rors": [
-        "059qg2m13",
-        "019wvm592"
-      ],
-      "authorIds": [
-        "https://openalex.org/A5056536822",
-        "https://openalex.org/A5085783853",
-        "https://openalex.org/A5026543595"
-      ],
-      "authorOrcids": [
-        "0000-0002-2530-1606",
-        "0000-0001-6478-2935",
-        "0000-0003-2858-3175"
-      ],
-      "attribution": "candidate-strong",
-      "verifiedBy": [
-        "orcid:0000-0003-2858-3175",
-        "partner-ror:019wvm592"
-      ]
-    },
-    {
       "doi": "10.1016/j.epsl.2004.05.018",
       "title": "Imaging changes in morphology, geometry, and physical properties of the subducting Pacific plate along the Izu–Bonin–Mariana arc",
       "authors": "Meghan S. Miller; Brian L. N. Kennett; Gordon Stuart Lister",
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2004,
-      "cited": 79,
+      "cited": 78,
       "type": "article",
       "isOA": "No",
       "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies",
@@ -32176,7 +32039,7 @@
       "journal": "Tectonophysics",
       "publisher": "Elsevier BV",
       "year": 2004,
-      "cited": 44,
+      "cited": 47,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geomagnetism and Paleomagnetism Studies",
@@ -32418,7 +32281,7 @@
       "journal": "Advances in geophysics",
       "publisher": "Elsevier BV",
       "year": 2003,
-      "cited": 283,
+      "cited": 294,
       "type": "book chapter",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Geological and Geophysical Studies",
@@ -32494,7 +32357,7 @@
       "journal": "SPE Reservoir Simulation Conference",
       "publisher": "Society of Petroleum Engineers",
       "year": 2003,
-      "cited": 69,
+      "cited": 68,
       "type": "conference paper",
       "isOA": "No",
       "subject": "Reservoir Engineering and Simulation Methods; Geological Modeling and Analysis; Groundwater flow and contamination studies",
@@ -32537,7 +32400,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2003,
-      "cited": 59,
+      "cited": 63,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; High-pressure geophysics and materials",
@@ -32738,7 +32601,7 @@
       "journal": "Environmental Geology",
       "publisher": "Springer Nature",
       "year": 2003,
-      "cited": 76,
+      "cited": 78,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Groundwater flow and contamination studies; Groundwater and Isotope Geochemistry",
@@ -32989,7 +32852,6 @@
         "The University of Adelaide",
         "Adelaide University",
         "Oklahoma State University",
-        "Oklahoma State University Oklahoma City",
         "Flinders University"
       ],
       "countries": [
@@ -33000,7 +32862,6 @@
         "00892tw58",
         "028g18b61",
         "01g9vbr38",
-        "03y1zyv86",
         "01kpzv902"
       ],
       "authorIds": [
@@ -33070,7 +32931,7 @@
       "journal": "Journal of Structural Geology",
       "publisher": "Elsevier BV",
       "year": 2002,
-      "cited": 56,
+      "cited": 62,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -33108,7 +32969,7 @@
       "journal": "Reviews of Geophysics",
       "publisher": "Wiley",
       "year": 2002,
-      "cited": 936,
+      "cited": 960,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods; Geophysical and Geoelectrical Methods",
@@ -33149,7 +33010,7 @@
       "journal": "Inverse Problems",
       "publisher": "IOP Publishing",
       "year": 2002,
-      "cited": 383,
+      "cited": 388,
       "type": "article",
       "isOA": "No",
       "subject": "Markov Chains and Monte Carlo Methods; Numerical methods in inverse problems; Seismic Imaging and Inversion Techniques",
@@ -33187,7 +33048,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2002,
-      "cited": 47,
+      "cited": 45,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; High-pressure geophysics and materials",
@@ -33265,7 +33126,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2002,
-      "cited": 247,
+      "cited": 248,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; High-pressure geophysics and materials",
@@ -33318,7 +33179,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 2002,
-      "cited": 193,
+      "cited": 194,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Analytical chemistry methods development",
@@ -33404,7 +33265,7 @@
       "journal": "Geological Society London Special Publications",
       "publisher": "Geological Society of London",
       "year": 2001,
-      "cited": 117,
+      "cited": 124,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geological Formations and Processes Exploration",
@@ -33444,7 +33305,7 @@
       "journal": "Pure and Applied Geophysics",
       "publisher": "Birkhäuser",
       "year": 2001,
-      "cited": 106,
+      "cited": 107,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; earthquake and tectonic studies; Seismology and Earthquake Studies",
@@ -33482,7 +33343,7 @@
       "journal": "Inverse Problems",
       "publisher": "IOP Publishing",
       "year": 2001,
-      "cited": 101,
+      "cited": 105,
       "type": "article",
       "isOA": "Yes",
       "subject": "Numerical methods in inverse problems; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -33556,7 +33417,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2001,
-      "cited": 178,
+      "cited": 179,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Elemental Analysis",
@@ -33663,7 +33524,6 @@
       "authorCount": 3,
       "institutions": [
         "Flinders University",
-        "University of South Australia",
         "The University of Adelaide",
         "University of Waterloo"
       ],
@@ -33673,7 +33533,6 @@
       ],
       "rors": [
         "01kpzv902",
-        "01p93h210",
         "00892tw58",
         "01aff2v68"
       ],
@@ -33698,7 +33557,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2000,
-      "cited": 56,
+      "cited": 57,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismology and Earthquake Studies; Earthquake Detection and Analysis",
@@ -33775,7 +33634,7 @@
       "journal": "Nature",
       "publisher": "Nature Portfolio",
       "year": 2000,
-      "cited": 519,
+      "cited": 521,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; High-pressure geophysics and materials",
@@ -33826,7 +33685,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2000,
-      "cited": 42,
+      "cited": 43,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -33880,16 +33739,14 @@
       "authorCount": 5,
       "institutions": [
         "Australian National University",
-        "Flinders University",
-        "University of South Australia"
+        "Flinders University"
       ],
       "countries": [
         "AU"
       ],
       "rors": [
         "019wvm592",
-        "01kpzv902",
-        "01p93h210"
+        "01kpzv902"
       ],
       "authorIds": [
         "https://openalex.org/A5009207475",
@@ -33916,7 +33773,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2000,
-      "cited": 10,
+      "cited": 11,
       "type": "article",
       "isOA": "No",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geophysical Methods and Applications",
@@ -34002,7 +33859,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 1999,
-      "cited": 1751,
+      "cited": 1780,
       "type": "article",
       "isOA": "No",
       "subject": "Seismic Imaging and Inversion Techniques; Geophysical and Geoelectrical Methods; Numerical methods in inverse problems",
@@ -34038,7 +33895,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 1999,
-      "cited": 952,
+      "cited": 972,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Seismic Imaging and Inversion Techniques; Numerical methods in inverse problems",
@@ -34074,7 +33931,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 1998,
-      "cited": 468,
+      "cited": 474,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -34186,7 +34043,7 @@
       "journal": "Basin Research",
       "publisher": "Wiley",
       "year": 1997,
-      "cited": 446,
+      "cited": 458,
       "type": "article",
       "isOA": "No",
       "subject": "Geological formations and processes; Hydrology and Sediment Transport Processes; Geography and Environmental Studies",
@@ -34224,7 +34081,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 1997,
-      "cited": 47,
+      "cited": 48,
       "type": "article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Radioactive Decay and Measurement Techniques; Astro and Planetary Science",
