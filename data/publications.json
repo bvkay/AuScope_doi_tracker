@@ -1,12 +1,12 @@
 {
   "metadata": {
     "type": "publications",
-    "last_updated": "2026-12-09T06:11:29.855Z",
-    "total_count": 3392,
+    "last_updated": "2026-12-14T08:12:09.937Z",
+    "total_count": 3494,
     "evidence_updated": "2026-12-09T06:20:00.564Z",
     "consolidated": "2026-12-09T06:20:00.714Z",
     "dates_enriched": "2026-12-09T05:58:52.916Z",
-    "search_updated": "2026-12-09T05:52:53.649Z"
+    "search_updated": "2026-12-14T08:12:09.937Z"
   },
   "records": [
     {
@@ -212,7 +212,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2025,
-      "cited": 5,
+      "cited": 6,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -767,7 +767,7 @@
       "journal": "Communications Earth & Environment",
       "publisher": "Nature Portfolio",
       "year": 2025,
-      "cited": 5,
+      "cited": 6,
       "type": "article",
       "isOA": "Yes",
       "subject": "Paleontology and Stratigraphy of Fossils; Marine Biology and Ecology Research; Methane Hydrates and Related Phenomena",
@@ -1159,7 +1159,7 @@
       "journal": "Remote Sensing",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2025,
-      "cited": 5,
+      "cited": 6,
       "type": "article",
       "isOA": "Yes",
       "subject": "Astro and Planetary Science; Space Satellite Systems and Control; Planetary Science and Exploration",
@@ -1277,6 +1277,7 @@
       "evidence": "text-attributed",
       "evidenceDetail": "text scan (tier1)",
       "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation",
         "Astronomy and Space",
         "University of Tasmania"
       ],
@@ -1319,7 +1320,7 @@
       "journal": "Publications of the Astronomical Society of Australia",
       "publisher": "Cambridge University Press",
       "year": 2025,
-      "cited": 3,
+      "cited": 4,
       "type": "article",
       "isOA": "Yes",
       "subject": "Radio Astronomy Observations and Technology; Planetary Science and Exploration; Geophysics and Gravity Measurements",
@@ -1398,7 +1399,9 @@
       "evidenceDetail": "text scan (tier1)",
       "publicationDate": "2025-01-01",
       "institutions": [
-        "The University of Western Australia"
+        "University of Tasmania",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "UNSW Canberra"
       ],
       "countries": [
         "AU"
@@ -1628,7 +1631,7 @@
       "journal": "Earthquake Engineering & Structural Dynamics",
       "publisher": "Wiley",
       "year": 2024,
-      "cited": 6,
+      "cited": 7,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological Modeling and Analysis; Advanced Computational Techniques and Applications; Scientific Computing and Data Management",
@@ -1727,7 +1730,7 @@
       "journal": "Nature",
       "publisher": "Nature Portfolio",
       "year": 2024,
-      "cited": 25,
+      "cited": 26,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Archaeological and Geological Studies; Cultural Heritage Materials Analysis",
@@ -1875,7 +1878,7 @@
       "journal": "Journal of Geodesy",
       "publisher": "Springer Science+Business Media",
       "year": 2024,
-      "cited": 4,
+      "cited": 5,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Radio Astronomy Observations and Technology; Geophysics and Gravity Measurements",
@@ -2096,10 +2099,11 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
-        "University of Adelaide",
         "AuScope",
-        "University of South Australia",
-        "Geological Survey of Western Australia"
+        "The University of Adelaide",
+        "Santos Limited (Australia)",
+        "Mineral Exploration Cooperative Research Centre",
+        "Geological Survey of South Australia"
       ],
       "countries": [
         "AU"
@@ -2381,6 +2385,7 @@
         "Curtin University",
         "Geological Survey of Western Australia",
         "China University of Geosciences",
+        "State Key Laboratory of Geological Processes and Mineral Resources",
         "Geoscience Australia"
       ],
       "countries": [
@@ -2880,7 +2885,7 @@
       "journal": "Communications Earth & Environment",
       "publisher": "Nature Portfolio",
       "year": 2023,
-      "cited": 25,
+      "cited": 26,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geochemical Analysis; Geology and Paleoclimatology Research",
@@ -3119,7 +3124,7 @@
       "journal": "EarthArXiv (California Digital Library)",
       "publisher": "California Digital Library",
       "year": 2023,
-      "cited": 27,
+      "cited": 29,
       "type": "preprint",
       "isOA": "Yes",
       "subject": "Research Data Management Practices; Scientific Computing and Data Management; Data Analysis and Archiving",
@@ -3266,7 +3271,7 @@
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2023,
-      "cited": 9,
+      "cited": 10,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -3298,7 +3303,7 @@
       "journal": "Geoscience Data Journal",
       "publisher": "Wiley",
       "year": 2023,
-      "cited": 49,
+      "cited": 52,
       "type": "article",
       "isOA": "Yes",
       "subject": "Computational Physics and Python Applications; Geological and Geophysical Studies; Geological Modeling and Analysis",
@@ -3488,7 +3493,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2023,
-      "cited": 25,
+      "cited": 27,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; earthquake and tectonic studies",
@@ -3826,7 +3831,7 @@
       "journal": "Geological Society London Special Publications",
       "publisher": "Geological Society of London",
       "year": 2023,
-      "cited": 19,
+      "cited": 20,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological Modeling and Analysis; Hydrocarbon exploration and reservoir analysis; Geochemistry and Geologic Mapping",
@@ -3930,6 +3935,7 @@
         "TU Wien",
         "Goddard Space Flight Center",
         "Chalmers University of Technology",
+        "United States Naval Observatory",
         "Chinese Academy of Sciences",
         "Shanghai Astronomical Observatory",
         "ETH Zurich",
@@ -4057,7 +4063,7 @@
       "journal": "Publications of the Astronomical Society of Australia",
       "publisher": "Cambridge University Press",
       "year": 2023,
-      "cited": 11,
+      "cited": 12,
       "type": "article",
       "isOA": "Yes",
       "subject": "Solar and Space Plasma Dynamics; Ionosphere and magnetosphere dynamics; Planetary Science and Exploration",
@@ -4259,7 +4265,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2022,
-      "cited": 31,
+      "cited": 32,
       "type": "article",
       "isOA": "Yes",
       "subject": "Paleontology and Stratigraphy of Fossils; Geological and Geochemical Analysis; Geochemistry and Elemental Analysis",
@@ -4429,7 +4435,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2022,
-      "cited": 5,
+      "cited": 6,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geomagnetism and Paleomagnetism Studies",
@@ -4442,10 +4448,11 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
+        "Ural Branch of the Russian Academy of Sciences",
         "Zavaritsky Institute of Geology and Geochemistry",
         "University of Maryland, College Park",
-        "Macquarie University",
-        "Australian Research Council"
+        "ARC Centre of Excellence for Core to Crust Fluid Systems",
+        "Macquarie University"
       ],
       "countries": [
         "RU",
@@ -4596,7 +4603,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 3,
+      "cited": 4,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide",
@@ -4710,7 +4717,7 @@
       "journal": "Basin Research",
       "publisher": "Wiley",
       "year": 2022,
-      "cited": 22,
+      "cited": 23,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological formations and processes; Geochemistry and Elemental Analysis",
@@ -4974,7 +4981,7 @@
       "journal": "Mineral Economics",
       "publisher": "Springer Science+Business Media",
       "year": 2022,
-      "cited": 73,
+      "cited": 74,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Geophysical and Geoelectrical Methods; Geophysical Methods and Applications",
@@ -5759,7 +5766,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2021,
-      "cited": 29,
+      "cited": 31,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geology and Paleoclimatology Research; Paleontology and Stratigraphy of Fossils",
@@ -5823,7 +5830,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2021,
-      "cited": 89,
+      "cited": 91,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Planetary Science and Exploration; Seismic Imaging and Inversion Techniques",
@@ -6460,7 +6467,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2021,
-      "cited": 164,
+      "cited": 167,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Mineral Processing and Grinding; Remote-Sensing Image Classification",
@@ -6494,7 +6501,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2021,
-      "cited": 30,
+      "cited": 31,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Geophysical Methods and Applications",
@@ -6525,7 +6532,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2021,
-      "cited": 12,
+      "cited": 13,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -6537,6 +6544,7 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
+        "Ural Branch of the Russian Academy of Sciences",
         "Zavaritsky Institute of Geology and Geochemistry",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Macquarie University",
@@ -6623,7 +6631,7 @@
       "journal": "Ecological Informatics",
       "publisher": "Elsevier BV",
       "year": 2021,
-      "cited": 54,
+      "cited": 56,
       "type": "article",
       "isOA": "Yes",
       "subject": "Research Data Management Practices; Scientific Computing and Data Management; Environmental Monitoring and Data Management",
@@ -6673,7 +6681,7 @@
       "journal": "Gondwana Research",
       "publisher": "Elsevier BV",
       "year": 2021,
-      "cited": 17,
+      "cited": 18,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geochemistry and Elemental Analysis",
@@ -6808,7 +6816,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2021,
-      "cited": 21,
+      "cited": 22,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Seismic Imaging and Inversion Techniques; Geophysical Methods and Applications",
@@ -7026,7 +7034,7 @@
       "journal": "Geochronology",
       "publisher": "Copernicus Publications",
       "year": 2020,
-      "cited": 82,
+      "cited": 83,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geochemistry and Geologic Mapping",
@@ -7093,7 +7101,7 @@
       "journal": "Data Archiving and Networked Services (DANS)",
       "publisher": "Royal Netherlands Academy of Arts and Sciences",
       "year": 2020,
-      "cited": 7,
+      "cited": 8,
       "type": "article",
       "isOA": "No",
       "subject": "Astrophysics and Cosmic Phenomena; Radio Astronomy Observations and Technology; Galaxies: Formation, Evolution, Phenomena",
@@ -7175,7 +7183,7 @@
     {
       "doi": "10.1051/0004-6361/202038368",
       "title": "The third realization of the International Celestial Reference Frame by very long baseline interferometry",
-      "authors": "P. Charlot; C. S. Jacobs; David Gordon; Sébastien B. Lambert; A. de Witt; Johannes Böhm; Alan L. Fey; Robert Heinkelmann; E. Skurikhina; Oleg A. Titov; E. F. Arias; Sergei Bolotin; Géraldine Bourda; C. Ma; Z. Malkin; A. Nothnagel; D. Mayer; Daniel S. MacMillan; T. Nilsson; R. Gaume",
+      "authors": "P. Charlot; Christopher S. Jacobs; David Gordon; Sébastien B. Lambert; Aletha de Witt; Johannes Böhm; Alan L. Fey; Robert Heinkelmann; E. Skurikhina; Oleg A. Titov; E. F. Arias; Sergei Bolotin; Géraldine Bourda; C. Ma; Zinovy Malkin; A. Nothnagel; D. Mayer; Daniel S. MacMillan; Tobias Nilsson; R. Gaume",
       "journal": "Astronomy and Astrophysics",
       "publisher": "EDP Sciences",
       "year": 2020,
@@ -7195,6 +7203,7 @@
       "institutions": [
         "Centre National de la Recherche Scientifique",
         "Laboratoire d'Astrophysique de Bordeaux",
+        "California Institute of Technology",
         "Jet Propulsion Laboratory",
         "Goddard Space Flight Center",
         "Université Paris Sciences et Lettres",
@@ -7246,7 +7255,7 @@
       "journal": "Journal of Petrology",
       "publisher": "Oxford University Press",
       "year": 2020,
-      "cited": 48,
+      "cited": 49,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -7755,7 +7764,7 @@
       "journal": "The Journal of Open Source Software",
       "publisher": "Open Journals",
       "year": 2020,
-      "cited": 79,
+      "cited": 81,
       "type": "article",
       "isOA": "Yes",
       "subject": "Computational Physics and Python Applications; High-pressure geophysics and materials; Geological and Geophysical Studies",
@@ -8073,7 +8082,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2019,
-      "cited": 15,
+      "cited": 16,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geochronology of Asian Mineral Deposits; Geological and Geochemical Analysis; Geochemistry and Geologic Mapping",
@@ -8176,7 +8185,7 @@
       "journal": "Journal of Geodesy",
       "publisher": "Springer Science+Business Media",
       "year": 2019,
-      "cited": 35,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Geophysics and Gravity Measurements; Statistical and numerical algorithms",
@@ -8383,7 +8392,7 @@
       "journal": "Astronomy and Astrophysics",
       "publisher": "EDP Sciences",
       "year": 2019,
-      "cited": 41,
+      "cited": 42,
       "type": "article",
       "isOA": "Yes",
       "subject": "Astrophysics and Cosmic Phenomena; Radio Astronomy Observations and Technology; Galaxies: Formation, Evolution, Phenomena",
@@ -8443,7 +8452,7 @@
       "journal": "The Journal of Open Source Software",
       "publisher": "Open Journals",
       "year": 2019,
-      "cited": 26,
+      "cited": 27,
       "type": "article",
       "isOA": "Yes",
       "subject": "Computational Geometry and Mesh Generation; Computational Physics and Python Applications; Computer Graphics and Visualization Techniques",
@@ -8528,7 +8537,7 @@
       "journal": "Lithos",
       "publisher": "Elsevier BV",
       "year": 2019,
-      "cited": 30,
+      "cited": 31,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geochemistry and Elemental Analysis",
@@ -8632,11 +8641,11 @@
     {
       "doi": "10.1051/0004-6361/201833160",
       "title": "Venus Express radio occultation observed by PRIDE",
-      "authors": "Tatiana Bocanegra-Bahamón; Guifré Molera Calvés; Leonid I Gurvits; Giuseppe Cimò; Dominic Dirkx; D. A. Duev; S. V. Pogrebenko; P. Rosenblatt; S. Limaye; L. Cui; P. Li; T. Kondo; M. Sekido; A. G. Mikhailov; M. A. Kharinov; Alexander V. Ipatov; W. Wang; W. Zheng; M. Ma; James E. J. Lovell; J. N. McCallum",
+      "authors": "Tatiana Bocanegra-Bahamón; Guifré Molera Calvés; Leonid I Gurvits; Giuseppe Cimò; Dominic Dirkx; D. A. Duev; Sergei V. Pogrebenko; P. Rosenblatt; S. Limaye; L. Cui; P. Li; T. Kondo; M. Sekido; A. G. Mikhailov; M. A. Kharinov; Alexander V. Ipatov; W. Wang; W. Zheng; M. Ma; James E. J. Lovell; J. N. McCallum",
       "journal": "Astronomy and Astrophysics",
       "publisher": "EDP Sciences",
       "year": 2019,
-      "cited": 26,
+      "cited": 28,
       "type": "article",
       "isOA": "Yes",
       "subject": "Planetary Science and Exploration; Radio Astronomy Observations and Technology; Astro and Planetary Science",
@@ -8899,7 +8908,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2018,
-      "cited": 69,
+      "cited": 72,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological Modeling and Analysis; Seismic Imaging and Inversion Techniques",
@@ -9070,7 +9079,7 @@
       "journal": "ANU Press eBooks",
       "publisher": "ANU Press",
       "year": 2018,
-      "cited": 33,
+      "cited": 35,
       "type": "book",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geology and Paleoclimatology Research; Australian Indigenous Culture and History",
@@ -9690,7 +9699,7 @@
       "journal": "Astronomy and Astrophysics",
       "publisher": "EDP Sciences",
       "year": 2017,
-      "cited": 11,
+      "cited": 12,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Radio Astronomy Observations and Technology; Astronomical Observations and Instrumentation",
@@ -9753,7 +9762,7 @@
       "journal": "Sensors",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2017,
-      "cited": 36,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "Synthetic Aperture Radar (SAR) Applications and Techniques; GNSS positioning and interference; Geodetic Measurements and Engineering Structures",
@@ -9852,7 +9861,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2017,
-      "cited": 68,
+      "cited": 69,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Tectonic Studies in Latin America",
@@ -10051,7 +10060,7 @@
       "journal": "Water Resources Research",
       "publisher": "Wiley",
       "year": 2017,
-      "cited": 169,
+      "cited": 172,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysics and Gravity Measurements; Soil Moisture and Remote Sensing; Hydrology and Watershed Management Studies",
@@ -10170,6 +10179,7 @@
         "P.N. Lebedev Physical Institute of the Russian Academy of Sciences",
         "Russian Academy of Sciences",
         "Commonwealth Scientific and Industrial Research Organisation",
+        "Astronomy and Space",
         "Radboud University Nijmegen",
         "Netherlands Institute for Radio Astronomy",
         "University of Iowa",
@@ -10494,7 +10504,7 @@
       "journal": "Journal of Petrology",
       "publisher": "Oxford University Press",
       "year": 2016,
-      "cited": 77,
+      "cited": 79,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geochemistry and Elemental Analysis",
@@ -10590,7 +10600,7 @@
       "journal": "Astronomy and Astrophysics",
       "publisher": "EDP Sciences",
       "year": 2016,
-      "cited": 47,
+      "cited": 50,
       "type": "article",
       "isOA": "Yes",
       "subject": "Planetary Science and Exploration; Astro and Planetary Science; Radio Astronomy Observations and Technology",
@@ -10613,7 +10623,6 @@
         "Institute of Space Science - INFLPR Subsidiary",
         "Royal Observatory of Belgium",
         "Centre National d'Études Spatiales",
-        "Observatoire Midi-Pyrénées",
         "Centre National de la Recherche Scientifique",
         "Université Paris Sciences et Lettres",
         "Observatoire de Paris",
@@ -10621,6 +10630,7 @@
         "Institut de Mécanique Céleste et de Calcul des Éphémérides",
         "Yebes Observatory",
         "Hartebeesthoek Radio Astronomy Observatory",
+        "South African Radio Astronomy Observatory",
         "Federal Agency for Cartography and Geodesy",
         "Chalmers University of Technology",
         "National Institute for Astrophysics",
@@ -10629,6 +10639,7 @@
         "University of Tasmania",
         "Commonwealth Scientific and Industrial Research Organisation",
         "Australia Telescope National Facility",
+        "Astronomy and Space",
         "Auckland University of Technology",
         "Chinese Academy of Sciences",
         "Xinjiang Astronomical Observatory",
@@ -10665,7 +10676,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2016,
-      "cited": 60,
+      "cited": 61,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; High-pressure geophysics and materials",
@@ -10956,12 +10967,12 @@
         "University of Würzburg",
         "Max Planck Institute for Radio Astronomy",
         "Radboud University Nijmegen",
+        "Istituto Nazionale di Fisica Nucleare",
         "University of Perugia",
+        "Istituto Nazionale di Fisica Nucleare, Sezione di Perugia",
         "Goddard Space Flight Center",
-        "Deleted Institution",
         "University of Maryland, Baltimore County",
         "Catholic University of America",
-        "Sonneberg Observatory",
         "University of Padua",
         "Istituto Nazionale di Fisica Nucleare, Sezione di Padova",
         "University of Washington",
@@ -10974,9 +10985,11 @@
         "Centre National de la Recherche Scientifique",
         "Laboratoire de Physique des deux infinis Bordeaux",
         "Institut National de Physique Nucléaire et de Physique des Particules",
+        "Université Bordeaux-I",
         "Jet Propulsion Laboratory",
         "Nordic Optical Telescope",
         "Hartebeesthoek Radio Astronomy Observatory",
+        "South African Radio Astronomy Observatory",
         "Universitat de València",
         "Parc Científic de la Universitat de València",
         "University of New Mexico",
@@ -11100,7 +11113,7 @@
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2015,
-      "cited": 39,
+      "cited": 40,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -11116,6 +11129,7 @@
       "institutions": [
         "Australian National University",
         "Universidad Complutense de Madrid",
+        "Consejo Superior de Investigaciones Científicas",
         "Instituto de Geociencias"
       ],
       "countries": [
@@ -11321,7 +11335,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 29,
+      "cited": 30,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis; Seismic Performance and Analysis",
@@ -11572,6 +11586,7 @@
       "institutions": [
         "Australian National University",
         "University of Aberdeen",
+        "Department of State Development",
         "Geological Survey of Victoria",
         "University of California, Berkeley",
         "Department of Industry, Skills and Regional Development",
@@ -11665,7 +11680,7 @@
       "journal": "Publications of the Astronomical Society of Australia",
       "publisher": "Cambridge University Press",
       "year": 2015,
-      "cited": 36,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "Radio Astronomy Observations and Technology; Astronomy and Astrophysical Research; History and Developments in Astronomy",
@@ -11824,7 +11839,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 41,
+      "cited": 42,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -11922,7 +11937,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2014,
-      "cited": 114,
+      "cited": 115,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismology and Earthquake Studies",
@@ -11967,7 +11982,8 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
-        "University of Sydney"
+        "The University of Sydney",
+        "Google (Australia)"
       ],
       "countries": [
         "AU"
@@ -11991,7 +12007,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 29,
+      "cited": 31,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geomagnetism and Paleomagnetism Studies; Geophysical and Geoelectrical Methods; Geology and Paleoclimatology Research",
@@ -12021,7 +12037,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2014,
-      "cited": 38,
+      "cited": 40,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -12482,7 +12498,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2012,
-      "cited": 58,
+      "cited": 59,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geomagnetism and Paleomagnetism Studies; earthquake and tectonic studies; Geology and Paleoclimatology Research",
@@ -12919,7 +12935,7 @@
       "journal": "Publications of the Astronomical Society of Australia",
       "publisher": "Cambridge University Press",
       "year": 2011,
-      "cited": 10,
+      "cited": 11,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Geophysics and Gravity Measurements; Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -12931,8 +12947,9 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
+        "Goddard Space Flight Center",
+        "National Aeronautics and Space Administration",
         "Adnet Systems (United States)",
-        "Commonwealth Scientific and Industrial Research Organisation",
         "Astronomy and Space",
         "Curtin University",
         "International Centre for Radio Astronomy Research",
@@ -13140,7 +13157,7 @@
       "journal": "Exploration Geophysics",
       "publisher": "Taylor & Francis",
       "year": 2009,
-      "cited": 27,
+      "cited": 28,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geochemistry and Geologic Mapping",
@@ -13196,7 +13213,7 @@
       "journal": "Geochemistry Geophysics Geosystems",
       "publisher": "Wiley",
       "year": 2008,
-      "cited": 2307,
+      "cited": 2323,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; earthquake and tectonic studies; High-pressure geophysics and materials",
@@ -13665,7 +13682,7 @@
       "journal": "Journal of Geodesy",
       "publisher": "Springer Science and Business Media LLC",
       "year": 2013,
-      "cited": 72,
+      "cited": 73,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Radio Astronomy Observations and Technology; Geophysics and Gravity Measurements",
@@ -13814,7 +13831,7 @@
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Informa UK Limited",
       "year": 2016,
-      "cited": 128,
+      "cited": 130,
       "type": "journal article,  review",
       "isOA": "No",
       "subject": "Geochemistry and Geologic Mapping; Mineral Processing and Grinding; Hydrocarbon exploration and reservoir analysis",
@@ -13916,7 +13933,7 @@
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Informa UK Limited",
       "year": 2016,
-      "cited": 12,
+      "cited": 13,
       "type": "article",
       "isOA": "No",
       "subject": "Geochemistry and Geologic Mapping; Geological Modeling and Analysis; Geochemistry and Elemental Analysis",
@@ -13932,6 +13949,7 @@
       "dateAdded": "2026-03-24",
       "institutions": [
         "University of Tasmania",
+        "Australian Research Council",
         "Centre for Ore Deposit and Earth Sciences"
       ],
       "countries": [
@@ -14153,10 +14171,12 @@
       "publicationDate": "2015-12-31",
       "institutions": [
         "Geoscience Australia",
+        "Shell (Netherlands)",
         "DUG Technology (Australia)"
       ],
       "countries": [
-        "AU"
+        "AU",
+        "NL"
       ],
       "authorCount": 4
     },
@@ -14764,10 +14784,11 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation",
-        "Australian Resources Research Centre",
+        "Mineral Resources",
+        "Fleet Space Technologies (Australia)",
         "The University of Adelaide",
-        "Bureau of Meteorology"
+        "Bureau of Meteorology",
+        "Commonwealth Scientific and Industrial Research Organisation"
       ],
       "countries": [
         "AU"
@@ -15202,7 +15223,7 @@
       "journal": "Nature Communications",
       "publisher": "Springer Science and Business Media LLC",
       "year": 2021,
-      "cited": 29,
+      "cited": 30,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; earthquake and tectonic studies",
@@ -15257,7 +15278,7 @@
       "journal": "Nature Communications",
       "publisher": "Springer Science and Business Media LLC",
       "year": 2021,
-      "cited": 58,
+      "cited": 59,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; Geochemistry and Geologic Mapping",
@@ -15559,7 +15580,7 @@
       "journal": "Mining",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2024,
-      "cited": 32,
+      "cited": 34,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Remote-Sensing Image Classification; Spectroscopy and Chemometric Analyses",
@@ -15778,11 +15799,13 @@
       ],
       "dateAdded": "2026-03-24",
       "institutions": [
-        "Université Grenoble Alpes",
-        "Université de Rouen Normandie",
-        "Normandie Université",
-        "Université Savoie Mont Blanc",
         "Centre National de la Recherche Scientifique",
+        "Normandie Université",
+        "Laboratoire Environnements, Dynamiques et Territoires de Montagne",
+        "Laboratoire Morphodynamique Continentale et Côtière",
+        "Université de Rouen Normandie",
+        "Université Savoie Mont Blanc",
+        "Université Grenoble Alpes",
         "Université de Caen Normandie"
       ],
       "countries": [
@@ -16060,7 +16083,7 @@
       "journal": "Earth system science data",
       "publisher": "Copernicus Publications",
       "year": 2020,
-      "cited": 40,
+      "cited": 41,
       "type": "article",
       "isOA": "Yes",
       "subject": "Microplastics and Plastic Pollution; Advanced Chemical Sensor Technologies; Water Quality Monitoring Technologies",
@@ -16132,7 +16155,7 @@
       "journal": "Resources",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2020,
-      "cited": 33,
+      "cited": 34,
       "type": "article",
       "isOA": "Yes",
       "subject": "Industrial Engineering and Technologies; Mineral Processing and Grinding; Tunneling and Rock Mechanics",
@@ -16196,7 +16219,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2018,
-      "cited": 39,
+      "cited": 40,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Thermography and Photoacoustic Techniques; Remote-Sensing Image Classification",
@@ -16811,7 +16834,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2020,
-      "cited": 83,
+      "cited": 85,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Planetary Science and Exploration; Geological and Geochemical Analysis",
@@ -17458,7 +17481,7 @@
       "journal": "Science Advances",
       "publisher": "American Association for the Advancement of Science (AAAS)",
       "year": 2018,
-      "cited": 195,
+      "cited": 196,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; High-pressure geophysics and materials; earthquake and tectonic studies",
@@ -17604,7 +17627,7 @@
       "journal": "Quaternary Science Reviews",
       "publisher": "Elsevier BV",
       "year": 2024,
-      "cited": 6,
+      "cited": 7,
       "type": "article",
       "isOA": "Yes",
       "subject": "Pleistocene-Era Hominins and Archaeology; Archaeology and ancient environmental studies; Geological and Geochemical Analysis",
@@ -17702,7 +17725,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2024,
-      "cited": 6,
+      "cited": 7,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; High-pressure geophysics and materials",
@@ -18143,7 +18166,7 @@
       "journal": "Meteoritics and Planetary Science",
       "publisher": "Wiley",
       "year": 2019,
-      "cited": 68,
+      "cited": 70,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geology and Paleoclimatology Research; Planetary Science and Exploration",
@@ -18182,7 +18205,7 @@
       "journal": "Journal of Petrology",
       "publisher": "Oxford University Press",
       "year": 2019,
-      "cited": 107,
+      "cited": 108,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
@@ -20844,7 +20867,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2024,
-      "cited": 9,
+      "cited": 10,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Geological formations and processes; earthquake and tectonic studies",
@@ -32274,25 +32297,42 @@
     {
       "doi": "10.1016/j.gloplacha.2019.103084",
       "title": "An experiment to test satellite radar interferometry-observed geodetic ties to remotely monitor vertical land motion at tide gauges",
-      "authors": "M.S. Filmer; S.D.P. Williams; C.W. Hughes; G. Wöppelmann; W.E. Featherstone; P.L. Woodworth; A.L. Parker",
+      "authors": "Mick S. Filmer; Simon David Paul Williams; Christopher W. Hughes; Guy Wöppelmann; Will E. Featherstone; Philip Leslie Woodworth; Amy Laura Parker",
       "journal": "Global and Planetary Change",
       "publisher": "Elsevier BV",
       "year": 2020,
-      "cited": 8,
+      "cited": 11,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "Geophysics and Gravity Measurements; Soil Moisture and Remote Sensing; GNSS positioning and interference",
+      "subject": "Synthetic Aperture Radar (SAR) Applications and Techniques; Geophysics and Gravity Measurements; GNSS positioning and interference",
       "sources": [
         "Crossref",
         "OpenAlex",
         "Crossref (metadata fill)"
       ],
       "searchTerms": [
-        "Manual submission"
+        "Manual submission",
+        "AuScope"
       ],
       "dateAdded": "2026-03-24",
       "evidence": "keyword",
-      "publicationDate": "2019-11-18"
+      "publicationDate": "2019-11-18",
+      "institutions": [
+        "Curtin University",
+        "National Oceanography Centre",
+        "University of Liverpool",
+        "Centre National de la Recherche Scientifique",
+        "LIttoral ENvironnement et Sociétés",
+        "La Rochelle Université",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "Astronomy and Space"
+      ],
+      "countries": [
+        "AU",
+        "GB",
+        "FR"
+      ],
+      "authorCount": 7
     },
     {
       "doi": "10.1016/j.gloplacha.2020.103129",
@@ -32393,7 +32433,7 @@
       "journal": "Gondwana Research",
       "publisher": "Elsevier BV",
       "year": 2020,
-      "cited": 50,
+      "cited": 53,
       "type": "journal article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
@@ -33355,11 +33395,11 @@
     {
       "doi": "10.1016/j.quascirev.2024.108810",
       "title": "Updating the Eifel record: Zircon double-dating of tephras from Wehr volcano (East Eifel, Germany) as marker horizons for the European Pleistocene loess stratigraphy",
-      "authors": "Anne Sturm; Axel K. Schmitt; Martin Danišík",
+      "authors": "Anne Sturm; Axel Karl Schmitt; Martin Danišík",
       "journal": "Quaternary Science Reviews",
       "publisher": "Elsevier BV",
       "year": 2024,
-      "cited": 5,
+      "cited": 9,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Pleistocene-Era Hominins and Archaeology; Geological and Geochemical Analysis",
@@ -33368,11 +33408,21 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Manual submission"
+        "Manual submission",
+        "AuScope"
       ],
       "dateAdded": "2026-03-24",
       "evidence": "keyword",
-      "publicationDate": "2024-07-23"
+      "publicationDate": "2024-07-23",
+      "institutions": [
+        "Heidelberg University",
+        "Curtin University"
+      ],
+      "countries": [
+        "DE",
+        "AU"
+      ],
+      "authorCount": 3
     },
     {
       "doi": "10.1016/j.sedgeo.2024.106619",
@@ -36337,7 +36387,8 @@
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
         "Manual entry",
-        "AusLAMP"
+        "AusLAMP",
+        "AuScope"
       ],
       "institutions": [
         "University of Adelaide"
@@ -36535,20 +36586,36 @@
       "journal": "Exploration Geophysics",
       "publisher": "Australian Society of Exploration Geophysicists",
       "year": 2024,
-      "cited": 0,
+      "cited": 1,
       "type": "journal article",
       "isOA": "No",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Seismic Waves and Analysis",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geochemistry and Geologic Mapping",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "AuScope"
       ],
       "evidence": "candidate",
       "publicationDate": "2024-09-02",
-      "evidenceDetail": "watchlist ORCID + partner co-affiliation"
+      "evidenceDetail": "watchlist ORCID + partner co-affiliation",
+      "institutions": [
+        "University of Tasmania",
+        "Centre for Ore Deposit and Earth Sciences",
+        "Mineral Resources",
+        "Geoscience Australia",
+        "Bureau of Meteorology",
+        "Geological Survey of South Australia",
+        "The University of Adelaide",
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "authorCount": 12
     },
     {
       "doi": "10.1111/arcm.70022",
@@ -36642,7 +36709,8 @@
         "University of Minnesota",
         "Centre National de la Recherche Scientifique",
         "Université de Montpellier",
-        "Géosciences Montpellier"
+        "Géosciences Montpellier",
+        "Laboratoire Magmas et Volcans"
       ],
       "countries": [
         "AU",
@@ -37152,7 +37220,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2024,
-      "cited": 4,
+      "cited": 5,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -40832,23 +40900,47 @@
     {
       "doi": "10.1016/j.precamres.2022.106875",
       "title": "Archean to Paleoproterozoic crustal evolution in the Sassandra-Cavally domain (Côte d’Ivoire, West Africa): Insights from Hf and U-Pb zircon analyses",
-      "authors": "Augustin Y. Koffi; Nicolas Thébaud; Alain N. Kouamelan; Lenka Baratoux; Olivier Bruguier; Olivier Vanderhaeghe; Pavel Pitra; Anthony I.S. Kemp; Noreen J. Evans",
+      "authors": "Augustin Yao Koffi; Nicolas Thébaud; Alain Nicaise Kouamelan; Lenka Baratoux; Olivier Bruguier; Olivier Vanderhaeghe; Pavel Pitra; Anthony I.S. Kemp; Noreen Joyce Evans",
       "journal": "Precambrian Research",
       "publisher": "Elsevier BV",
       "year": 2022,
-      "cited": 13,
+      "cited": 23,
       "type": "journal article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; earthquake and tectonic studies; Geological and Geophysical Studies Worldwide",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "AuScope"
       ],
       "evidence": "keyword",
-      "publicationDate": "2022-10-17"
+      "publicationDate": "2022-10-17",
+      "institutions": [
+        "Université Félix Houphouët-Boigny",
+        "The University of Western Australia",
+        "Centre National de la Recherche Scientifique",
+        "Université Toulouse III - Paul Sabatier",
+        "Géosciences Environnement Toulouse",
+        "Institut de Recherche pour le Développement",
+        "Université de Toulouse",
+        "Université de Montpellier",
+        "Géosciences Montpellier",
+        "Géosciences Rennes",
+        "Czech Geological Survey",
+        "Université de Rennes",
+        "Curtin University"
+      ],
+      "countries": [
+        "CI",
+        "AU",
+        "FR",
+        "CZ"
+      ],
+      "authorCount": 9
     },
     {
       "doi": "10.1029/2021rs007336",
@@ -41059,7 +41151,7 @@
       "journal": "Quaternary Science Reviews",
       "publisher": "Elsevier BV",
       "year": 2022,
-      "cited": 21,
+      "cited": 23,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Pleistocene-Era Hominins and Archaeology; Geology and Paleoclimatology Research; Evolution and Paleontology Studies",
@@ -42089,23 +42181,32 @@
     {
       "doi": "10.1080/08120099.2022.2094465",
       "title": "Potential of hyperspectral-based geochemical predictions with neural networks for strategic and regional exploration improvement",
-      "authors": "A. Kutzke; H. Eichstaedt; R. Kahnt",
+      "authors": "A. Kutzke; Holger Eichstaedt; René Kahnt",
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Informa UK Limited",
       "year": 2022,
-      "cited": 1,
+      "cited": 5,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "Geochemistry and Geologic Mapping; Mineral Processing and Grinding; Remote-Sensing Image Classification",
+      "subject": "Geochemistry and Geologic Mapping; Spectroscopy and Chemometric Analyses; Machine Learning in Materials Science",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "Hylogger CSIRO"
       ],
       "evidence": "keyword",
-      "publicationDate": "2022-07-13"
+      "publicationDate": "2022-07-13",
+      "institutions": [
+        "G.E.O.S. Ingenieurgesellschaft (Germany)"
+      ],
+      "countries": [
+        "DE"
+      ],
+      "authorCount": 3
     },
     {
       "doi": "10.25131/sajg.125.0017",
@@ -43596,19 +43697,35 @@
       "journal": "Contributions to Mineralogy and Petrology",
       "publisher": "Springer Science and Business Media LLC",
       "year": 2023,
-      "cited": 7,
+      "cited": 11,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Geologic Mapping; earthquake and tectonic studies",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "SHRIMP II Curtin"
       ],
       "evidence": "keyword",
-      "publicationDate": "2023-03-16"
+      "publicationDate": "2023-03-16",
+      "institutions": [
+        "Western Australian Museum",
+        "Australian National University",
+        "Curtin University",
+        "University of Edinburgh",
+        "ARC Centre of Excellence for Core to Crust Fluid Systems",
+        "Macquarie University",
+        "Mineral Resources"
+      ],
+      "countries": [
+        "AU",
+        "GB"
+      ],
+      "authorCount": 8
     },
     {
       "doi": "10.1785/0120220137",
@@ -43947,7 +44064,8 @@
       "searchTerms": [
         "Manual entry",
         "Simulation Analysis Modelling AuScope",
-        "Antarctica GRIT AuScope"
+        "Antarctica GRIT AuScope",
+        "AuScope"
       ],
       "evidence": "keyword",
       "publicationDate": "2023-02-13",
@@ -45143,7 +45261,8 @@
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
         "Manual entry",
-        "AusGeochem"
+        "AusGeochem",
+        "AuScope"
       ],
       "evidence": "keyword",
       "publicationDate": "2023-02-01",
@@ -46058,7 +46177,8 @@
       "searchTerms": [
         "Manual entry",
         "Geospatial Geodesy AuScope",
-        "Characterisation AuScope"
+        "Characterisation AuScope",
+        "AuScope"
       ],
       "evidence": "keyword",
       "publicationDate": "2023-02-16",
@@ -46748,7 +46868,7 @@
       "journal": "",
       "publisher": "Geoscience Australia",
       "year": 2015,
-      "cited": 71,
+      "cited": 73,
       "type": "report",
       "isOA": "No",
       "subject": "Synthetic Aperture Radar (SAR) Applications and Techniques; Advanced SAR Imaging Techniques; GNSS positioning and interference",
@@ -48185,7 +48305,7 @@
       "journal": "Australian Journal of Earth Sciences",
       "publisher": "Taylor & Francis",
       "year": 2016,
-      "cited": 33,
+      "cited": 34,
       "type": "article",
       "isOA": "No",
       "subject": "Geochemistry and Geologic Mapping; Geological and Geochemical Analysis; Hydrocarbon exploration and reservoir analysis",
@@ -49541,8 +49661,12 @@
         "AuScope Geochemistry Network"
       ],
       "authorCount": 34,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "ARC Centre of Excellence for Core to Crust Fluid Systems"
+      ],
+      "countries": [
+        "AU"
+      ],
       "dateAdded": "2026-04-05",
       "evidence": "text-infrastructure",
       "evidenceDetail": "text scan (tier2)",
@@ -49730,7 +49854,8 @@
       ],
       "searchTerms": [
         "Manual submission",
-        "AusPass seismic"
+        "AusPass seismic",
+        "AuScope"
       ],
       "authorCount": 5,
       "institutions": [
@@ -49954,7 +50079,7 @@
       "journal": "IEEE Geoscience and Remote Sensing Magazine",
       "publisher": "Institute of Electrical and Electronics Engineers",
       "year": 2019,
-      "cited": 83,
+      "cited": 85,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Remote-Sensing Image Classification; Spectroscopy and Chemometric Analyses",
@@ -50106,7 +50231,8 @@
       ],
       "searchTerms": [
         "Manual submission",
-        "Characterisation AuScope"
+        "Characterisation AuScope",
+        "AuScope"
       ],
       "authorCount": 14,
       "institutions": [
@@ -52278,7 +52404,7 @@
       "journal": "Computers and Geotechnics",
       "publisher": "Elsevier BV",
       "year": 2020,
-      "cited": 22,
+      "cited": 23,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Rock Mechanics and Modeling; Numerical methods in engineering; Nonlocal and gradient elasticity in micro/nano structures",
@@ -53818,7 +53944,7 @@
       "journal": "EarthArXiv (California Digital Library)",
       "publisher": "California Digital Library",
       "year": 2021,
-      "cited": 64,
+      "cited": 65,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; earthquake and tectonic studies; High-pressure geophysics and materials",
@@ -54275,6 +54401,7 @@
         "Curtin University",
         "University of Freiburg",
         "Johnson Space Center",
+        "Jacobs (United States)",
         "Arizona State University",
         "Natural History Museum Vienna",
         "Imperial College London",
@@ -61126,20 +61253,41 @@
       "journal": "Nature Geoscience",
       "publisher": "Springer Science and Business Media LLC",
       "year": 2021,
-      "cited": 57,
+      "cited": 80,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Geological and Geochemical Analysis; earthquake and tectonic studies",
+      "subject": "High-pressure geophysics and materials; Seismic Imaging and Inversion Techniques; Geological and Geochemical Analysis",
       "sources": [
         "Crossref",
         "OpenAlex"
       ],
       "searchTerms": [
-        "Manual submission"
+        "Manual submission",
+        "AuScope"
       ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
+      "authorCount": 5,
+      "institutions": [
+        "New Mexico State University",
+        "James Cook University",
+        "Lyon 1 Université",
+        "École Normale Supérieure de Lyon",
+        "Australian National University",
+        "Centre National de la Recherche Scientifique",
+        "Université de Lyon",
+        "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement",
+        "University of Maryland, College Park",
+        "ETH Zurich",
+        "Institute of Geophysics",
+        "University College London",
+        "Macquarie University"
+      ],
+      "countries": [
+        "US",
+        "AU",
+        "FR",
+        "CH",
+        "GB"
+      ],
       "dateAdded": "2026-04-29",
       "evidence": "keyword",
       "publicationDate": "2021-11-04"
@@ -61522,24 +61670,33 @@
     {
       "doi": "10.1071/es19009",
       "title": "Using global navigation satellite system data for real-time moisture analysis and forecasting over the Australian region I. The system",
-      "authors": "John Le Marshall; Robert Norman; David Howard; Susan Rennie; Michael Moore; Jan Kaplon; Yi Xiao; Kefei Zhang; Carl Wang; Ara Cate; Paul Lehmann; Xiaoming Wang; Peter Steinle; Chris Tingwell; Tan Le; Witold Rohm; Diandong Ren",
+      "authors": "J.L. Marshall; Robert J. Norman; David Howard; Susan J. Rennie; Michael Moore; Jan Kapłon; Yi Xiao; K. F. Zhang; Carl Wang; Ara Cate; Paul Lehmann; Xiaoming Wang; Peter Steinle; Chris Tingwell; Tan Le; Witold Rohm; Diandong Ren",
       "journal": "Journal of Southern Hemisphere Earth Systems Science",
       "publisher": "CSIRO Publishing",
       "year": 2020,
-      "cited": 11,
+      "cited": 14,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "Geophysics and Gravity Measurements; Soil Moisture and Remote Sensing; GNSS positioning and interference",
+      "subject": "GNSS positioning and interference; Meteorological Phenomena and Simulations; Soil Moisture and Remote Sensing",
       "sources": [
         "Crossref",
         "OpenAlex"
       ],
       "searchTerms": [
-        "Manual submission"
+        "Manual submission",
+        "AuScope"
       ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
+      "authorCount": 17,
+      "institutions": [
+        "Bureau of Meteorology",
+        "RMIT University",
+        "Geoscience Australia",
+        "University of Wrocław"
+      ],
+      "countries": [
+        "AU",
+        "PL"
+      ],
       "dateAdded": "2026-04-29",
       "evidence": "keyword",
       "publicationDate": "2020-06-11"
@@ -61694,6 +61851,7 @@
         "Damghan University",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Macquarie University",
+        "GeoBioTec - Geobiociências Geotecnologias e Geo-engenharias",
         "University of Aveiro",
         "The University of Texas at Dallas",
         "Durham University"
@@ -63819,7 +63977,7 @@
       "journal": "Terra Nova",
       "publisher": "Wiley",
       "year": 2020,
-      "cited": 11,
+      "cited": 12,
       "type": "journal article",
       "isOA": "No",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
@@ -63837,6 +63995,7 @@
         "Géosciences Environnement Toulouse",
         "Institut de Recherche pour le Développement",
         "Université de Toulouse",
+        "Université de Lyon",
         "Laboratoire Magmas et Volcans",
         "Université Jean Monnet",
         "Université de Bretagne Occidentale",
@@ -64164,6 +64323,7 @@
         "Kafrelsheikh University",
         "Leibniz University Hannover",
         "University of Bonn",
+        "University of Cologne",
         "Durham University",
         "King Fahd University of Petroleum and Minerals",
         "Japan Agency for Marine-Earth Science and Technology",
@@ -65518,7 +65678,7 @@
       "journal": "Journal of the Geological Society",
       "publisher": "Geological Society of London",
       "year": 2023,
-      "cited": 17,
+      "cited": 18,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Pleistocene-Era Hominins and Archaeology; Geology and Paleoclimatology Research; Forensic Anthropology and Bioarchaeology Studies",
@@ -65527,11 +65687,20 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Manual submission"
+        "Manual submission",
+        "AuScope"
       ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
+      "authorCount": 9,
+      "institutions": [
+        "The University of Melbourne",
+        "University of Utah",
+        "Australian National University",
+        "Stony Brook University"
+      ],
+      "countries": [
+        "AU",
+        "US"
+      ],
       "dateAdded": "2026-04-29",
       "evidence": "keyword",
       "publicationDate": "2023-04-27"
@@ -68050,7 +68219,7 @@
       "journal": "Remote Sensing",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2021,
-      "cited": 39,
+      "cited": 40,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Geophysics and Gravity Measurements; Ionosphere and magnetosphere dynamics",
@@ -69748,7 +69917,8 @@
         "AuScope",
         "National Virtual Core Library",
         "AuScope Discovery Portal",
-        "Characterisation AuScope"
+        "Characterisation AuScope",
+        "Hylogger CSIRO"
       ],
       "authorCount": 4,
       "institutions": [
@@ -71346,6 +71516,7 @@
       "authorCount": 6,
       "institutions": [
         "Centre National de la Recherche Scientifique",
+        "Centre National d'Études Spatiales",
         "Observatoire Midi-Pyrénées",
         "ARC Centre of Excellence for Core to Crust Fluid Systems",
         "Géosciences Environnement Toulouse",
@@ -71645,8 +71816,12 @@
         "Geospatial Geodesy AuScope"
       ],
       "authorCount": 12,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "GFZ Helmholtz Centre for Geosciences"
+      ],
+      "countries": [
+        "DE"
+      ],
       "dateAdded": "2026-08-09",
       "evidence": "keyword",
       "publicationDate": "2011-12-01"
@@ -71687,7 +71862,7 @@
       "journal": "ASEG Extended Abstracts",
       "publisher": "Taylor & Francis",
       "year": 2016,
-      "cited": 24,
+      "cited": 25,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -72121,7 +72296,7 @@
       "journal": "The Astronomical Journal",
       "publisher": "Institute of Physics",
       "year": 2013,
-      "cited": 27,
+      "cited": 29,
       "type": "article",
       "isOA": "Yes",
       "subject": "Galaxies: Formation, Evolution, Phenomena; Stellar, planetary, and galactic studies; Astrophysical Phenomena and Observations",
@@ -72138,6 +72313,7 @@
         "Nordic Optical Telescope",
         "Australian National University",
         "Commonwealth Scientific and Industrial Research Organisation",
+        "Astronomy and Space",
         "Pulkovo Observatory",
         "Ioffe Institute"
       ],
@@ -72289,8 +72465,12 @@
         "AuScope"
       ],
       "authorCount": 1,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "Australian Society of Exploration Geophysicists"
+      ],
+      "countries": [
+        "AU"
+      ],
       "dateAdded": "2026-08-09",
       "evidence": "keyword",
       "publicationDate": "2021-09-03"
@@ -72784,7 +72964,8 @@
       ],
       "authorCount": 3,
       "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "Mineral Resources"
       ],
       "countries": [
         "AU"
@@ -72796,11 +72977,11 @@
     {
       "doi": "10.3847/1538-4357/ab4a11",
       "title": "Trigonometric Parallaxes of High-mass Star-forming Regions: Our View of the Milky Way",
-      "authors": "M. J. Reid; K. M. Menten; A. Brunthaler; X. W. Zheng; T. M. Dame; Y. Xu; J. Li; N. Sakai; Y. Wu; K. Immer; B. Zhang; A. Sanna; L. Moscadelli; Kazi L. J. Rygl; A. Bartkiewicz; B. Hu; Luis Henry Quiroga-Nuñez; H. J. van Langevelde",
+      "authors": "M. J. Reid; Karl M. Menten; A. Brunthaler; X. W. Zheng; T. M. Dame; Y. Xu; J. Li; Nobuyuki Sakai; Y. Wu; K. Immer; B. Zhang; A. Sanna; L. Moscadelli; Kazi L. J. Rygl; A. Bartkiewicz; B. Hu; Luis Henry Quiroga-Nuñez; Huib Jan van Langevelde",
       "journal": "The Astrophysical Journal",
       "publisher": "IOP Publishing",
       "year": 2019,
-      "cited": 941,
+      "cited": 943,
       "type": "article",
       "isOA": "Yes",
       "subject": "Stellar, planetary, and galactic studies; Astrophysics and Star Formation Studies; Astrophysical Phenomena and Observations",
@@ -72907,7 +73088,7 @@
       "journal": "Publications of the Astronomical Society of the Pacific",
       "publisher": "Institute of Physics",
       "year": 2019,
-      "cited": 75,
+      "cited": 76,
       "type": "article",
       "isOA": "Yes",
       "subject": "Radio Astronomy Observations and Technology; GNSS positioning and interference; Astronomical Observations and Instrumentation",
@@ -73310,7 +73491,7 @@
     {
       "doi": "10.1017/pasa.2017.16",
       "title": "PKS 1954–388: RadioAstron Detection on 80,000 km Baselines and Multiwavelength Observations",
-      "authors": "P. G. Edwards; Y. Y. Kovalev; R. Ojha; Hongjun An; Hayley Bignall; B. Carpenter; T. Hovatta; J. Stevens; P. Voytsik; A. S. Andrianov; M. Dutka; H. Häse; S. Horiuchi; D. L. Jauncey; M. Kadler; M. Lisakov; James E. J. Lovell; J. McCallum; Cornelia Müller; Chris J. Phillips; Christian Plötz; J. Quick; Cormac Reynolds; R. Schulz; K. V. Sokolovsky; Anastasios K. Tzioumis; V. Zuga",
+      "authors": "Philip G. Edwards; Y. Y. Kovalev; R. Ojha; Hongjun An; Hayley Bignall; B. Carpenter; T. Hovatta; J. Stevens; P. Voytsik; A. S. Andrianov; M. Dutka; H. Häse; S. Horiuchi; David L Jauncey; M. Kadler; M. Lisakov; James E. J. Lovell; J. McCallum; Cornelia Müller; Chris J. Phillips; Christian Plötz; J. Quick; Cormac Reynolds; R. Schulz; K. V. Sokolovsky; Anastasios K. Tzioumis; V. Zuga",
       "journal": "Publications of the Astronomical Society of Australia",
       "publisher": "Cambridge University Press",
       "year": 2017,
@@ -73326,11 +73507,10 @@
       ],
       "authorCount": 27,
       "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation",
         "Astronomy and Space",
+        "P.N. Lebedev Physical Institute of the Russian Academy of Sciences",
         "Astro Space Center",
         "Goddard Space Flight Center",
-        "University of America",
         "University of Maryland, Baltimore County",
         "Catholic University of America",
         "Chungbuk National University",
@@ -73338,14 +73518,17 @@
         "Stanford University",
         "Aalto University",
         "Federal Agency for Cartography and Geodesy",
+        "Commonwealth Scientific and Industrial Research Organisation",
         "Australian National University",
         "University of Würzburg",
         "University of Tasmania",
         "Radboud University Nijmegen",
         "Hartebeesthoek Radio Astronomy Observatory",
+        "South African Radio Astronomy Observatory",
         "Netherlands Institute for Radio Astronomy",
         "Lomonosov Moscow State University",
-        "National Observatory of Athens"
+        "National Observatory of Athens",
+        "Institute for Astronomy, Astrophysics, Space Applications and Remote Sensing"
       ],
       "countries": [
         "AU",
@@ -73479,7 +73662,7 @@
       "journal": "arXiv (Cornell University)",
       "publisher": "Cornell University",
       "year": 2022,
-      "cited": 8,
+      "cited": 9,
       "type": "preprint",
       "isOA": "Yes",
       "subject": "Radio Astronomy Observations and Technology; Pulsars and Gravitational Waves Research; Astrophysical Phenomena and Observations",
@@ -73796,7 +73979,7 @@
       "journal": "Frontiers in Earth Science",
       "publisher": "Frontiers Media",
       "year": 2021,
-      "cited": 31,
+      "cited": 32,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; earthquake and tectonic studies; High-pressure geophysics and materials",
@@ -74061,7 +74244,7 @@
       "journal": "Tectonics",
       "publisher": "Wiley",
       "year": 2025,
-      "cited": 9,
+      "cited": 10,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Hydrocarbon exploration and reservoir analysis; Geological Modeling and Analysis",
@@ -74182,7 +74365,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 104,
+      "cited": 105,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysical and Geoelectrical Methods; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -74443,7 +74626,7 @@
       "journal": "Scientific Reports",
       "publisher": "Nature Portfolio",
       "year": 2025,
-      "cited": 3,
+      "cited": 4,
       "type": "article",
       "isOA": "Yes",
       "subject": "Methane Hydrates and Related Phenomena; Geology and Paleoclimatology Research; Paleontology and Stratigraphy of Fossils",
@@ -76369,7 +76552,7 @@
       "journal": "International Journal of Remote Sensing",
       "publisher": "Taylor & Francis",
       "year": 2011,
-      "cited": 118,
+      "cited": 121,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Remote-Sensing Image Classification; Geological Modeling and Analysis",
@@ -76561,7 +76744,7 @@
       "journal": "Granular Matter",
       "publisher": "Springer Science+Business Media",
       "year": 2009,
-      "cited": 114,
+      "cited": 116,
       "type": "article",
       "isOA": "Yes",
       "subject": "Granular flow and fluidized beds; Geotechnical Engineering and Soil Mechanics; Numerical methods in engineering",
@@ -76603,7 +76786,8 @@
       "authorCount": 4,
       "institutions": [
         "Australian National University",
-        "Centre National de la Recherche Scientifique"
+        "Centre National de la Recherche Scientifique",
+        "Laboratoire d’Études en Géophysique et Océanographie Spatiales"
       ],
       "countries": [
         "AU",
@@ -76725,6 +76909,7 @@
         "Hartebeesthoek Radio Astronomy Observatory",
         "The University of Sydney",
         "University of Colorado Boulder",
+        "University of Colorado System",
         "Spanish National Observatory",
         "University of Tasmania",
         "University of California, Berkeley",
@@ -76733,6 +76918,7 @@
         "Observatoire du Mont-Mégantic",
         "McGill University",
         "Herzberg Institute of Astrophysics",
+        "National Research Council Canada",
         "California Institute of Technology",
         "La Trobe University",
         "University of Toronto",
@@ -76855,7 +77041,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2016,
-      "cited": 159,
+      "cited": 166,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -76918,7 +77104,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2015,
-      "cited": 80,
+      "cited": 81,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Seismic Imaging and Inversion Techniques; Seismic Waves and Analysis",
@@ -77110,7 +77296,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2013,
-      "cited": 82,
+      "cited": 84,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; GNSS positioning and interference; Geophysics and Gravity Measurements",
@@ -77411,7 +77597,8 @@
       "isOA": "Yes",
       "subject": "Seismology and Earthquake Studies; Seismic Waves and Analysis; earthquake and tectonic studies",
       "sources": [
-        "OpenAlex"
+        "OpenAlex",
+        "Semantic Scholar"
       ],
       "searchTerms": [
         "AuScope",
@@ -78281,7 +78468,7 @@
       "journal": "Computers & Geosciences",
       "publisher": "Elsevier BV",
       "year": 2018,
-      "cited": 33,
+      "cited": 34,
       "type": "article",
       "isOA": "Yes",
       "subject": "Semantic Web and Ontologies; Geological Modeling and Analysis; Geographic Information Systems Studies",
@@ -78663,7 +78850,7 @@
       "journal": "Remote Sensing",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2017,
-      "cited": 106,
+      "cited": 110,
       "type": "article",
       "isOA": "Yes",
       "subject": "Synthetic Aperture Radar (SAR) Applications and Techniques; Advanced SAR Imaging Techniques; Soil Moisture and Remote Sensing",
@@ -78734,7 +78921,7 @@
       "journal": "Lecture notes in computer science",
       "publisher": "Springer Science+Business Media",
       "year": 2017,
-      "cited": 4,
+      "cited": 5,
       "type": "conference paper",
       "isOA": "Yes",
       "subject": "Semantic Web and Ontologies; Geological Modeling and Analysis; Geographic Information Systems Studies",
@@ -80497,6 +80684,7 @@
       "institutions": [
         "UNSW Sydney",
         "University of South Australia",
+        "Mineral Exploration Cooperative Research Centre",
         "Commonwealth Scientific and Industrial Research Organisation",
         "Mineral Resources"
       ],
@@ -80670,7 +80858,7 @@
       "journal": "Global and Planetary Change",
       "publisher": "Elsevier BV",
       "year": 2017,
-      "cited": 37,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "Paleontology and Stratigraphy of Fossils; Evolution and Paleontology Studies; Paleontology and Evolutionary Biology",
@@ -80686,8 +80874,9 @@
         "Geoscience Australia",
         "Australian National University",
         "The University of Western Australia",
-        "Commonwealth Scientific and Industrial Research Organisation",
-        "Massachusetts Institute of Technology"
+        "Mineral Resources",
+        "Massachusetts Institute of Technology",
+        "Commonwealth Scientific and Industrial Research Organisation"
       ],
       "countries": [
         "AU",
@@ -81289,7 +81478,7 @@
       "journal": "Economic Geology",
       "publisher": "Society of Economic Geologists",
       "year": 2018,
-      "cited": 78,
+      "cited": 79,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geochemistry and Geologic Mapping",
@@ -82014,7 +82203,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2009,
-      "cited": 169,
+      "cited": 171,
       "type": "article",
       "isOA": "Yes",
       "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Paleontology and Stratigraphy of Fossils",
@@ -83847,7 +84036,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "AusLAMP"
+        "AusLAMP",
+        "AuScope"
       ],
       "authorCount": 8,
       "institutions": [
@@ -90569,7 +90759,7 @@
       "journal": "Earth and Planetary Science Letters",
       "publisher": "Elsevier BV",
       "year": 2015,
-      "cited": 33,
+      "cited": 34,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
@@ -90581,6 +90771,7 @@
       ],
       "authorCount": 5,
       "institutions": [
+        "Lyon 1 Université",
         "Centre National de la Recherche Scientifique",
         "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement",
         "Institut Universitaire de France",
@@ -90754,7 +90945,7 @@
       "journal": "Lithos",
       "publisher": "Elsevier BV",
       "year": 2021,
-      "cited": 18,
+      "cited": 19,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -90889,7 +91080,7 @@
       "journal": "Geochimica et Cosmochimica Acta",
       "publisher": "Elsevier BV",
       "year": 2019,
-      "cited": 80,
+      "cited": 83,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Elemental Analysis; Soil and Environmental Studies; Heavy metals in environment",
@@ -91007,6 +91198,7 @@
         "École Normale Supérieure de Lyon",
         "Australian National University",
         "Centre National de la Recherche Scientifique",
+        "Université de Lyon",
         "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement",
         "Seoul National University"
       ],
@@ -91166,7 +91358,7 @@
       "journal": "Experimental Astronomy",
       "publisher": "Springer Science+Business Media",
       "year": 2025,
-      "cited": 4,
+      "cited": 5,
       "type": "article",
       "isOA": "Yes",
       "subject": "Solar and Space Plasma Dynamics; Ionosphere and magnetosphere dynamics; Planetary Science and Exploration",
@@ -91317,7 +91509,7 @@
       "journal": "Journal of Structural Geology",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 37,
+      "cited": 38,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Mineralogy and Gemology Studies; Geochemistry and Geochronology of Asian Mineral Deposits",
@@ -91416,7 +91608,8 @@
       "authorCount": 3,
       "institutions": [
         "Commonwealth Scientific and Industrial Research Organisation",
-        "University of South Australia"
+        "University of South Australia",
+        "Mineral Resources"
       ],
       "countries": [
         "AU"
@@ -91683,8 +91876,12 @@
         "Western Australia Argon Isotope Facility"
       ],
       "authorCount": 4,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "Serviço Geológico do Brasil - CPRM"
+      ],
+      "countries": [
+        "BR"
+      ],
       "publicationDate": "2024-08-01",
       "dateAdded": "2026-11-23",
       "evidence": "keyword"
@@ -91708,6 +91905,7 @@
       ],
       "authorCount": 9,
       "institutions": [
+        "Serviço Geológico do Brasil - CPRM",
         "Universidade do Estado do Rio de Janeiro"
       ],
       "countries": [
@@ -92800,7 +92998,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2011,
-      "cited": 168,
+      "cited": 169,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geological and Geophysical Studies; Geological Studies and Exploration; Seismic Waves and Analysis",
@@ -92828,7 +93026,7 @@
       "journal": "Geophysical Journal International",
       "publisher": "Oxford University Press",
       "year": 2009,
-      "cited": 506,
+      "cited": 512,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods; Seismic Waves and Analysis",
@@ -93011,7 +93209,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2012,
-      "cited": 525,
+      "cited": 529,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -95880,6 +96078,7 @@
       "institutions": [
         "KGHM Cuprum (Poland)",
         "Geological Survey of Belgium",
+        "Mineral Resources",
         "Luleå University of Technology",
         "University of Patras",
         "Technical University of Denmark",
@@ -95888,6 +96087,7 @@
       "countries": [
         "PL",
         "BE",
+        "AU",
         "SE",
         "GR",
         "DK"
@@ -96613,7 +96813,7 @@
     },
     {
       "doi": "10.1126/sciadv.aeh6184",
-      "title": "Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism",
+      "title": "Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism.",
       "authors": "Arthur Vicentini de Oliveira; Denis Fougerouse; Uwe Kirscher; Hugo K.H. Olierook; Axel Karl Schmitt; Dawid Szymanowski; Bruno Vieira Ribeiro; Luc S. Doucet; Peter D. Kinny; Anderson Matias dos Santos; Artur Deditius",
       "journal": "Science Advances",
       "publisher": "American Association for the Advancement of Science",
@@ -96623,10 +96823,12 @@
       "isOA": "Yes",
       "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils",
       "sources": [
-        "OpenAlex"
+        "OpenAlex",
+        "Europe PMC"
       ],
       "searchTerms": [
-        "GPlates"
+        "GPlates",
+        "AuScope"
       ],
       "authorCount": 11,
       "institutions": [
@@ -97288,7 +97490,9 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "National Virtual Core Library"
+        "National Virtual Core Library",
+        "AuScope",
+        "Hylogger CSIRO"
       ],
       "authorCount": 2,
       "institutions": [
@@ -97317,7 +97521,8 @@
       ],
       "searchTerms": [
         "National Virtual Core Library",
-        "AuScope Discovery Portal"
+        "AuScope Discovery Portal",
+        "AuScope"
       ],
       "authorCount": 1,
       "institutions": [
@@ -97345,7 +97550,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Characterisation AuScope"
+        "Characterisation AuScope",
+        "AuScope"
       ],
       "authorCount": 5,
       "institutions": [
@@ -97375,7 +97581,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Simulation Analysis Modelling AuScope"
+        "Simulation Analysis Modelling AuScope",
+        "AuScope"
       ],
       "authorCount": 28,
       "institutions": [
@@ -97432,7 +97639,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Simulation Analysis Modelling AuScope"
+        "Simulation Analysis Modelling AuScope",
+        "AuScope"
       ],
       "authorCount": 6,
       "institutions": [
@@ -97463,7 +97671,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Simulation Analysis Modelling AuScope"
+        "Simulation Analysis Modelling AuScope",
+        "AuScope"
       ],
       "authorCount": 6,
       "institutions": [
@@ -97485,7 +97694,7 @@
       "journal": "Journal of Geophysical Research Solid Earth",
       "publisher": "Wiley",
       "year": 2023,
-      "cited": 8,
+      "cited": 9,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geophysics and Gravity Measurements; GNSS positioning and interference; Soil Moisture and Remote Sensing",
@@ -97493,7 +97702,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Simulation Analysis Modelling AuScope"
+        "Simulation Analysis Modelling AuScope",
+        "AuScope"
       ],
       "authorCount": 5,
       "institutions": [
@@ -97521,7 +97731,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "AVRE AuScope"
+        "AVRE AuScope",
+        "AuScope"
       ],
       "authorCount": 1,
       "institutions": [],
@@ -97639,6 +97850,2817 @@
       ],
       "evidence": "verified",
       "evidenceDetail": "ror:04s1m4564"
+    },
+    {
+      "doi": "10.1081/22020586.2010.12041826",
+      "title": "Magnetotelluric Survey Across the Central Eyre Peninsula",
+      "authors": "Stephan Thiel; Graham Heinson; Peter Milligan; Goran Boren; Jingming Duan",
+      "journal": "ASEG Extended Abstracts",
+      "publisher": "Taylor & Francis",
+      "year": 2010,
+      "cited": 0,
+      "type": "conference abstract",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Geophysical Methods and Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "The University of Adelaide",
+        "Geoscience Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2010-12-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2010n148",
+      "title": "Preview Number 148",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2010,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2010-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2010n146",
+      "title": "Preview Number 146",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2010,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2010-06-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2010n145",
+      "title": "Preview Number 145",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2010,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2010-04-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2009n143",
+      "title": "Preview Number 143",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-12-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2009n142",
+      "title": "Preview Number 142",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2009n141",
+      "title": "Preview Number 141",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-08-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2009n140",
+      "title": "Preview Number 140",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-06-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2009n139",
+      "title": "Preview Number 139",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysics and Gravity Measurements; Geophysical Methods and Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-04-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2008n137",
+      "title": "Preview Number 137",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2008,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Research, Science, and Academia; Geological Studies and Exploration; Geotourism and Geoheritage Conservation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2008-12-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2008n135",
+      "title": "Preview Number 135",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2008,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Non-Destructive Testing Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2008-08-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2007n130",
+      "title": "Preview Number 130",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2007,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Mining and Resource Management; Mining Techniques and Economics",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2007-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2007n126",
+      "title": "Preview Number 126",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2007,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2007-02-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2016n184",
+      "title": "Preview Number 184",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2016,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2016-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2014n172p51",
+      "title": "Progress in Deep Seismic Reflection Transects Across Australia",
+      "authors": "Richard S. Blewett; Brian L. N. Kennett",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2014,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological Studies and Exploration; Geological and Geophysical Studies; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Geoscience Australia",
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2014-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2013n166_ed",
+      "title": "Editor’s Desk",
+      "authors": "John A. Theodoridis",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2013,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2013-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2012n161",
+      "title": "Preview Number 161",
+      "authors": "John A. Theodoridis; Kim F. Frankcombe; Amanda Carreno; Anne Tomlinson; Tania Dhu",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2012,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysics and Gravity Measurements; Geophysical Methods and Applications; GNSS positioning and interference",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope",
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 5,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2012-12-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.2307/j.ctt24hbf3.16",
+      "title": "Advance Australia Fair",
+      "authors": "Keith Scott; P. D. Cummins",
+      "journal": "ANU Press eBooks",
+      "publisher": "ANU Press",
+      "year": 2012,
+      "cited": 0,
+      "type": "book chapter",
+      "isOA": "Yes",
+      "subject": "Australian History and Society; Commonwealth, Australian Politics and Federalism; Sociology, History and Politics of Sport",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2012-08-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2012n157",
+      "title": "Preview Number 157",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2012,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysics and Gravity Measurements; Geophysical Methods and Applications; GNSS positioning and interference",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2012-04-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.70675/9d5af599z8db6z4246zb0fdz63a931605dc3",
+      "title": "Structure interne d'un volcan basaltique (Le Piton des Neiges, Ile de La Réunion), pour l'évaluation de son potentiel géothermique",
+      "authors": "Camille Paquez",
+      "journal": "theses.fr (ABES)",
+      "publisher": "",
+      "year": 2021,
+      "cited": 1,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geothermal Energy Systems and Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "University of Reunion Island"
+      ],
+      "countries": [
+        "RE"
+      ],
+      "publicationDate": "2021-09-16",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/gmd-2021-112-ac1",
+      "title": "Reply on CEC1",
+      "authors": "Lachlan Grose",
+      "journal": "Geoscientific model development",
+      "publisher": "Copernicus Publications",
+      "year": 2021,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Monash University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2021-07-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1007/978-3-319-91843-3_5",
+      "title": "Where did it all Lead?",
+      "authors": "Wayne Orchiston; Peter Robertson; Woodruff T. Sullivan",
+      "journal": "Historical & cultural astronomy",
+      "publisher": "Springer International Publishing",
+      "year": 2021,
+      "cited": 0,
+      "type": "book chapter",
+      "isOA": "Yes",
+      "subject": "History and Developments in Astronomy; History of Science and Medicine; Historical Studies and Socio-cultural Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "University of Southern Queensland",
+        "Centre for Astrophysics",
+        "National Astronomical Research Institute of Thailand",
+        "The University of Melbourne",
+        "University of Washington"
+      ],
+      "countries": [
+        "AU",
+        "TH",
+        "US"
+      ],
+      "publicationDate": "2021-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.6084/m9.figshare.14178398",
+      "title": "Metadata record for: Regional zircon U-Pb geochronology for the Maniitsoq region, southwest Greenland",
+      "authors": "Scientific Data Curation Team",
+      "journal": "Figshare",
+      "publisher": "Figshare (United Kingdom)",
+      "year": 2021,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological Studies and Exploration; Astro and Planetary Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2021-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2020.1855761",
+      "title": "ASEG Branch news",
+      "authors": "Mark A. Lackie; Stephanie Kovach; Roger Cant; Kate Robertson; Mark Duffett; Thong Huynh; Todd Mojesky; Marina Costelloe",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2020,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 8,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2020-11-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.59350/w1n16-58068",
+      "title": "Testing AuScope's next-gen seismometers at Mt Stromlo",
+      "authors": "Meghan S. Miller; Geo Down Under Contributors",
+      "journal": "",
+      "publisher": "",
+      "year": 2020,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Geophysics and Sensor Technology; Seismic Waves and Analysis; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2020-09-23",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.59350/rqnwf-n0b72",
+      "title": "Turning up the heat on Earth temperature modelling — AuScope",
+      "authors": "Louis N. Moresi; Ben Mather",
+      "journal": "",
+      "publisher": "",
+      "year": 2019,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Geological Modeling and Analysis; Geothermal Energy Systems and Applications; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2019-09-12",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.59350/m4wta-6v336",
+      "title": "Turning up the heat on Earth temperature modelling — AuScope",
+      "authors": "Louis Moresi; Ben Mather",
+      "journal": "",
+      "publisher": "",
+      "year": 2019,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Geological Modeling and Analysis; Geothermal Energy Systems and Applications; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2019-09-12",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.59350/y6ayy-wrd90",
+      "title": "Introducing Stripy",
+      "authors": "Ben Mather",
+      "journal": "",
+      "publisher": "",
+      "year": 2019,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Historical Geography and Cartography; Geological Modeling and Analysis; Computational Physics and Python Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2019-07-15",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2019.1647598",
+      "title": "Geological Survey of Victoria: News",
+      "authors": "Suzanne Haydon",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2019,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological Studies and Exploration; Geochemistry and Geologic Mapping; Geology and Environmental Impact Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Geological Survey of Victoria"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2019-07-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2019.1649024",
+      "title": "President's piece",
+      "authors": "Ted Tyne",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2019,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2019-07-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.4233/uuid:738b9b01-d130-4ae4-bc51-c989824a8760",
+      "title": "Planetary Radio Interferometry and Doppler Experiment (PRIDE) for radio occultation studies: A Venus Express test case",
+      "authors": "Tatiana Bocanegra-Bahamón",
+      "journal": "Research Repository (Delft University of Technology)",
+      "publisher": "Delft University of Technology",
+      "year": 2019,
+      "cited": 3,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Planetary Science and Exploration; Ionosphere and magnetosphere dynamics; Astro and Planetary Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Delft University of Technology"
+      ],
+      "countries": [
+        "NL"
+      ],
+      "publicationDate": "2019-02-28",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1007/s00269-018-01017-7",
+      "title": "Interactions between bare and protonated Mg vacancies and dislocation cores in MgO",
+      "authors": "Richard Skelton; Andrew M. Walker",
+      "journal": "Physics and Chemistry of Minerals",
+      "publisher": "Springer Science+Business Media",
+      "year": 2019,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Fusion materials and technologies; Microstructure and mechanical properties",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University",
+        "University of Leeds"
+      ],
+      "countries": [
+        "AU",
+        "GB"
+      ],
+      "publicationDate": "2019-01-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.tecto.2018.11.009",
+      "title": "Long-term reactivation and morphotectonic history of the Zambezi Belt, northern Zimbabwe, revealed by multi-method thermochronometry",
+      "authors": "Vhairi Mackintosh; Barry P. Kohn; Andrew Gleadow; Kerry Gallagher",
+      "journal": "Tectonophysics",
+      "publisher": "Elsevier BV",
+      "year": 2018,
+      "cited": 30,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "The University of Melbourne",
+        "Géosciences Rennes",
+        "Université Rennes 1",
+        "Université de Rennes"
+      ],
+      "countries": [
+        "AU",
+        "FR"
+      ],
+      "publicationDate": "2018-11-22",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2018n194",
+      "title": "Preview Number 194",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2018,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2018-06-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1017/pasa.2026.10283",
+      "title": "Towards genuine coexistence: Per-satellite emission and radiation limits to protect radio astronomy and geodetic VLBI at 1–14 GHz from satellite constellations",
+      "authors": "B. Indermuehle; Lucia McCallum; E. van der Wateren; Hayo Hase; B. Winkel; Liroy Lourenço; Federico Di Vruno; M. Lindqvist; Grégory Hellbourg; Gyula I G Józsa",
+      "journal": "Publications of the Astronomical Society of Australia",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Radio Astronomy Observations and Technology; GNSS positioning and interference; Satellite Communication Systems",
+      "sources": [
+        "OpenAlex",
+        "Semantic Scholar"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 10,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "University of Tasmania",
+        "Netherlands Institute for Radio Astronomy",
+        "Federal Agency for Cartography and Geodesy",
+        "Max Planck Institute for Radio Astronomy",
+        "SKA Telescope, Australia",
+        "SKA Observatory",
+        "Chalmers University of Technology",
+        "California Institute of Technology",
+        "Rhodes University"
+      ],
+      "countries": [
+        "AU",
+        "NL",
+        "DE",
+        "GB",
+        "SE",
+        "US",
+        "ZA"
+      ],
+      "publicationDate": "2026-12-11",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1017/s0016756826101241",
+      "title": "A GPlates tectonic reconstruction of the western North American margin since the Devonian",
+      "authors": "Andres Felipe Rodriguez Corcho; Sabin Zahirovic; Dene Tarkyth; Michele Anthony; Maria Seton; R. Dietmar Müller; B. M. Eglington; Basil Tikoff; Nicholas Atwood",
+      "journal": "Geological Magazine",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 9,
+      "institutions": [
+        "The University of Sydney",
+        "BHP (Australia)",
+        "University of Saskatchewan",
+        "University of Wisconsin–Madison"
+      ],
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "publicationDate": "2026-12-10",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/angeo-44-1501-2026",
+      "title": "Mapping JUICE's journey: PRIDE observations from the Lunar–Earth Gravity Assist",
+      "authors": "Guifré Molera Calvés; O. R. White; Jasper Edwards; Dominic Dirkx; Giuseppe Cimò; Tatiana Bocanegra-Bahamón; Marie S. Fayolle; Judit O. Fogasy; S. Frey; Luigi Gisolfi; Leonid I Gurvits; Valery J. Lainey; Vidhya Pallichadath; Krisztina Perger; Sergei V. Pogrebenko; Jonathan Quick; N. M. M. Said; Alfonso Sanchez Rodriguez",
+      "journal": "Annales Geophysicae",
+      "publisher": "Copernicus Publications",
+      "year": 2026,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Ionosphere and magnetosphere dynamics; GNSS positioning and interference; Spacecraft Dynamics and Control",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 18,
+      "institutions": [
+        "University of Tasmania",
+        "Delft University of Technology",
+        "Joint Institute for VLBI ERIC",
+        "Jet Propulsion Laboratory",
+        "European Space Research and Technology Centre",
+        "Konkoly Observatory",
+        "HUN-REN Research Centre for Astronomy and Earth Sciences",
+        "Observatoire de Paris",
+        "Hartebeesthoek Radio Astronomy Observatory"
+      ],
+      "countries": [
+        "AU",
+        "NL",
+        "US",
+        "HU",
+        "FR",
+        "ZA"
+      ],
+      "publicationDate": "2026-12-09",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2026.108284",
+      "title": "Metals exploration in sedimentary basins of Western Australia: insights from detrital rutile trace element geochemistry",
+      "authors": "J.K. Porter; Neal Jesse McNaughton; Noreen Joyce Evans; Bradley J. McDonald",
+      "journal": "Journal of Geochemical Exploration",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Geochemistry and Elemental Analysis; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Geological Survey of Western Australia",
+        "Curtin University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-11-12",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.13140/rg.2.2.19517.42728",
+      "title": "Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures",
+      "authors": "Bas Peters; Eldad Haber; Moshe Eliasof; George Turkiyyah; David Elliot Keyes",
+      "journal": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+      "publisher": "King Abdullah University of Science and Technology",
+      "year": 2026,
+      "cited": 0,
+      "type": "preprint",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Geological Modeling and Analysis; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-10-27",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/egusphere-2026-1936-rc1",
+      "title": "Comment on egusphere-2026-1936",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-08-19",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.earscirev.2026.105624",
+      "title": "Crustal growth and reworking of the Southern West African craton: Implications for regional tectonics",
+      "authors": "Nicolas Thébaud; Quentin Masurel; Luis A. Parra‐Avila; Aurélien Eglinger; Julien Perret; Augustin Yao Koffi; Ousmane Wane; Helen McFarlane; Graham Begg; Guillaume Duclaux; Mark Jessell; Olivier Vanderhaeghe; Lenka Baratoux; Mahamadou Diallo; Alain Nicaise Kouamelan; Tony I.S. Kemp; Noreen Joyce Evans; Armin Zeh",
+      "journal": "Earth-Science Reviews",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope",
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 18,
+      "institutions": [
+        "The University of Western Australia",
+        "GeoRessources",
+        "Université Félix Houphouët-Boigny",
+        "Université des Sciences, des Techniques et des Technologies de Bamako",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "LithoAtlas Geoscience (Australia)",
+        "Université Côte d'Azur",
+        "Géoazur",
+        "Centre National de la Recherche Scientifique",
+        "Université Toulouse III - Paul Sabatier",
+        "Université Fédérale de Toulouse Midi-Pyrénées",
+        "Géosciences Environnement Toulouse",
+        "Institut de Recherche pour le Développement",
+        "Université de Toulouse",
+        "Ecole Nationale d’Ingénieurs – Abderhamane Baba Touré",
+        "Curtin University",
+        "Karlsruhe Institute of Technology"
+      ],
+      "countries": [
+        "AU",
+        "FR",
+        "CI",
+        "ML",
+        "DE"
+      ],
+      "publicationDate": "2026-07-13",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5281/zenodo.21059335",
+      "title": "Magnetotelluric data and resistivity models from deep Earth investigations in East Antarctica",
+      "authors": "María Constanza Manassero; Kate Selway; Anya M. Reading; Niam Askey-Doran; Tobias Stål",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geomagnetism and Paleomagnetism Studies; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "University of Tasmania",
+        "Australian Centre for Excellence in Antarctic Science",
+        "University of South Australia",
+        "University of Oslo",
+        "Macquarie University"
+      ],
+      "countries": [
+        "AU",
+        "NO"
+      ],
+      "publicationDate": "2026-06-30",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.59350/2390e-w7d86",
+      "title": "Physical Units in Computational Geodynamics",
+      "authors": "Louis N. Moresi; Ben Knight",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Computational Physics and Python Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-04-08",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.25504/fairsharing.df2016",
+      "title": "FAIRsharing record for: AuScope Discovery Portal",
+      "authors": "FAIRsharing Team",
+      "journal": "FAIRsharing.org",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Environmental Monitoring and Data Management; Scientific Computing and Data Management",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-03-09",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1093/gji/ggag002",
+      "title": "Transport-map proposals for efficient Markov Chain Monte Carlo",
+      "authors": "Fabrizio Magrini; Malcolm Sambridge",
+      "journal": "Geophysical Journal International",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Markov Chains and Monte Carlo Methods; Gaussian Processes and Bayesian Inference; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-05",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.26186/150806",
+      "title": "The Australian Lithospheric Architecture Magnetotelluric Project (AusLAMP) time series data from Victoria",
+      "authors": "Commonwealth of Australia (Geoscience Australia); J. Duan",
+      "journal": "Geoscience Australia",
+      "publisher": "Geoscience Australia",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Geoscience Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.26186/151047",
+      "title": "South Australia Gravity Survey",
+      "authors": "Commonwealth of Australia (Geoscience Australia); Neda Darbeheshti",
+      "journal": "Geoscience Australia",
+      "publisher": "Geoscience Australia",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geophysics and Gravity Measurements; Geophysical Methods and Applications; Geophysical and Geoelectrical Methods",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Geoscience Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.25504/fairsharing.01c97b",
+      "title": "FAIRsharing record for: AuScope Data Repository",
+      "authors": "FAIRsharing Team",
+      "journal": "FAIRsharing.org",
+      "publisher": "",
+      "year": 2025,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Data Analysis and Archiving; Environmental Monitoring and Data Management",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2025-12-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.25911/n6k8-f540",
+      "title": "A Strategic Community Roadmap for an Australian FAIR Vocabulary Ecosystem",
+      "authors": "Megan Wong; Natalia Atkins; Douglas Boyle; Kheeran Dharmawardena; Donald Hobern; Steve McEachern; Lesley A. I. Wyborn",
+      "journal": "ANU Open Research (Australian National University)",
+      "publisher": "Australian National University",
+      "year": 2025,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Semantic Web and Ontologies; Library Science and Information Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 7,
+      "institutions": [
+        "Australian Research Data Commons"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2025-09-05",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1007/978-3-031-91167-5",
+      "title": "Together Again for Geodesy",
+      "authors": "Jeffrey T. Freymueller (Series Editor); Laura Sánchez",
+      "journal": "International Association of Geodesy symposia",
+      "publisher": "Springer Nature",
+      "year": 2025,
+      "cited": 1,
+      "type": "book",
+      "isOA": "Yes",
+      "subject": "GNSS positioning and interference; Geodetic Measurements and Engineering Structures; Geophysics and Gravity Measurements",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2025-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.52202/083079-0085",
+      "title": "Micro-Doppler Signatures and Object Characterization of Space Debris with Radio Telescopes",
+      "authors": "Guifré Molera Calvés; S. Horiuchi; Edwin G. W. Peters; Ed Kruzins; Nick J. S. Stacy",
+      "journal": "IAA Symposium on Space Debris",
+      "publisher": "",
+      "year": 2025,
+      "cited": 0,
+      "type": "conference paper",
+      "isOA": "Yes",
+      "subject": "Space Satellite Systems and Control; Advanced SAR Imaging Techniques; Space exploration and regulation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "University of Tasmania",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "UNSW Canberra",
+        "UNSW Sydney"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2025-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/gchron-2024-26-ac1",
+      "title": "Reply on RC1",
+      "authors": "Murat Taner Tamer",
+      "journal": "Geochronology",
+      "publisher": "Copernicus Publications",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Institute of Geology, China Earthquake Administration",
+        "State Key Laboratory of Earthquake Dynamics",
+        "The University of Texas at Austin"
+      ],
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "publicationDate": "2024-12-17",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/gchron-2024-26-ac2",
+      "title": "Reply on RC2",
+      "authors": "Murat Taner Tamer",
+      "journal": "Geochronology",
+      "publisher": "Copernicus Publications",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Institute of Geology, China Earthquake Administration",
+        "State Key Laboratory of Earthquake Dynamics",
+        "The University of Texas at Austin"
+      ],
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "publicationDate": "2024-12-17",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.3389/feart.2024.1471172",
+      "title": "Thermal and burial history of the axial Arcabuco-Floresta segment, Eastern Cordillera basin, Colombia: evidence from low-temperature thermochronology and numerical modelling",
+      "authors": "John Jairo Sandoval Espinel; Leidy Carolina Sandoval Espinel; Mauricio A. Bermúdez; Matthias Bernet; Barry P. Kohn; Sergio Amaya; Nicolás Villamizar-Escalante; Carlos A. Zuluaga",
+      "journal": "Frontiers in Earth Science",
+      "publisher": "Frontiers Media",
+      "year": 2024,
+      "cited": 10,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Tectonic Studies in Latin America; Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "Universidad Pedagógica y Tecnológica de Colombia",
+        "University of Padua",
+        "Centre National de la Recherche Scientifique",
+        "Institut des Sciences de la Terre",
+        "Institut de Recherche pour le Développement",
+        "Université Grenoble Alpes",
+        "The University of Melbourne",
+        "Universidad De Santander",
+        "University of Salzburg",
+        "Universidad Nacional de Colombia"
+      ],
+      "countries": [
+        "CO",
+        "IT",
+        "FR",
+        "AU",
+        "AT"
+      ],
+      "publicationDate": "2024-11-25",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2024.2438946",
+      "title": "ASEG branch news",
+      "authors": "Tjaart de Wit; Mark McLean; Emad Hemyari; Babak Hejrani; Harikrishnan Nalinakumar; Tim Dean; Mike Hatch",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2024,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 7,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-11-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2024.2438972",
+      "title": "Geoscience Australia: News",
+      "authors": "Adam H. E. Bailey",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2024,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Geoscience Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2024-11-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5281/zenodo.10494617",
+      "title": "Supplement to \"Submarine volcanism along shallow ridges did not drive Cryogenian cap carbonate formation\": Boundaries between continental and ocean crust",
+      "authors": "Adriana Dutkiewicz; R. Dietmar Müller",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2024,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Sydney"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2024-01-12",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.25919/q4wb-0476",
+      "title": "AuScope Sample Repository Scoping Document",
+      "authors": "CSIRO",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Environmental Monitoring and Data Management; Scientific Computing and Data Management",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-rc1",
+      "title": "Comment on egusphere-2023-2683",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2023,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-12-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-1839-rc1",
+      "title": "Comment on egusphere-2023-1839",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2023,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-11-28",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2287614",
+      "title": "Executive brief",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-11-02",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2286682",
+      "title": "Data trends",
+      "authors": "Tim Keeping",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Big Data Technologies and Applications; Information Society and Technology Trends; Research Data Management Practices",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-11-02",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2263929",
+      "title": "Welcome to new Members",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-09-03",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2263927",
+      "title": "Executive brief",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-09-03",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2237157",
+      "title": "Geoscience Australia: News",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-07-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2023.2198067",
+      "title": "Geoscience Australia: News",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2023,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-03-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1130/g50833.1",
+      "title": "The role of surface processes in basin inversion and breakup unconformity",
+      "authors": "Luke S. Mondy; Patrice Rey; Guillaume Duclaux",
+      "journal": "Geology",
+      "publisher": "Geological Society of America",
+      "year": 2023,
+      "cited": 9,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "The University of Sydney",
+        "Centre National de la Recherche Scientifique",
+        "Université Côte d'Azur",
+        "Observatoire de la Côte d’Azur",
+        "Géoazur",
+        "Institut de Recherche pour le Développement"
+      ],
+      "countries": [
+        "AU",
+        "FR"
+      ],
+      "publicationDate": "2023-01-03",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2022.2151745",
+      "title": "Inaugural Camp for Applied Geophysics Excellence (CAGE)",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2022,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical Methods and Applications; Geophysical and Geoelectrical Methods; Engineering Education and Curriculum Development",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-11-02",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.48550/arxiv.2209.15298",
+      "title": "GENESIS: Co-location of Geodetic Techniques in Space",
+      "authors": "Pacôme Delva; Z. Altamimi; Alejandro Blazquez; M Bloßfeld; Johannes Böhm; Pascal Bonnefond; Jean‐Paul Boy; Sean Bruinsma; Grzegorz Bury; Miltiadis Chatzinikos; Alexandre Couhert; Clément Courde; Rolf Dach; V. Dehant; Simone Dell’Agnello; Gunnar Elgered; Werner Enderle; P. Exertier; Susanne Glaser; Rüdiger Haas; Wen Huang; Urs Hugentobler; Adrian Jäggi; Özgür Karatekin; F. G. Lemoine; C. Le Poncin-Lafitte; Susanne Lunz; Benjamin Männel; Flavien Mercier; Laurent Métivier; Benoît Meyssignac; Jürgen Müller; A. Nothnagel; F. Pérosanz; Roelof Rietbroek; Markus Rothacher; Hakan Sert; Krzysztof Sośnica; Paride Testani; Javier Ventura‐Traveset; Gilles Wautelet; Radosław Zajdel",
+      "journal": "Flanders Marine Institute (Flanders Marine Institute)",
+      "publisher": "Flanders Marine Institute",
+      "year": 2022,
+      "cited": 1,
+      "type": "preprint",
+      "isOA": "Yes",
+      "subject": "GNSS positioning and interference; Geophysics and Gravity Measurements; Geophysics and Sensor Technology",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 42,
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Observatoire de Paris",
+        "Sorbonne Université",
+        "Systèmes de Référence Temps-Espace",
+        "Laboratoire Temps Espace",
+        "Institut de physique du globe de Paris",
+        "Université Paris Cité",
+        "Université Toulouse III - Paul Sabatier",
+        "Centre National d'Études Spatiales",
+        "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
+        "Université de Toulouse",
+        "Technical University of Munich",
+        "TU Wien",
+        "Institut Terre & Environnement de Strasbourg",
+        "Université de Strasbourg",
+        "Géosciences Environnement Toulouse",
+        "Wrocław University of Environmental and Life Sciences",
+        "Université Côte d'Azur",
+        "Observatoire de la Côte d’Azur",
+        "Géoazur",
+        "Institut de Recherche pour le Développement",
+        "University of Bern",
+        "Royal Observatory of Belgium",
+        "Istituto Nazionale di Fisica Nucleare",
+        "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali di Frascati",
+        "Chalmers University of Technology",
+        "European Space Operations Centre",
+        "GFZ Helmholtz Centre for Geosciences",
+        "Goddard Space Flight Center",
+        "Leibniz University Hannover",
+        "International Institute for Geo-Information Science and Earth Observation",
+        "ETH Zurich",
+        "Institute of Geodesy and Photogrammetry",
+        "European Space Agency",
+        "University of Liège"
+      ],
+      "countries": [
+        "FR",
+        "DE",
+        "AT",
+        "PL",
+        "CH",
+        "BE",
+        "IT",
+        "SE",
+        "US",
+        "NL"
+      ],
+      "publicationDate": "2022-09-30",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2022.2127715",
+      "title": "Education matters",
+      "authors": "Marina Pervukhina",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2022,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Global Education Systems and Policies; Education and Cultural Studies; Education, Philosophy, and Society",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-09-03",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2022.2128588",
+      "title": "ASEG branch news",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2022,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-09-03",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-4727071/v1",
+      "title": "Investigating a continental Australian VGOS VLBI intensive for UT1-UTC determination",
+      "authors": "Tiege McCarthy; Lucia McCallum; Matthias Schartner",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "",
+      "isOA": "No",
+      "subject": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "searchTerms": [
+        "AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/essd-2023-464-rc1",
+      "title": "Comment on essd-2023-464",
+      "authors": "",
+      "journal": "Earth system science data",
+      "publisher": "Copernicus Publications",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Geological Modeling and Analysis; Machine Learning in Materials Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-03-22",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14432471.2022.2083805",
+      "title": "Data trends",
+      "authors": "Tim Keeping",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2022,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Big Data Technologies and Applications; Information Society and Technology Trends; Research Data Management Practices",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-05-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/gchron-2021-41-rc1",
+      "title": "Comment on gchron-2021-41",
+      "authors": "",
+      "journal": "Geochronology",
+      "publisher": "Copernicus Publications",
+      "year": 2022,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-01-21",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.70675/640e446az204az4338z9718z0049c96026b4",
+      "title": "Evolution tectono-sédimentaire d’une marge obductée : l’exemple de la Nouvelle-Calédonie et de son domaine offshore (Sud-Ouest Pacifique)",
+      "authors": "A. Bordenave",
+      "journal": "theses.fr (ABES)",
+      "publisher": "",
+      "year": 2019,
+      "cited": 0,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological formations and processes; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Université Bordeaux Montaigne"
+      ],
+      "countries": [
+        "FR"
+      ],
+      "publicationDate": "2019-07-05",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1007/978-3-319-69320-0_42",
+      "title": "Sensor Based Real-Time Resource Model Reconciliation for Improved Mine Production Control—A Conceptual Framework",
+      "authors": "Jörg Benndorf; Mike W.N. Buxton; Masoud Soleymani Shishvan",
+      "journal": "Springer eBooks",
+      "publisher": "Springer Nature",
+      "year": 2018,
+      "cited": 1,
+      "type": "book chapter",
+      "isOA": "Yes",
+      "subject": "Mining Techniques and Economics; Geological Modeling and Analysis; Geomechanics and Mining Engineering",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "TU Bergakademie Freiberg",
+        "Delft University of Technology"
+      ],
+      "countries": [
+        "DE",
+        "NL"
+      ],
+      "publicationDate": "2018-01-19",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/14749009.2015.1107342",
+      "title": "Sensor-based real-time resource model reconciliation for improved mine production control – a conceptual framework",
+      "authors": "Jörg Benndorf; Mike W.N. Buxton",
+      "journal": "Mining Technology Transactions of the Institutions of Mining and Metallurgy",
+      "publisher": "Taylor & Francis",
+      "year": 2016,
+      "cited": 31,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Mining Techniques and Economics; Geological Modeling and Analysis; Geomechanics and Mining Engineering",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Delft University of Technology"
+      ],
+      "countries": [
+        "NL"
+      ],
+      "publicationDate": "2016-01-02",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1071/pvv2011n153",
+      "title": "Preview Number 153",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2011,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geothermal Energy Systems and Applications; Energy Law and Policy; Renewable energy and sustainable power systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Hylogger CSIRO"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2011-08-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/08120099.2026.2697820",
+      "title": "Detrital zircon U–Pb geochronology of the Mallowa Salt in the Canning Basin, Western Australia",
+      "authors": "Jian-Kang Yi; Christopher L. Kirkland; Milo Barham; Martin Danišík; Peter Haines",
+      "journal": "Australian Journal of Earth Sciences",
+      "publisher": "Taylor & Francis",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Paleontology and Stratigraphy of Fossils; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Curtin University",
+        "Geological Survey of Western Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-07-26",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.3390/min15101007",
+      "title": "The Submarine Trachytic Lobe–Hyaloclastite Complex of the Caldera of Taburiente (La Palma, Canary Islands): The Age and Meaning of the Oldest Geological Formation on the Island",
+      "authors": "Ramón Casillas; Julio de la Nuez; Juan Ramón Colmenero; Carlos Fernández; Fred Jourdan; Szabolcs Harangi; Réka Lukács",
+      "journal": "Minerals",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "year": 2025,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 7,
+      "institutions": [
+        "Universidad de La Laguna",
+        "Universidad de Salamanca",
+        "Universidad Complutense de Madrid",
+        "Curtin University",
+        "Eötvös Loránd University",
+        "Institute for Geological and Geochemical Research",
+        "HUN-REN Research Centre for Astronomy and Earth Sciences",
+        "Hungarian Research Network"
+      ],
+      "countries": [
+        "ES",
+        "AU",
+        "HU"
+      ],
+      "publicationDate": "2025-09-23",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.70880/001c.140863",
+      "title": "William Compston FAA FTSE FRS (19 February 1931 – 16 May 2025)",
+      "authors": "Malcolm T. McCulloch; Ian S. Williams",
+      "journal": "Journal of the Royal Society of Western Australia",
+      "publisher": "Royal Society of Western Australia",
+      "year": 2025,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Biographical and Historical Analysis; History of Science and Medicine",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Western Australia",
+        "Oceans Institute",
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2025-06-20",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5194/gchron-2023-15-rc2",
+      "title": "Comment on gchron-2023-15",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2023,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Advanced Materials Characterization Techniques; Astro and Planetary Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-08-08",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.gca.2023.05.011",
+      "title": "Metasomatic alteration of zircon at lower crustal P-T conditions utilizing alkali- and F-bearing fluids: Trace element incorporation, depletion, and resetting the zircon geochronometer",
+      "authors": "Daniel E. Harlov; Robert Anczkiewicz; Daniel J. Dunkley",
+      "journal": "Geochimica et Cosmochimica Acta",
+      "publisher": "Elsevier BV",
+      "year": 2023,
+      "cited": 43,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Mineralogy and Gemology Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "University of Johannesburg",
+        "China University of Geosciences",
+        "GFZ Helmholtz Centre for Geosciences",
+        "Instytut Nauk Geologicznych",
+        "Polish Academy of Sciences",
+        "National Institute of Polar Research",
+        "Institute of Geophysics Polish Academy of Sciences"
+      ],
+      "countries": [
+        "ZA",
+        "CN",
+        "DE",
+        "PL",
+        "JP"
+      ],
+      "publicationDate": "2023-05-19",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.3390/min12111432",
+      "title": "Paleoproterozoic Layered Intrusions of the Monchegorsk Ore District: Geochemistry and U–Pb, Sm–Nd, Re–Os Isotope Analysis",
+      "authors": "Valery F. Smolkin; Artem V. Mokrushin",
+      "journal": "Minerals",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "year": 2022,
+      "cited": 14,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Vernadsky State Geological Museum",
+        "Kola Science Centre"
+      ],
+      "countries": [
+        "RU"
+      ],
+      "publicationDate": "2022-11-11",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.5281/zenodo.5811041",
+      "title": "DOES GATT ARTICLE XX PROVIDE MEMBERS SUFFICIENT SCOPE TO PROTECT IMPORTANT PUBLIC POLICY GOALS?",
+      "authors": "Ахтамова Юлдуз Ахтамовна",
+      "journal": "Journal of law research",
+      "publisher": "",
+      "year": 2021,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "World Trade Organization Law; International Arbitration and Investment Law; International Environmental Law and Policies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Tashkent State University of Law"
+      ],
+      "countries": [
+        "UZ"
+      ],
+      "publicationDate": "2021-12-31",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.11606/d.44.2021.tde-21022022-081052",
+      "title": "Metamorfismo e tectônica da região de Alfenas-Areado-Alterosa, MG: contribuições da termobarometria e datação da Unidade Granito-Migmatito Areado",
+      "authors": "Eduardo Lopes Julião",
+      "journal": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
+      "publisher": "Universidade de São Paulo",
+      "year": 2021,
+      "cited": 0,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Tectonic Studies in Latin America; Geochemistry and Geochronology of Asian Mineral Deposits",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Universidade de São Paulo"
+      ],
+      "countries": [
+        "BR"
+      ],
+      "publicationDate": "2021-12-20",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1130/spe550",
+      "title": "Large Meteorite Impacts and Planetary Evolution VI",
+      "authors": "Aaron J. Cavosie; Christopher L. Kirkland; Steven M. Reddy; Nicholas E. Timms; Cristina Talavera; Maya Pincus",
+      "journal": "Geological Society of America eBooks",
+      "publisher": "Geological Society of America",
+      "year": 2021,
+      "cited": 11,
+      "type": "book",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Planetary Science and Exploration; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "American Museum of Natural History",
+        "Curtin University",
+        "University of Edinburgh"
+      ],
+      "countries": [
+        "US",
+        "AU",
+        "GB"
+      ],
+      "publicationDate": "2021-03-19",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.chemer.2020.125683",
+      "title": "Ages of lunar impact breccias: Limits for timing of the Imbrium impact",
+      "authors": "A. A. Nemchin; Tao Long; Brad L. Jolliff; Yusheng Wan; J. F. Snape; R. A. Zeigler; Marion L. Grange; Dunyi Liu; Martin John Whitehouse; Nicholas E. Timms; Fred Jourdan",
+      "journal": "Geochemistry",
+      "publisher": "Elsevier BV",
+      "year": 2020,
+      "cited": 57,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Planetary Science and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 11,
+      "institutions": [
+        "Curtin University",
+        "Chinese Academy of Geological Sciences",
+        "Shandong Geological Sciences Institute",
+        "Washington University in St. Louis",
+        "Swedish Museum of Natural History",
+        "Johnson Space Center"
+      ],
+      "countries": [
+        "AU",
+        "CN",
+        "US",
+        "SE"
+      ],
+      "publicationDate": "2020-09-24",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.3390/min9120774",
+      "title": "Further Characterization of the BB Zircon via SIMS and MC-ICP-MS for Li, O, and Hf Isotopic Compositions",
+      "authors": "Chao Huang; Hao Wang; Jin‐Hui Yang; Lie‐Wen Xie; Yue‐Heng Yang; Shitou Wu",
+      "journal": "Minerals",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "year": 2019,
+      "cited": 4,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Mineralogy and Gemology Studies; Geochemistry and Elemental Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Institute of Geology and Geophysics",
+        "State Key Laboratory of Lithospheric Evolution",
+        "University of Chinese Academy of Sciences"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2019-12-11",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.31857/s0869-56524893267-271",
+      "title": "Dyke magmatism in the evolution of the transform active continental margin of the Siberian Craton in the Ediacaran",
+      "authors": "A. E. Vernikovskaya; V. A. Vernikovsky; N. Yu. Matushkin; P. I. Kadilnikov; Dmitry V. Metelkin; Zheng‐Xiang Li; Simon A. Wilde; I. V. Romanova; E. A. Bogdanov",
+      "journal": "Доклады Академии наук",
+      "publisher": "Nauka",
+      "year": 2019,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological Studies and Exploration; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 9,
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Novosibirsk State University",
+        "Institute of Petroleum Geology and Geophysics",
+        "Curtin University"
+      ],
+      "countries": [
+        "RU",
+        "AU"
+      ],
+      "publicationDate": "2019-11-29",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.precamres.2019.105366",
+      "title": "Mesoarchaean (2820 Ma) high-pressure mafic granulite at Uauá, São Francisco Craton, Brazil, and its potential significance for the assembly of Archaean supercratons",
+      "authors": "Elson Paiva de Oliveira; Cristina Talavera; Brian Frederick Windley; Lei Zhao; J. Semprich; Neal Jesse McNaughton; Wagner da Silva Amaral; Gabriel Sombini; Margareth Sugano Navarro; Dailto Silva",
+      "journal": "Precambrian Research",
+      "publisher": "Elsevier BV",
+      "year": 2019,
+      "cited": 26,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Astro and Planetary Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 10,
+      "institutions": [
+        "Universidade Estadual de Campinas (UNICAMP)",
+        "Curtin University",
+        "University of Leicester",
+        "Chinese Academy of Geological Sciences",
+        "Universities Space Research Association",
+        "Lunar and Planetary Institute"
+      ],
+      "countries": [
+        "BR",
+        "AU",
+        "GB",
+        "CN",
+        "US"
+      ],
+      "publicationDate": "2019-06-06",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1080/08120099.2019.1587644",
+      "title": "SHRIMP U–Pb phosphate dating shows metamorphism was synchronous with magmatism during the Paleoproterozoic Capricorn Orogeny",
+      "authors": "Agnieszka M. Piechocka; Jian‐Wei Zi; Courtney J. Gregory; Stephen Sheppard; Birger Rasmussen",
+      "journal": "Australian Journal of Earth Sciences",
+      "publisher": "Taylor & Francis",
+      "year": 2019,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "Curtin University",
+        "China University of Geosciences",
+        "State Key Laboratory of Geological Processes and Mineral Resources",
+        "The University of Western Australia"
+      ],
+      "countries": [
+        "AU",
+        "CN"
+      ],
+      "publicationDate": "2019-04-04",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.precamres.2017.07.036",
+      "title": "The geochronological evolution of the Paleoproterozoic Baoulé-Mossi domain of the Southern West African Craton",
+      "authors": "Luis A. Parra‐Avila; Anthony I.S. Kemp; Marco L. Fiorentini; Elena A. Belousova; Lenka Baratoux; Sylvain Block; Mark Jessell; Olivier Bruguier; Graham Begg; John Miller; James A. Davis; T. Campbell McCuaig",
+      "journal": "Precambrian Research",
+      "publisher": "Elsevier BV",
+      "year": 2017,
+      "cited": 94,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Geochronology of Asian Mineral Deposits; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 12,
+      "institutions": [
+        "The University of Western Australia",
+        "ARC Centre of Excellence for Core to Crust Fluid Systems",
+        "Macquarie University",
+        "Observatoire Midi-Pyrénées",
+        "Géosciences Environnement Toulouse",
+        "Cheikh Anta Diop University",
+        "Université de Montpellier",
+        "Géosciences Montpellier",
+        "BHP (Australia)"
+      ],
+      "countries": [
+        "AU",
+        "FR",
+        "SN"
+      ],
+      "publicationDate": "2017-07-29",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1038/s41598-018-25494-6",
+      "title": "Evidence of Enriched, Hadean Mantle Reservoir from 4.2-4.0 Ga zircon xenocrysts from Paleoarchean TTGs of the Singhbhum Craton, Eastern India.",
+      "authors": "Trisrota Chaudhuri; Yusheng Wan; Rajat Mazumder; Mingzhu Ma; Dunyi Liu",
+      "journal": "",
+      "publisher": "",
+      "year": 2018,
+      "cited": 7,
+      "type": "",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "Europe PMC"
+      ],
+      "searchTerms": [
+        "SHRIMP II Curtin"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.19276/plinius.2022.01.002",
+      "title": "The Cenozoic magmatic activity in Sardinia: chronology and geodynamic significance",
+      "authors": "Bruna Cariddi",
+      "journal": "Plinius",
+      "publisher": "Societa' Italiana di Mineralogia e Petrologia",
+      "year": 2022,
+      "cited": 0,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "University of Naples Federico II"
+      ],
+      "countries": [
+        "IT"
+      ],
+      "publicationDate": "2022-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1016/j.tecto.2019.06.004",
+      "title": "The thermo-tectonic evolution of the southern Congo Craton margin as determined from apatite and muscovite thermochronology",
+      "authors": "Brandon L. Alessio; Stijn Glorie; Alan Stephen Collins; Fred Jourdan; Gilby Jepson; Angus Nixon; Pete R. Siegfried; Chris Clark",
+      "journal": "Tectonophysics",
+      "publisher": "Elsevier BV",
+      "year": 2019,
+      "cited": 9,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "The University of Adelaide",
+        "Curtin University",
+        "University of Arizona"
+      ],
+      "countries": [
+        "AU",
+        "US"
+      ],
+      "publicationDate": "2019-07-06",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1111/maps.13244",
+      "title": "Pantasma: Evidence for a Pleistocene circa 14 km diameter impact crater in Nicaragua",
+      "authors": "P. Rochette; Ruken Alac; Pierre Beck; Gilles Brocard; Aaron J. Cavosie; Vinciane Debaille; Bertrand Devouard; Fred Jourdan; Bérengère Mougel; Fabien Moustard; Frédéric Moynier; Sébastien Nomade; G. R. Osinski; Bruno Reynard; J. Cornec",
+      "journal": "Meteoritics and Planetary Science",
+      "publisher": "Wiley",
+      "year": 2019,
+      "cited": 25,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Astro and Planetary Science; Geological and Geochemical Analysis; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 15,
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Collège de France",
+        "Aix-Marseille Université",
+        "Centre de Recherche et d’Enseignement de Géosciences de l’Environnement",
+        "Institut de Recherche pour le Développement",
+        "The University of Sydney",
+        "Institut de Planétologie et d'Astrophysique de Grenoble",
+        "Université Grenoble Alpes",
+        "Curtin University",
+        "Université Libre de Bruxelles",
+        "Institut de physique du globe de Paris",
+        "Sorbonne Paris Cité",
+        "Universidad Nacional Autónoma de México",
+        "Université de Versailles Saint-Quentin-en-Yvelines",
+        "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+        "Université Paris-Saclay",
+        "Laboratoire des Sciences du Climat et de l'Environnement",
+        "Western University",
+        "Lyon 1 Université",
+        "École Normale Supérieure de Lyon",
+        "Université de Lyon",
+        "Laboratoire de Géologie de Lyon : Terre, Planètes et Environnement"
+      ],
+      "countries": [
+        "FR",
+        "AU",
+        "BE",
+        "MX",
+        "CA"
+      ],
+      "publicationDate": "2019-02-11",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.19276/plinius.2018.01004",
+      "title": "PETROLOGICAL AND GEOCHRONOLOGICAL STUDY OF MAGMATIC PRODUCTS AND MANTLE XENOLITHS FROM CENOZOIC SOUTHALPINE MAGMATIC PROVINCE (NORTH-EAST ITALY)",
+      "authors": "Valentina Brombin",
+      "journal": "Plinius",
+      "publisher": "Societa' Italiana di Mineralogia e Petrologia",
+      "year": 2018,
+      "cited": 0,
+      "type": "article",
+      "isOA": "No",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies Worldwide; Astro and Planetary Science",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2018-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.4225/23/5a03a0730e8b3",
+      "title": "The cooling and exhumation of the Albany-Fraser Orogen, Western Australia, contrained by 40Ar/39Ar, Rb/Sr and U/Pb thermochronology",
+      "authors": "Elisabeth Scibiorski",
+      "journal": "UWA Profiles and Research Repository (University of Western Australia)",
+      "publisher": "The University of Western Australia",
+      "year": 2017,
+      "cited": 2,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological Studies and Exploration; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "The University of Western Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2017-01-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1073/pnas.1517735112",
+      "title": "Reply to Sun et al.: Confirming the evidence for Late Oligocene−Early Miocene birth of the Taklimakan Desert",
+      "authors": "Hongbo Zheng; Xiaochun Wei; Ryuji Tada; Peter D. Clift; Bin Wang; Fred Jourdan; Ping Wang; Mengying He",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "year": 2015,
+      "cited": 17,
+      "type": "letter",
+      "isOA": "Yes",
+      "subject": "Geology and Paleoclimatology Research; Geological and Geochemical Analysis; Aeolian processes and effects",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "Nanjing Normal University",
+        "Chinese Academy of Sciences",
+        "Center for Excellence in Tibetan Plateau Earth Sciences",
+        "Nanjing University",
+        "The University of Tokyo",
+        "Louisiana State University",
+        "Shaanxi Normal University",
+        "Curtin University"
+      ],
+      "countries": [
+        "CN",
+        "JP",
+        "US",
+        "AU"
+      ],
+      "publicationDate": "2015-10-01",
+      "dateAdded": "2026-12-14"
+    },
+    {
+      "doi": "10.1073/pnas.1424487112",
+      "title": "Late Oligocene–early Miocene birth of the Taklimakan Desert",
+      "authors": "Hongbo Zheng; Xiaochun Wei; Ryuji Tada; Peter D. Clift; Bin Wang; Fred Jourdan; Ping Wang; Mengying He",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "year": 2015,
+      "cited": 233,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geology and Paleoclimatology Research; Aeolian processes and effects; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Western Australia Argon Isotope Facility"
+      ],
+      "authorCount": 8,
+      "institutions": [
+        "Nanjing Normal University",
+        "Chinese Academy of Sciences",
+        "Center for Excellence in Tibetan Plateau Earth Sciences",
+        "Nanjing University",
+        "The University of Tokyo",
+        "Louisiana State University",
+        "Shaanxi Normal University",
+        "Curtin University"
+      ],
+      "countries": [
+        "CN",
+        "JP",
+        "US",
+        "AU"
+      ],
+      "publicationDate": "2015-06-08",
+      "dateAdded": "2026-12-14"
     }
   ]
 }
