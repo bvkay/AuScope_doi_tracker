@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<!--
+    AuScope F-UJI release comparison
+    Reads docs/fair-compare.json, written by writeCompareFeed() in
+    src/fair-assess.js: the same dataset DOIs scored by the published
+    F-UJI series (a) and the trial series (b), check by check. Only DOIs
+    scored by both are in the feed, so every figure here is like for like.
+
+    Until the first trial run the feed does not exist and the page says
+    so through the source ledger, the same way fair-trends.html reports a
+    missing history feed. Not linked from the site navigation.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AuScope F-UJI Release Comparison</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="tracker-shared.css">
+    <style>
+        .stats .stat { position: relative; }
+        .stats .stat [data-tip] { position: static; }
+        .stats .stat [data-tip]::after { left: 10px; right: 10px; width: auto; max-width: none; }
+
+        .plat-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        .plat-table th { white-space: nowrap; text-align: left; padding: 7px 10px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-soft); border-bottom: 1px solid var(--border); vertical-align: bottom; }
+        .plat-table td { padding: 7px 10px; border-bottom: 1px solid var(--bg-muted); font-variant-numeric: tabular-nums; vertical-align: top; }
+        .plat-table th.num, .plat-table td.num { text-align: right; }
+        .plat-table a { color: var(--accent); text-decoration: none; }
+        .plat-table a:hover { text-decoration: underline; }
+        .chg.up { color: var(--good); }
+        .chg.down { color: var(--bad); }
+        .cohort { color: var(--text-muted); font-size: 11px; white-space: nowrap; }
+
+        /* Check by check: a row where no record moved is quiet. */
+        .check-table td.metric-id { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+        .check-table td.metric-name { min-width: 220px; max-width: 420px; font-size: 12.5px; color: var(--text-soft); line-height: 1.45; }
+        .check-table tr.quiet td { color: var(--text-muted); }
+        .check-table tr.quiet td.metric-name { color: var(--text-muted); }
+
+        .doi-cell { font-family: var(--mono); font-size: 12px; word-break: break-all; min-width: 180px; }
+        .moved { font-family: var(--mono); font-size: 11.5px; line-height: 1.6; min-width: 160px; }
+        .moved span { white-space: nowrap; margin-right: 8px; }
+
+        .run-meta { font-size: 12px; color: var(--text-muted); margin: 0 0 12px; line-height: 1.55; }
+        .run-meta strong { color: var(--text); font-weight: 600; }
+        .section { margin-top: 28px; }
+        .section h2 { margin-bottom: 8px; }
+        .section .section-note { margin-bottom: 10px; font-size: 12.5px; color: var(--text-soft); line-height: 1.55; }
+        .section .controls { margin-top: 10px; }
+        .section .controls[hidden] { display: none; }
+
+        .fold-body { padding: 2px 14px 14px; }
+        .how-body { font-size: 13px; color: var(--text-soft); line-height: 1.7; }
+        .how-body strong { color: var(--text); }
+        .how-body code { font-family: var(--mono); font-size: 11.5px; background: var(--bg-muted); padding: 1px 4px; border-radius: 3px; }
+        .foot { margin-top: 30px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 11.5px; color: var(--text-muted); }
+        .foot a { color: var(--accent); text-decoration: none; }
+    </style>
+</head>
+<body data-site-tab="fair">
+    <div class="wrap">
+
+        <div class="topbar">
+            <div class="brand">
+                <h1><img src="assets/auscope-logo.png" class="auscope-logo" alt="AuScope" data-fallback="auscope"><span class="accent">F-UJI</span> Release Comparison</h1>
+                <p>The same dataset DOIs scored by two F-UJI releases &mdash; how far the release alone moves the score, and on which checks.</p>
+            </div>
+            <div class="links">
+                <a href="fair-trends.html">FAIR trends</a>
+                <a href="https://github.com/pangaea-data-publisher/fuji" target="_blank" rel="noopener">F-UJI &#8599;</a>
+            </div>
+        </div>
+
+        <div id="source-banner"></div>
+
+        <div class="run-meta" id="run-meta"></div>
+
+        <div class="stats" id="tiles"></div>
+
+        <div class="section">
+            <h2>Check by check</h2>
+            <div class="section-note">Mean points earned on each check under each release, and how many records gained or lost points on it. Checks where no record moved are greyed.</div>
+            <div id="check-progress"></div>
+            <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Points earned per check under each F-UJI release"><table class="plat-table check-table" id="check-table"></table></div>
+        </div>
+
+        <div class="section">
+            <h2>By collection</h2>
+            <div class="section-note">Alphabetical. Movement only.</div>
+            <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Score movement by collection"><table class="plat-table" id="coll-table"></table></div>
+        </div>
+
+        <div class="section">
+            <h2>Records that changed</h2>
+            <div class="section-note" id="changed-note">Largest change first.</div>
+            <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Records whose score differs between the two releases"><table class="plat-table" id="changed-table"></table></div>
+            <div class="controls" id="changed-more" hidden><button type="button" class="btn" id="changed-more-btn"></button></div>
+        </div>
+
+        <div class="section">
+            <h2>Method and definitions</h2>
+            <details class="fleet-panel">
+                <summary>How this is measured</summary>
+                <div class="fold-body how-body" id="how-body"></div>
+            </details>
+            <details class="fleet-panel">
+                <summary>Every term on this page</summary>
+                <div class="fold-body" id="glossary-list"></div>
+            </details>
+        </div>
+
+        <div class="foot">
+            Part of the <a href="index.html">AuScope Research Impact</a> tracker &middot;
+            Assessed with a self-hosted <a href="https://github.com/pangaea-data-publisher/fuji" target="_blank" rel="noopener">F-UJI</a> server &middot;
+            Feed: <a href="fair-compare.json">fair-compare.json</a>
+        </div>
+    </div>
+
+    <script src="tracker-chassis.js"></script>
+    <script>
+    (function() {
+        'use strict';
+
+        var sources = createSourceLedger({ bannerEl: 'source-banner' });
+        sources.declare('compare', 'F-UJI release comparison feed', { critical: true });
+
+        var NOT_RUN = 'no comparison has been run yet: fair-compare.json is written by the first trial F-UJI 4 run';
+        var SHOW_FIRST = 50;
+
+        var progress = null;
+        var current = null;     // computed summary, or null while missing
+        var showAll = false;
+
+        load();
+
+        function load() {
+            sources.start('compare');
+            progress = createProgress('check-progress', {
+                label: 'Reading the F-UJI release comparison feed',
+                note: 'fair-compare.json — the same records under both releases'
+            });
+            current = null;
+            paintTiles();
+            paintHow(null);
+
+            trackerFetch('fair-compare.json', {
+                label: 'F-UJI release comparison feed',
+                timeout: 15000,
+                retries: 1
+            }).then(function(res) {
+                if (!res.ok) return failed(res.status === 404 ? NOT_RUN : res.reason);
+                var f = res.data || {};
+                var recs = f.records && typeof f.records === 'object' ? f.records : {};
+                if (!Array.isArray(f.metrics) || !f.metrics.length) return failed('the feed loaded but lists no checks');
+                if (!Object.keys(recs).length) return failed('the feed loaded but holds no record scored by both releases');
+                current = summarise(f);
+                sources.ok('compare', current.n + ' record' + (current.n === 1 ? '' : 's'));
+                progress.done('');
+                render();
+            });
+        }
+
+        // Same pattern as fair-trends.html: banner, reason where the
+        // spinner was, every figure a dash, no table left looking empty.
+        function failed(reason) {
+            sources.fail('compare', reason);
+            progress.fail(reason, load);
+            current = null;
+            paintTiles();
+            paintHow(null);
+            var plain = reason === NOT_RUN
+                ? 'No comparison has been run yet. The first trial F-UJI 4 run writes the feed this page reads.'
+                : 'The comparison feed did not load: ' + reason + '.';
+            document.getElementById('run-meta').innerHTML = '<strong>' + escapeHtml(plain) + '</strong>';
+            var empty = '<tr><td class="empty-state">Nothing to compare &mdash; missing measurements, not zeros.</td></tr>';
+            document.getElementById('check-table').innerHTML = empty;
+            document.getElementById('coll-table').innerHTML = empty;
+            document.getElementById('changed-table').innerHTML = empty;
+            document.getElementById('changed-note').textContent = '';
+            document.getElementById('changed-more').hidden = true;
+        }
+
+        // ------------------------------------------------------------
+        // Arithmetic, done once. Scores are the feed's percentages; a
+        // change is b minus a, rounded to 0.1 point before it counts.
+        // ------------------------------------------------------------
+        function summarise(f) {
+            var metrics = f.metrics;
+            var points = Array.isArray(f.points) ? f.points : [];
+            var checks = metrics.map(function(id, i) {
+                return { id: String(id), pts: points[i], n: 0, sumA: 0, sumB: 0, up: 0, down: 0 };
+            });
+            var coll = {};
+            var rows = [];
+            var n = 0, sumD = 0, up = 0, down = 0, unscored = 0;
+
+            Object.keys(f.records).forEach(function(doi) {
+                var r = f.records[doi] || {};
+                var a = r.a || {}, b = r.b || {};
+                var p = r.p ? String(r.p) : '';
+                if (!finite(a.s) || !finite(b.s)) { unscored++; return; }
+                var d = round1(Number(b.s) - Number(a.s));
+                n++; sumD += d;
+                if (d > 0) up++; else if (d < 0) down++;
+
+                var c = coll[p] || (coll[p] = { n: 0, changed: 0, up: 0, down: 0, sumD: 0 });
+                c.n++; c.sumD += d;
+                if (d !== 0) { c.changed++; if (d > 0) c.up++; else c.down++; }
+
+                var ea = Array.isArray(a.e) ? a.e : [], eb = Array.isArray(b.e) ? b.e : [];
+                var moved = [];
+                checks.forEach(function(ch, i) {
+                    if (!finite(ea[i]) || !finite(eb[i])) return;
+                    var x = Number(ea[i]), y = Number(eb[i]);
+                    ch.n++; ch.sumA += x; ch.sumB += y;
+                    if (y > x) ch.up++; else if (y < x) ch.down++;
+                    if (y !== x) moved.push({ id: ch.id, d: y - x });
+                });
+                if (d !== 0) rows.push({ doi: doi, p: p, a: Number(a.s), b: Number(b.s), d: d, moved: moved });
+            });
+
+            rows.sort(function(x, y) {
+                return Math.abs(y.d) - Math.abs(x.d) || (x.doi < y.doi ? -1 : x.doi > y.doi ? 1 : 0);
+            });
+            return {
+                feed: f, n: n, up: up, down: down, unscored: unscored,
+                mean: n ? sumD / n : null,
+                checks: checks, coll: coll, rows: rows
+            };
+        }
+
+        function release(side) {
+            if (!side) return '—';
+            var v = side.reported_version || String(side.fuji_version || '').replace(/\s*\(.*\)\s*$/, '');
+            return v ? 'F-UJI ' + v : (side.series || '?');
+        }
+
+        // ------------------------------------------------------------
+        // Tiles. Through renderStat, so a missing feed is a dash with
+        // its reason and a real zero is vouched for by the ledger.
+        // ------------------------------------------------------------
+        function paintTiles() {
+            var c = current;
+            var f = c ? c.feed : null;
+            var asOf = f ? (f.b && f.b.last_updated) || f.generated : null;
+            var la = f ? release(f.a) : '', lb = f ? release(f.b) : '';
+            var why = sources.broken('compare') ? sources.reasonFor('compare') : 'the comparison feed has not loaded';
+            var specs = [
+                {
+                    value: c ? c.n : null,
+                    label: 'Records compared',
+                    grade: 'measured', asOf: asOf,
+                    term: 'fuji',
+                    source: sources, sourceKey: 'compare',
+                    missingReason: why,
+                    caveat: c ? 'Dataset DOIs with a score from both ' + la + ' and ' + lb + '.' : '',
+                    cite: true
+                },
+                {
+                    value: c ? c.up + c.down : null,
+                    label: 'Score changed',
+                    grade: 'measured', asOf: asOf,
+                    source: sources, sourceKey: 'compare',
+                    missingReason: why,
+                    note: c ? c.up + ' up · ' + c.down + ' down' : '',
+                    caveat: c ? 'Records whose ' + lb + ' score differs from their ' + la + ' score: '
+                        + c.up + ' up, ' + c.down + ' down, out of ' + c.n + '.' : '',
+                    cite: true
+                },
+                {
+                    value: c ? c.mean : null,
+                    label: 'Mean change',
+                    grade: 'measured', asOf: asOf,
+                    term: 'fuji-score',
+                    format: function(v) { return delta(v); },
+                    source: sources, sourceKey: 'compare',
+                    missingReason: why,
+                    note: c ? lb + ' minus ' + la + ', same records' : '',
+                    caveat: c ? 'Mean of ' + lb + ' score minus ' + la + ' score in percentage points over the same '
+                        + c.n + ' records. Includes any metadata change between the two run dates.' : '',
+                    cite: true
+                }
+            ];
+            document.getElementById('tiles').innerHTML = specs.map(function(s) { return renderStat(s); }).join('');
+        }
+
+        sources.onChange(function() {
+            if (document.getElementById('tiles').innerHTML) paintTiles();
+        });
+
+        function paintMeta() {
+            var f = current.feed;
+            var parts = [
+                '<strong>' + escapeHtml(release(f.a)) + '</strong> (published, ' + escapeHtml(stamp(f.a && f.a.last_updated)) + ')'
+                    + ' vs <strong>' + escapeHtml(release(f.b)) + '</strong> (trial, ' + escapeHtml(stamp(f.b && f.b.last_updated)) + ')',
+                '<strong>' + current.n + '</strong> record' + (current.n === 1 ? '' : 's') + ' scored by both'
+            ];
+            var oa = Number(f.only_a) || 0, ob = Number(f.only_b) || 0;
+            if (oa) parts.push(oa + ' by ' + escapeHtml(release(f.a)) + ' only');
+            if (ob) parts.push(ob + ' by ' + escapeHtml(release(f.b)) + ' only');
+            var stale = (Number(f.stale_a) || 0) + (Number(f.stale_b) || 0);
+            if (stale) parts.push(stale + ' left out because their latest assessment failed');
+            if (f.mismatch && f.mismatch.length) {
+                parts.push('<strong>' + f.mismatch.length + ' check' + (f.mismatch.length === 1 ? ' is' : 's are')
+                    + ' worth different points in the two versions (' + escapeHtml(f.mismatch.join(', ')) + '): totals are not like for like</strong>');
+            }
+            var ma = f.a && f.a.metric_version, mb = f.b && f.b.metric_version;
+            if (ma && mb && String(ma) !== String(mb)) {
+                parts.push('<strong>metric sets differ (v' + escapeHtml(String(ma)) + ' and v' + escapeHtml(String(mb)) + '): these scores are not comparable</strong>');
+            } else if (ma || mb) {
+                parts.push('metric set v' + escapeHtml(String(ma || mb)) + glossaryIcon('metric-version'));
+            }
+            document.getElementById('run-meta').innerHTML = parts.join(' &middot; ');
+        }
+
+        function render() {
+            var c = current, f = c.feed;
+            var la = escapeHtml(release(f.a)), lb = escapeHtml(release(f.b));
+            paintTiles();
+            paintMeta();
+            paintHow(f);
+
+            // ----- check by check, feed order -----
+            var names = f.metric_names || {};
+            var head = '<tr><th>Check</th><th>What it checks</th><th class="num">Points</th>'
+                + '<th class="num">Mean ' + la + '</th><th class="num">Mean ' + lb + '</th>'
+                + '<th class="num">Gained</th><th class="num">Lost</th></tr>';
+            document.getElementById('check-table').innerHTML = head + c.checks.map(function(ch) {
+                var name = Object.prototype.hasOwnProperty.call(names, ch.id) ? names[ch.id] : '';
+                var noData = 'no record carries points for this check under both releases';
+                var partial = ch.n && ch.n < c.n
+                    ? ' <span class="cohort">(' + ch.n + ' of ' + c.n + ')</span>' : '';
+                var quiet = !ch.up && !ch.down;
+                return '<tr' + (quiet ? ' class="quiet"' : '') + '>'
+                    + '<td class="metric-id">' + glossaryTerm(ch.id, ch.id.replace(/^FsF-/, '')) + '</td>'
+                    + '<td class="metric-name">' + (name ? escapeHtml(name) : figureUnavailableHtml('the feed gives no name for this check')) + '</td>'
+                    + '<td class="num">' + (finite(ch.pts) ? escapeHtml(String(ch.pts)) : figureUnavailableHtml('the feed gives no points total for this check')) + '</td>'
+                    + '<td class="num">' + (ch.n ? (ch.sumA / ch.n).toFixed(2) : figureUnavailableHtml(noData)) + '</td>'
+                    + '<td class="num">' + (ch.n ? (ch.sumB / ch.n).toFixed(2) + partial : figureUnavailableHtml(noData)) + '</td>'
+                    + '<td class="num chg' + (ch.up ? ' up' : '') + '">' + (ch.n ? ch.up : figureUnavailableHtml(noData)) + '</td>'
+                    + '<td class="num chg' + (ch.down ? ' down' : '') + '">' + (ch.n ? ch.down : figureUnavailableHtml(noData)) + '</td>'
+                    + '</tr>';
+            }).join('');
+
+            // ----- by collection, alphabetical -----
+            var keys = Object.keys(c.coll).sort(function(x, y) { return x.localeCompare(y, 'en-AU'); });
+            document.getElementById('coll-table').innerHTML =
+                '<tr><th>Collection</th><th class="num">Records compared</th><th class="num">Score changed</th><th class="num">Mean change</th></tr>'
+                + keys.map(function(p) {
+                    var v = c.coll[p];
+                    var m = v.sumD / v.n;
+                    return '<tr><td>' + (p ? escapeHtml(p) : '<span class="cohort">no collection recorded</span>') + '</td>'
+                        + '<td class="num">' + v.n + '</td>'
+                        + '<td class="num">' + v.changed
+                            + (v.changed ? ' <span class="cohort">(' + v.up + ' up, ' + v.down + ' down)</span>' : '') + '</td>'
+                        + '<td class="num chg ' + deltaClass(m) + '">' + delta(m) + '</td></tr>';
+                }).join('');
+
+            paintChanged();
+        }
+
+        function paintChanged() {
+            var c = current, f = c.feed;
+            var rows = c.rows;
+            var shown = showAll ? rows : rows.slice(0, SHOW_FIRST);
+            document.getElementById('changed-note').textContent = rows.length
+                ? rows.length + ' of ' + c.n + ' records, largest change first.'
+                : '';
+            var table = document.getElementById('changed-table');
+            if (!rows.length) {
+                table.innerHTML = '<tr><td class="empty-state">Every compared record has the same score under both releases.</td></tr>';
+            } else {
+                table.innerHTML = '<tr><th>DOI</th><th>Collection</th>'
+                    + '<th class="num">' + escapeHtml(release(f.a)) + '</th><th class="num">' + escapeHtml(release(f.b)) + '</th>'
+                    + '<th class="num">Change</th><th>Checks that moved</th></tr>'
+                    + shown.map(function(r) {
+                        return '<tr>'
+                            + '<td class="doi-cell"><a href="' + escapeAttr(encodeURI('https://doi.org/' + r.doi)) + '" target="_blank" rel="noopener">' + escapeHtml(r.doi) + '</a></td>'
+                            + '<td>' + (r.p ? escapeHtml(r.p) : '<span class="cohort">none recorded</span>') + '</td>'
+                            + '<td class="num">' + pct(r.a) + '</td>'
+                            + '<td class="num">' + pct(r.b) + '</td>'
+                            + '<td class="num chg ' + deltaClass(r.d) + '">' + delta(r.d) + '</td>'
+                            + '<td class="moved">' + (r.moved.length ? r.moved.map(function(m) {
+                                return '<span class="chg ' + (m.d > 0 ? 'up' : 'down') + '">'
+                                    + escapeHtml(m.id.replace(/^FsF-/, '')) + ' ' + (m.d > 0 ? '+' : '−') + escapeHtml(String(Math.abs(m.d))) + '</span>';
+                            }).join(' ') : figureUnavailableHtml('per-check points are missing for this record')) + '</td>'
+                            + '</tr>';
+                    }).join('');
+            }
+            var more = document.getElementById('changed-more');
+            more.hidden = rows.length <= SHOW_FIRST;
+            document.getElementById('changed-more-btn').textContent = showAll
+                ? 'Show the first ' + SHOW_FIRST
+                : 'Show all ' + rows.length;
+        }
+
+        document.getElementById('changed-more-btn').addEventListener('click', function() {
+            showAll = !showAll;
+            if (current) paintChanged();
+        });
+
+        // Each caveat once. The headless sentence reads the trial store's
+        // own flag; until a feed loads it says nothing about it.
+        function paintHow(f) {
+            var la = f ? ' (' + escapeHtml(release(f.a)) + ')' : '';
+            var lb = f ? ' (' + escapeHtml(release(f.b)) + ')' : '';
+            var headless = f && f.b ? (f.b.headless ? 'It was <strong>on</strong> in this trial.' : 'It was <strong>off</strong> in this trial, so this source of difference is absent.') : '';
+            document.getElementById('how-body').innerHTML =
+                '<p><strong>Same checks, same points.</strong> Both series use F-UJI metric set v0.8: 17 checks worth 26 points. A score is points earned as a share of 26. The difference on each record is the trial score minus the published score, in percentage points.</p>'
+                + '<p><strong>Two dates.</strong> The published score' + la + ' and the trial score' + lb + ' come from separate runs on different dates. A metadata change made between them is also in the difference.</p>'
+                + '<p><strong>Headless browser.</strong> F-UJI 3.5.0 cannot render a landing page in a headless browser; 4.x can, which lets it read metadata that a page adds with JavaScript. ' + headless + '</p>'
+                + '<p><strong>Two releases in one step.</strong> The difference includes the scoring fixes of F-UJI 3.5.1 as well as the harvesting changes of 4.0. This page cannot separate them.</p>'
+                + '<p><strong>Records left out.</strong> Only records whose latest assessment succeeded under both releases are compared. A record that failed under either is left out, not counted as zero, and a score kept from an earlier run is not used.</p>';
+        }
+
+        function stamp(v) { var s = formatAsOf(v, { prefix: 'updated ' }); return s || 'date not stamped'; }
+        function finite(v) { return v != null && v !== '' && isFinite(Number(v)); }
+        function round1(d) { return Math.round(d * 10) / 10; }
+        function delta(d) { if (!finite(d)) return '—'; var r = round1(d); return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r).toFixed(1) + ' pts'; }
+        function deltaClass(d) { var r = round1(d); return r > 0 ? 'up' : r < 0 ? 'down' : ''; }
+        function pct(v) { return finite(v) ? Number(v).toFixed(1) + '%' : '—'; }
+
+        document.getElementById('glossary-list').innerHTML = renderGlossaryList([
+            'fuji', 'fuji-score', 'metric-version', 'fair', 'doi', 'as-of'
+        ]);
+    }());
+    </script>
+</body>
+</html>
