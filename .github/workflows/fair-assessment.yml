@@ -1,26 +1,58 @@
 name: FAIR Assessment (F-UJI)
 
 on:
-  # Monthly, first Sunday-ish (metadata changes slowly; monthly re-scoring
-  # avoids publishing run-to-run noise from F-UJI's live harvesting)
   schedule:
+    # Published series: monthly (metadata changes slowly; monthly re-scoring
+    # avoids publishing run-to-run noise from F-UJI's live harvesting).
     - cron: '0 3 1 * *'
+    # Trial series: two days later, as a run of its own, clear of the weekly
+    # 03:00 harvests and the monthly seismic run.
+    - cron: '0 9 3 * *'
 
-  # Manual trigger via GitHub UI
+  # Manual trigger via GitHub UI or `gh workflow run`.
+  #   published  the monthly job, on the default branch only
+  #   trial      the F-UJI trial series; from a branch it pushes to that branch
+  #   probe      score the given identifiers on both F-UJI versions; commits nothing
   workflow_dispatch:
+    inputs:
+      series:
+        description: 'What to run'
+        type: choice
+        default: published
+        options:
+          - published
+          - trial
+          - probe
+      identifiers:
+        description: 'Probe only: DOIs or landing-page URLs, separated by spaces'
+        type: string
+        default: ''
 
 permissions:
   contents: write
 
-# All four workflows push to main; one shared group serializes them.
-concurrency:
-  group: citation-pipeline
-  cancel-in-progress: false
+env:
+  # The two F-UJI versions, set here only.
+  FUJI_PUBLISHED_TAG: '3.5.0'
+  FUJI_TRIAL_TAG: '4.0.1'
 
 jobs:
-  fair-assess:
+  # ── Published series: the scores every platform page and fair-trends.html show ──
+  published:
+    # The schedule, or a manual run from the default branch. A manual run
+    # from any other branch is skipped: it would add an off-schedule line to
+    # the published history on that branch, and a merge would carry it in.
+    if: >-
+      ${{ (github.event_name == 'schedule' && github.event.schedule == '0 3 1 * *')
+          || (github.event_name == 'workflow_dispatch' && inputs.series == 'published'
+              && github.ref_name == github.event.repository.default_branch) }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    # Every job that pushes to main shares this group, so pushes are serialized
+    # across workflows. Only one run can wait in a group: a newer one replaces it.
+    concurrency:
+      group: citation-pipeline
+      cancel-in-progress: false
 
     steps:
       - uses: actions/checkout@v4
@@ -33,7 +65,8 @@ jobs:
       # tag with an @sha256 digest after the first successful run.
       - name: Start F-UJI server
         run: |
-          docker run -d --name fuji -p 1071:1071 ghcr.io/pangaea-data-publisher/fuji:3.5.0
+          echo "Code at $(git rev-parse --short HEAD)"
+          docker run -d --name fuji -p 1071:1071 "ghcr.io/pangaea-data-publisher/fuji:$FUJI_PUBLISHED_TAG"
           echo "Waiting for F-UJI cold start (~60s, it preloads vocabularies)..."
           for i in $(seq 1 36); do
             curl -sf -u marvel:wonderwoman http://localhost:1071/fuji/api/v1/ui/ > /dev/null && echo "up after ~$((i*5))s" && exit 0
@@ -45,17 +78,178 @@ jobs:
       # keeps previous scores on per-DOI failures, writes
       # data/fair-scores.json + docs/fair-scores.json and appends the run to
       # data/fair-history.jsonl + docs/fair-history.json (the trends feed —
-      # all four must be committed below or the history is lost with the runner)
+      # all four must be committed below or the history is lost with the runner).
+      # FUJI_VERSION names the image above; the script refuses to run without
+      # it and refuses to write another version into this store.
+      # FUJI_VERSION_MISMATCH=warn: what the 3.5.0 image reports about itself
+      # has not been observed yet. Remove the line once a run log shows it
+      # reporting 3.5.0, so that a wrong image then stops the run.
       - name: FAIR assessment
         env:
-          FUJI_VERSION: '3.5.0 (docker)'
+          FUJI_VERSION: ${{ env.FUJI_PUBLISHED_TAG }} (docker)
+          FUJI_VERSION_MISMATCH: warn
         run: node src/fair-assess.js
 
+      # Commit first, then rebase onto whatever landed meanwhile: a rebase
+      # with the work still uncommitted is what stops with "You have unstaged
+      # changes".
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/fair-scores.json docs/fair-scores.json \
                   data/fair-history.jsonl docs/fair-history.json
-          git diff --cached --quiet || git commit -m "FAIR assessment $(date +%Y-%m-%d)"
-          git push
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git commit -m "FAIR assessment $(date +%Y-%m-%d)"
+          for attempt in 1 2 3 4; do
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+              git rebase --abort
+              echo "The remote changed one of the files this run wrote. Nothing was pushed; run again."; exit 1
+            fi
+            echo "Push attempt $attempt did not go through; trying again."
+            sleep $((attempt * 15))
+          done
+          echo "Could not push after 4 attempts."; exit 1
+
+  # ── Trial series: a second F-UJI version beside the published one ──
+  # Same roster, same metric set, its own files (data/fair-scores-v4.json,
+  # data/fair-history-v4.jsonl). It never writes the published series' files
+  # and nothing on the platform pages reads it. It also rewrites
+  # docs/fair-compare.json, which pairs each trial score with the published
+  # score as it stands; docs/fair-compare.html shows the two side by side and
+  # states both dates.
+  trial:
+    if: >-
+      ${{ (github.event_name == 'schedule' && github.event.schedule == '0 9 3 * *')
+          || (github.event_name == 'workflow_dispatch' && inputs.series == 'trial') }}
+    runs-on: ubuntu-latest
+    # F-UJI 4 has not been timed on our list yet; a run that times out
+    # publishes nothing.
+    timeout-minutes: 300
+    concurrency:
+      group: citation-pipeline
+      cancel-in-progress: false
+
+    steps:
+      # The branch tip, not the commit that queued the run: the job may have
+      # waited in the group while other workflows pushed.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # F-UJI 4 depends on Playwright, and its published image installs the
+      # Python package but not the Chromium browser it drives (the image's
+      # Dockerfile has no `playwright install`). Add the browser on top of
+      # the pinned image.
+      - name: Build F-UJI image with its browser
+        run: |
+          echo "Code at $(git rev-parse --short HEAD)"
+          printf 'FROM ghcr.io/pangaea-data-publisher/fuji:%s\nRUN python3 -m playwright install --with-deps chromium\n' "$FUJI_TRIAL_TAG" > "$RUNNER_TEMP/Dockerfile.fuji"
+          docker build -t fuji-trial -f "$RUNNER_TEMP/Dockerfile.fuji" "$RUNNER_TEMP"
+
+      - name: Start F-UJI server
+        run: |
+          docker run -d --name fuji -p 1071:1071 fuji-trial
+          echo "Waiting for F-UJI cold start..."
+          for i in $(seq 1 48); do
+            curl -sf -u marvel:wonderwoman http://localhost:1071/fuji/api/v1/ui/ > /dev/null && echo "up after ~$((i*5))s" && exit 0
+            sleep 5
+          done
+          echo "F-UJI server did not come up"; docker logs fuji; exit 1
+
+      # The script stops, writing nothing, if the server reports a version
+      # other than the one named here, if the first ten assessments all fail,
+      # or if more fail than succeed.
+      - name: FAIR assessment (trial series)
+        env:
+          FUJI_SERIES: v4
+          FUJI_VERSION: ${{ env.FUJI_TRIAL_TAG }} (docker)
+        run: node src/fair-assess.js
+
+      - name: Server log on failure
+        if: ${{ failure() }}
+        run: docker logs --tail 200 fuji || true
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in data/fair-scores-v4.json data/fair-history-v4.jsonl docs/fair-compare.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git commit -m "FAIR assessment, F-UJI $FUJI_TRIAL_TAG trial $(date +%Y-%m-%d)"
+          for attempt in 1 2 3 4; do
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+              git rebase --abort
+              echo "The remote changed one of the files this run wrote. Nothing was pushed; run again."; exit 1
+            fi
+            echo "Push attempt $attempt did not go through; trying again."
+            sleep $((attempt * 15))
+          done
+          echo "Could not push after 4 attempts."; exit 1
+
+  # ── Probe: a few identifiers, both F-UJI versions, nothing committed ──
+  # For a question such as "what does F-UJI make of this new landing page?".
+  # Give DOIs or page URLs in `identifiers`. Each is scored by the published
+  # version, by the trial version, and by the trial version with its headless
+  # browser on. The table is in the run summary; the full result is the
+  # `fair-probe` artifact. Holds no concurrency group: it pushes nothing.
+  probe:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.series == 'probe' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Start both F-UJI servers
+        run: |
+          docker run -d --name fuji-published -p 1071:1071 "ghcr.io/pangaea-data-publisher/fuji:$FUJI_PUBLISHED_TAG"
+          printf 'FROM ghcr.io/pangaea-data-publisher/fuji:%s\nRUN python3 -m playwright install --with-deps chromium\n' "$FUJI_TRIAL_TAG" > "$RUNNER_TEMP/Dockerfile.fuji"
+          docker build -t fuji-trial -f "$RUNNER_TEMP/Dockerfile.fuji" "$RUNNER_TEMP"
+          docker run -d --name fuji-trial -p 1072:1071 fuji-trial
+          for port in 1071 1072; do
+            up=""
+            for i in $(seq 1 48); do
+              if curl -sf -u marvel:wonderwoman "http://localhost:$port/fuji/api/v1/ui/" > /dev/null; then up=yes; echo "port $port up after ~$((i*5))s"; break; fi
+              sleep 5
+            done
+            if [ -z "$up" ]; then echo "No F-UJI server on port $port"; docker logs fuji-published | tail -50; docker logs fuji-trial | tail -50; exit 1; fi
+          done
+
+      # The identifiers reach the script through the environment, never
+      # through the command line.
+      - name: Probe
+        env:
+          PROBE_IDENTIFIERS: ${{ inputs.identifiers }}
+          PROBE_TARGETS: >-
+            ${{ env.FUJI_PUBLISHED_TAG }}=http://localhost:1071
+            ${{ env.FUJI_TRIAL_TAG }}=http://localhost:1072
+            ${{ env.FUJI_TRIAL_TAG }}+headless=http://localhost:1072
+        run: node src/fair-probe.js
+
+      - name: Server logs on failure
+        if: ${{ failure() }}
+        run: |
+          docker logs --tail 100 fuji-published || true
+          docker logs --tail 100 fuji-trial || true
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: fair-probe
+          path: fair-probe.json
+          if-no-files-found: ignore

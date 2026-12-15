@@ -124,6 +124,28 @@ between runs (live harvesting) — weekly re-scoring would publish noise.
 committed baseline (assessed locally with pip v3.5.1) and pin the image by
 `@sha256` digest.
 
+**Three jobs since December 2026.** `published` is the job described above:
+F-UJI 3.5.0 on the 1st, the four files every page reads. It runs on the
+schedule or by manual dispatch from the default branch only.
+`trial` runs on the 3rd at 09:00 UTC as a run of its own, with F-UJI 4.0.1
+(the published image plus the Chromium browser Playwright needs, built on the
+runner). It writes only `data/fair-scores-v4.json`,
+`data/fair-history-v4.jsonl` and `docs/fair-compare.json`. Nothing on the
+platform pages reads the trial; the unlinked page `docs/fair-compare.html`
+shows the two versions on the same records, check by check, with both dates.
+`probe` (manual only) scores a few DOIs or landing-page URLs on 3.5.0, on
+4.0.1 and on 4.0.1 with its headless browser, prints the table in the run
+summary and uploads `fair-probe.json` as an artifact; it commits nothing.
+Manual dispatch takes `series`: `published`, `trial` or `probe` (with
+`identifiers`). To test from a branch before merging:
+`gh workflow run fair-assessment.yml --ref <branch> -f series=trial`; the
+result is pushed to that branch, never to main. `published` and `trial` each
+hold the `citation-pipeline` concurrency group while they run, like every
+other job that pushes; `probe` does not. To end the trial, delete the `trial`
+job and its cron line. To switch the published series to F-UJI 4, change
+`FUJI_PUBLISHED_TAG` and run once with `FUJI_ALLOW_RELEASE_CHANGE=1` (no 3.5
+score is carried over).
+
 **TSG collar coordinates (31 Aug):** tsg-enrich.js now extracts the
 `lat lon =` / `geo datum =` pair from every newly read header, classified
 never trusted (see METHODOLOGY "TSG collar coordinates" — ~44% populated,
@@ -306,6 +328,26 @@ none is running, so the step chain never breaks. Store =
 `docs/fair-scores.json` (per-DOI `{s,f,a,i,r,m,p,t,d,checks[]}` + one shared
 `metric_names` map). Pages join client-side via `normaliseDoi` and fail soft
 if the feed is absent.
+
+**Series and version rules (Dec 2026).** `FUJI_VERSION` is required, with no
+default (`FUJI_VERSION='3.5.0 (docker)' npm run fair`). One store holds one
+exact F-UJI version and one headless setting: the script refuses to write
+another into an existing store, because versions score the same record
+differently with no change to its metadata (the August baseline on 3.5.1 and
+the September run on 3.5.0 differed by one point on 78 records).
+`FUJI_SERIES=v4` gives a trial its own store and history; `FUJI_HEADLESS=1`
+(F-UJI 4 only) turns its headless browser on and needs a series of its own.
+The server's own `software_version` is recorded as `reported_version`, and a
+disagreement with the label stops the run (`FUJI_VERSION_MISMATCH=warn`
+downgrades that). A run also stops, writing nothing, when the first ten
+assessments all fail, when more fail than succeed, or when a response carries
+a score but no checks. A run that assesses nothing writes nothing. A history
+line is dated at run start and lists exactly the DOIs that run scored, so a
+run that crosses midnight UTC is still one line. Only a trial run writes
+`docs/fair-compare.json`; it pairs records whose latest assessment succeeded
+in both series and counts the rest (`stale_a`, `stale_b`, `only_a`, `only_b`).
+`node src/fair-assess.js --compare` rebuilds it from the two stores without a
+server. `src/fair-probe.js` is the script behind the `probe` job.
 
 **Self-hosting facts (hard-won):** f-uji.net has **no public API** (UI only;
 its About page redirects bulk use to self-hosting). **Never `pip install
