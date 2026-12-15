@@ -80,14 +80,12 @@ jobs:
       # data/fair-history.jsonl + docs/fair-history.json (the trends feed —
       # all four must be committed below or the history is lost with the runner).
       # FUJI_VERSION names the image above; the script refuses to run without
-      # it and refuses to write another version into this store.
-      # FUJI_VERSION_MISMATCH=warn: what the 3.5.0 image reports about itself
-      # has not been observed yet. Remove the line once a run log shows it
-      # reporting 3.5.0, so that a wrong image then stops the run.
+      # it, refuses to write another version into this store, and stops if
+      # the server reports a different version (the 3.5.0 image reports
+      # 3.5.0 and the 4.0.1 image 4.0.1: probe run of 15 Dec 2026).
       - name: FAIR assessment
         env:
           FUJI_VERSION: ${{ env.FUJI_PUBLISHED_TAG }} (docker)
-          FUJI_VERSION_MISMATCH: warn
         run: node src/fair-assess.js
 
       # Commit first, then rebase onto whatever landed meanwhile: a rebase
