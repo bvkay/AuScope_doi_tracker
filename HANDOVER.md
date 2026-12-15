@@ -136,6 +136,13 @@ shows the two versions on the same records, check by check, with both dates.
 `probe` (manual only) scores a few DOIs or landing-page URLs on 3.5.0, on
 4.0.1 and on 4.0.1 with its headless browser, prints the table in the run
 summary and uploads `fair-probe.json` as an artifact; it commits nothing.
+It can also score with other F-UJI metric sets: `metric_sets` takes names
+such as `0.8 0.5 0.5env` (0.8 is the set both series use; 0.5env is F-UJI's
+draft earth and environmental sciences variant of 0.5), and each of the three
+is then scored once per set. F-UJI reports a variant's checks under the
+general identifiers and its version as 0.5, so read the set from the probe's
+own `metric_set` field. `detail` keeps what F-UJI says it found for each check
+and its debug messages, for questions like "which tag earned the points?".
 Manual dispatch takes `series`: `published`, `trial` or `probe` (with
 `identifiers`). To test from a branch before merging:
 `gh workflow run fair-assessment.yml --ref <branch> -f series=trial`; the

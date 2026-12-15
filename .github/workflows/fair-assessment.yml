@@ -27,6 +27,14 @@ on:
         description: 'Probe only: DOIs or landing-page URLs, separated by spaces'
         type: string
         default: ''
+      metric_sets:
+        description: 'Probe only: F-UJI metric sets, separated by spaces. 0.8 is the set both series use; 0.5env is the draft earth and environmental variant of 0.5'
+        type: string
+        default: '0.8'
+      detail:
+        description: 'Probe only: also keep what F-UJI says it found for each check, and its debug messages'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -197,8 +205,12 @@ jobs:
   # For a question such as "what does F-UJI make of this new landing page?".
   # Give DOIs or page URLs in `identifiers`. Each is scored by the published
   # version, by the trial version, and by the trial version with its headless
-  # browser on. The table is in the run summary; the full result is the
-  # `fair-probe` artifact. Holds no concurrency group: it pushes nothing.
+  # browser on. With more than one name in `metric_sets`, each of the three
+  # is scored once per metric set (for example "0.8 0.5 0.5env"). The table
+  # is in the run summary; the full result is the `fair-probe` artifact,
+  # rewritten after each identifier so a run that is cut off keeps what it
+  # had. `detail` adds what F-UJI says it found for each check. Holds no
+  # concurrency group: it pushes nothing.
   probe:
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.series == 'probe' }}
     runs-on: ubuntu-latest
@@ -228,11 +240,13 @@ jobs:
             if [ -z "$up" ]; then echo "No F-UJI server on port $port"; docker logs fuji-published | tail -50; docker logs fuji-trial | tail -50; exit 1; fi
           done
 
-      # The identifiers reach the script through the environment, never
-      # through the command line.
+      # The identifiers and metric set names reach the script through the
+      # environment, never through the command line.
       - name: Probe
         env:
           PROBE_IDENTIFIERS: ${{ inputs.identifiers }}
+          PROBE_METRIC_SETS: ${{ inputs.metric_sets }}
+          PROBE_DETAIL: ${{ inputs.detail && '1' || '0' }}
           PROBE_TARGETS: >-
             ${{ env.FUJI_PUBLISHED_TAG }}=http://localhost:1071
             ${{ env.FUJI_TRIAL_TAG }}=http://localhost:1072
