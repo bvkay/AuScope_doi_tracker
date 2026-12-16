@@ -1,12 +1,12 @@
 {
   "metadata": {
     "type": "publications",
-    "last_updated": "2026-12-16T01:22:20.400Z",
-    "total_count": 3535,
+    "last_updated": "2026-12-16T12:32:53.919Z",
+    "total_count": 3549,
     "evidence_updated": "2026-12-14T19:06:48.503Z",
     "consolidated": "2026-12-14T19:06:48.684Z",
     "dates_enriched": "2026-12-14T18:28:27.464Z",
-    "search_updated": "2026-12-16T01:22:20.400Z"
+    "search_updated": "2026-12-16T12:32:53.919Z"
   },
   "records": [
     {
@@ -3533,7 +3533,7 @@
       "journal": "Building Simulation",
       "publisher": "Springer Science+Business Media",
       "year": 2023,
-      "cited": 26,
+      "cited": 27,
       "type": "article",
       "isOA": "Yes",
       "subject": "Phase Change Materials Research; Building Energy and Comfort Optimization; Adsorption and Cooling Systems",
@@ -4828,7 +4828,7 @@
       "journal": "Earth Planets and Space",
       "publisher": "Springer Nature",
       "year": 2022,
-      "cited": 11,
+      "cited": 12,
       "type": "article",
       "isOA": "Yes",
       "subject": "GNSS positioning and interference; Advanced Frequency and Time Standards; Radio Astronomy Observations and Technology",
@@ -36628,7 +36628,8 @@
       "searchTerms": [
         "Manual entry",
         "AuScope",
-        "AusLAMP"
+        "AusLAMP",
+        "Characterisation AuScope"
       ],
       "evidence": "candidate",
       "publicationDate": "2024-09-02",
@@ -39899,7 +39900,7 @@
       "journal": "Geochemistry, Geophysics, Geosystems",
       "publisher": "American Geophysical Union (AGU)",
       "year": 2022,
-      "cited": 32,
+      "cited": 33,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geology and Paleoclimatology Research; Paleontology and Stratigraphy of Fossils; Methane Hydrates and Related Phenomena",
@@ -44619,19 +44620,34 @@
       "journal": "Precambrian Research",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 7,
+      "cited": 11,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geochemistry and Geologic Mapping; earthquake and tectonic studies",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Geochemistry and Geologic Mapping",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "Characterisation AuScope",
+        "Simulation Analysis Modelling AuScope"
       ],
       "evidence": "keyword",
-      "publicationDate": "2023-06-01"
+      "publicationDate": "2023-06-01",
+      "institutions": [
+        "Curtin University",
+        "Geological Survey of Western Australia",
+        "The University of Adelaide",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "The University of Western Australia",
+        "Mineral Resources"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "authorCount": 6
     },
     {
       "doi": "10.1017/s0016756822000991",
@@ -71621,7 +71637,8 @@
         "AuScope",
         "AusPass seismic",
         "AusLAMP",
-        "Australian Seismometers in Schools"
+        "Australian Seismometers in Schools",
+        "Characterisation AuScope"
       ],
       "authorCount": 8,
       "institutions": [
@@ -89773,7 +89790,7 @@
       "journal": "Computer Physics Communications",
       "publisher": "Elsevier BV",
       "year": 2024,
-      "cited": 43,
+      "cited": 47,
       "type": "article",
       "isOA": "Yes",
       "subject": "Granular flow and fluidized beds; Computational Physics and Python Applications; Geotechnical Engineering and Soil Mechanics",
@@ -93241,7 +93258,7 @@
       "journal": "Journal of Geophysical Research Atmospheres",
       "publisher": "American Geophysical Union",
       "year": 2012,
-      "cited": 529,
+      "cited": 532,
       "type": "article",
       "isOA": "Yes",
       "subject": "Seismic Waves and Analysis; Seismic Imaging and Inversion Techniques; Markov Chains and Monte Carlo Methods",
@@ -98107,7 +98124,8 @@
         "AuScope",
         "Manual submission",
         "AuScope VLBI",
-        "Yarragadee VLBI"
+        "Yarragadee VLBI",
+        "Characterisation AuScope"
       ],
       "authorCount": 18,
       "institutions": [
@@ -98151,7 +98169,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "AuScope"
+        "AuScope",
+        "Simulation Analysis Modelling AuScope"
       ],
       "authorCount": 5,
       "institutions": [],
@@ -98176,7 +98195,8 @@
       ],
       "searchTerms": [
         "AuScope",
-        "SHRIMP II Curtin"
+        "SHRIMP II Curtin",
+        "Characterisation AuScope"
       ],
       "authorCount": 18,
       "institutions": [
@@ -98282,7 +98302,8 @@
       ],
       "searchTerms": [
         "AuScope",
-        "AusLAMP"
+        "AusLAMP",
+        "Outreach Engagement AuScope"
       ],
       "authorCount": 7,
       "institutions": [
@@ -98313,7 +98334,8 @@
         "AuScope",
         "AuScope VLBI",
         "Yarragadee VLBI",
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Simulation Analysis Modelling AuScope"
       ],
       "authorCount": 2,
       "institutions": [],
@@ -98338,7 +98360,8 @@
       ],
       "searchTerms": [
         "AuScope",
-        "Yarragadee VLBI"
+        "Yarragadee VLBI",
+        "Characterisation AuScope"
       ],
       "authorCount": 5,
       "institutions": [
@@ -99046,7 +99069,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "National Argon Map"
+        "National Argon Map",
+        "Characterisation AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -99070,7 +99094,9 @@
       ],
       "searchTerms": [
         "AuScope VLBI",
-        "Yarragadee VLBI"
+        "Yarragadee VLBI",
+        "Characterisation AuScope",
+        "Simulation Analysis Modelling AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -99094,7 +99120,9 @@
       ],
       "searchTerms": [
         "AuScope VLBI",
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Simulation Analysis Modelling AuScope",
+        "International Collaboration AuScope"
       ],
       "authorCount": 42,
       "institutions": [
@@ -99299,7 +99327,8 @@
       ],
       "searchTerms": [
         "Yarragadee VLBI",
-        "Mt Pleasant VLBI"
+        "Mt Pleasant VLBI",
+        "International Collaboration AuScope"
       ],
       "authorCount": 3,
       "institutions": [
@@ -99362,7 +99391,9 @@
       "searchTerms": [
         "Mt Pleasant VLBI",
         "National Virtual Core Library",
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Earth Imaging Sounding AuScope",
+        "Earth Composition Evolution AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -100777,7 +100808,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "GPlates"
+        "GPlates",
+        "Simulation Analysis Modelling AuScope"
       ],
       "authorCount": 9,
       "institutions": [
@@ -101596,7 +101628,9 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "G-Adopt geodynamic"
+        "G-Adopt geodynamic",
+        "Characterisation AuScope",
+        "Simulation Analysis Modelling AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -101950,7 +101984,9 @@
       ],
       "searchTerms": [
         "National Virtual Core Library",
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Earth Imaging Sounding AuScope",
+        "Earth Composition Evolution AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -102019,7 +102055,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "National Virtual Core Library"
+        "National Virtual Core Library",
+        "International Collaboration AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -102065,7 +102102,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Earth Imaging Sounding AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -102088,12 +102126,356 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Geospatial Geodesy AuScope"
+        "Geospatial Geodesy AuScope",
+        "Earth Sampling AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
       "countries": [],
       "publicationDate": "2007-02-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2009n140",
+      "title": "Preview Number 140",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Earth Imaging Sounding AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-06-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/gmd-19-11843-2026",
+      "title": "PyBacktrack 1.5: a community tool for reconstructing paleobathymetry of drill sites, geohistory and global paleobathymetry",
+      "authors": "R. Dietmar Müller; John Cannon; Simon Williams; Adriana Dutkiewicz; Nicky M. Wright",
+      "journal": "Geoscientific model development",
+      "publisher": "Copernicus Publications",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological formations and processes; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Characterisation AuScope",
+        "Simulation Analysis Modelling AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "The University of Sydney",
+        "University of Tasmania",
+        "Institute for Marine and Antarctic Studies"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-12-15",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1016/j.gexplo.2026.108284",
+      "title": "Metals exploration in sedimentary basins of Western Australia: insights from detrital rutile trace element geochemistry",
+      "authors": "J.K. Porter; Neal Jesse McNaughton; Noreen Joyce Evans; Bradley J. McDonald",
+      "journal": "Journal of Geochemical Exploration",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Geochemistry and Elemental Analysis; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Characterisation AuScope"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Geological Survey of Western Australia",
+        "Curtin University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-11-12",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1080/14432471.2024.2438946",
+      "title": "ASEG branch news",
+      "authors": "Tjaart de Wit; Mark McLean; Emad Hemyari; Babak Hejrani; Harikrishnan Nalinakumar; Tim Dean; Mike Hatch",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2024,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Characterisation AuScope"
+      ],
+      "authorCount": 7,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-11-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2009n139",
+      "title": "Preview Number 139",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysics and Gravity Measurements; Geophysical Methods and Applications",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Outreach Engagement AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-04-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2012n157",
+      "title": "Preview Number 157",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2012,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysics and Gravity Measurements; Geophysical Methods and Applications; GNSS positioning and interference",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "International Collaboration AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2012-04-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2009n143",
+      "title": "Preview Number 143",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "International Collaboration AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-12-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.21059335",
+      "title": "Magnetotelluric data and resistivity models from deep Earth investigations in East Antarctica",
+      "authors": "María Constanza Manassero; Kate Selway; Anya M. Reading; Niam Askey-Doran; Tobias Stål",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geomagnetism and Paleomagnetism Studies; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Antarctica GRIT AuScope"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "University of Tasmania",
+        "Australian Centre for Excellence in Antarctic Science",
+        "University of South Australia",
+        "University of Oslo",
+        "Macquarie University"
+      ],
+      "countries": [
+        "AU",
+        "NO"
+      ],
+      "publicationDate": "2026-06-30",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2243-rc2",
+      "title": "Comment on egusphere-2023-2243",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-01-04",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.14264/2ff4c34",
+      "title": "esys-escript 5.7",
+      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
+      "journal": "Queensland's institutional digital repository (The University of Queensland)",
+      "publisher": "The University of Queensland",
+      "year": 2021,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "No",
+      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2021-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.14264/84f4666",
+      "title": "esys-escript 5.8",
+      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
+      "journal": "Queensland's institutional digital repository (The University of Queensland)",
+      "publisher": "The University of Queensland",
+      "year": 2021,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "No",
+      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2021-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.14264/uql.2020.118",
+      "title": "esys-escript 5.5",
+      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
+      "journal": "Queensland's institutional digital repository (The University of Queensland)",
+      "publisher": "The University of Queensland",
+      "year": 2020,
+      "cited": 1,
+      "type": "dataset",
+      "isOA": "No",
+      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2020-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.14264/uql.2020.966",
+      "title": "esys-escript 5.6",
+      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
+      "journal": "Queensland's institutional digital repository (The University of Queensland)",
+      "publisher": "The University of Queensland",
+      "year": 2020,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "No",
+      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2020-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.14264/uql.2019.510",
+      "title": "esys-escript 5.3",
+      "authors": "Adam Ellery; Joel Fenwick; Lutz Gross",
+      "journal": "Queensland's institutional digital repository (The University of Queensland)",
+      "publisher": "The University of Queensland",
+      "year": 2019,
+      "cited": 1,
+      "type": "dataset",
+      "isOA": "No",
+      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "esys-escript"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2019-01-01",
       "dateAdded": "2026-12-16"
     }
   ]
