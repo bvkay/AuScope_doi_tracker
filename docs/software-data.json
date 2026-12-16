@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T22:37:55.250Z",
+  "generated": "2026-12-16T22:15:00.561Z",
   "records": [
     {
       "name": "GPlates",
@@ -13,7 +13,7 @@
       "status": "active",
       "note": "",
       "publications": 275,
-      "citations": 8117,
+      "citations": 8121,
       "earliestYear": 2012,
       "latestYear": 2026,
       "records": [
@@ -2153,7 +2153,7 @@
           "authors": "John Soghigian; Andrea Gloria-Soria; Vincent Robert; Gilbert Le Goff; Anna-Bella Failloux; Jeffrey R Powell",
           "year": 2020,
           "journal": "Molecular Ecology",
-          "cited": 73,
+          "cited": 77,
           "oa": true,
           "evidence": "text-software"
         },
@@ -2778,8 +2778,8 @@
       ],
       "status": "active",
       "note": "",
-      "publications": 52,
-      "citations": 441,
+      "publications": 53,
+      "citations": 444,
       "earliestYear": 2019,
       "latestYear": 2026,
       "records": [
@@ -2844,6 +2844,16 @@
           "evidence": "text-software"
         },
         {
+          "doi": "10.6084/m9.figshare.33193566",
+          "title": "Our Journey from Underworld2 to Underworld3",
+          "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
+          "year": 2026,
+          "journal": "Figshare",
+          "cited": 0,
+          "oa": true,
+          "evidence": "text-software"
+        },
+        {
           "doi": "10.1029/2025gc012769",
           "title": "Subduction System Response to Ribbon Collision: Implications on the Intra‐Plate Force Balance and the Style of Slab Deformation",
           "authors": "Andres Felipe Rodriguez Corcho; Sara Polanco; Dan Sandiford; Rebecca Farrington; Louis N. Moresi",
@@ -2869,7 +2879,7 @@
           "authors": "Fabio A Capitanio; Thyagarajulu Gollapalli; Radhakrishna Munukutla; Juan Carlos Graciosa; Zuhair Mohd; Adam Beall; Luca Dal Zilio",
           "year": 2025,
           "journal": "Nature Communications",
-          "cited": 6,
+          "cited": 7,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -2909,7 +2919,7 @@
           "authors": "Guido M. Gianni; Leandro C. Gallo; Jeremías Likerman; Andrés Echaurren; Conrado R. Gianni; Claudio Faccenna",
           "year": 2025,
           "journal": "Science Advances",
-          "cited": 6,
+          "cited": 7,
           "oa": true,
           "evidence": "text-software"
         },
@@ -3069,7 +3079,7 @@
           "authors": "Keqing Li; Jiashun Hu; Yida Li; Hao Zhou; Haijiang Zhang",
           "year": 2024,
           "journal": "Geophysical Research Letters",
-          "cited": 13,
+          "cited": 14,
           "oa": true,
           "evidence": "text-software"
         },
@@ -3631,7 +3641,7 @@
       "openIssues": 4,
       "createdAt": "2026-05-18T10:25:20Z",
       "updatedAt": "2026-11-12T15:58:05Z",
-      "pushedAt": "2026-12-14T15:29:09Z"
+      "pushedAt": "2026-12-16T21:44:59Z"
     },
     {
       "name": "AuScope-Cat",
@@ -3703,7 +3713,7 @@
       "openIssues": 2,
       "createdAt": "2020-04-27T03:21:19Z",
       "updatedAt": "2026-11-12T04:52:20Z",
-      "pushedAt": "2026-12-01T07:21:07Z"
+      "pushedAt": "2026-12-16T00:07:36Z"
     },
     {
       "name": "AuScope-Portal-Layer-Configs",
@@ -3757,7 +3767,7 @@
       "openIssues": 0,
       "createdAt": "2026-12-02T01:27:20Z",
       "updatedAt": "2026-12-02T01:28:28Z",
-      "pushedAt": "2026-12-14T06:43:44Z"
+      "pushedAt": "2026-12-16T06:17:02Z"
     },
     {
       "name": "AuScope-RAiD-Registry",
@@ -3775,7 +3785,7 @@
       "openIssues": 16,
       "createdAt": "2026-11-12T04:20:46Z",
       "updatedAt": "2026-11-24T06:16:07Z",
-      "pushedAt": "2026-12-09T06:13:44Z"
+      "pushedAt": "2026-12-16T09:11:14Z"
     },
     {
       "name": "ausmt",
@@ -3873,6 +3883,24 @@
       "createdAt": "2026-04-08T14:10:17Z",
       "updatedAt": "2026-10-14T03:05:57Z",
       "pushedAt": "2026-10-14T03:05:53Z"
+    },
+    {
+      "name": "ckanext-auscope-composite",
+      "fullName": "AuScope/ckanext-auscope-composite",
+      "url": "https://github.com/AuScope/ckanext-auscope-composite",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "license": "",
+      "archived": false,
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 1,
+      "createdAt": "2026-11-12T05:37:55Z",
+      "updatedAt": "2026-12-16T03:41:04Z",
+      "pushedAt": "2026-12-08T03:09:38Z"
     },
     {
       "name": "ckanext-auscope-core",
@@ -4743,13 +4771,13 @@
     }
   ],
   "githubMetadata": {
-    "generated": "2026-12-14T19:06:51.206Z",
+    "generated": "2026-12-16T22:14:34.724Z",
     "organisation": "AuScope",
     "organisationUrl": "https://github.com/AuScope",
     "source": "https://api.github.com/orgs/AuScope/repos",
     "excluded": [
       ".github"
     ],
-    "recordCount": 68
+    "recordCount": 69
   }
 }

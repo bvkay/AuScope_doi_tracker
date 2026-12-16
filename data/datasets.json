@@ -1,7 +1,7 @@
 {
   "metadata": {
     "type": "datasets",
-    "last_updated": "2026-12-14T18:27:33.998Z",
+    "last_updated": "2026-12-16T21:55:48.931Z",
     "total_count": 481
   },
   "records": [
@@ -1287,7 +1287,7 @@
     },
     {
       "code": "6P",
-      "name": "",
+      "name": "A month long deployment of nodal seismometers to investigate the potential of ambient noise tomography methods for imaging faults and geothermal systems in the Taupō Rift, NZ",
       "year": 2023,
       "doi": "10.7914/0n2c-rf94",
       "platform": "AusPass",
@@ -1558,6 +1558,14 @@
       "type": "Seismic Network"
     },
     {
+      "code": "DB",
+      "name": "",
+      "year": 1970,
+      "doi": "",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
       "code": "DU",
       "name": "Seismological Association of Australia (SAA)",
       "year": 1995,
@@ -1570,14 +1578,6 @@
       "name": "Australian Semi-Permanent Support Network (MATE)",
       "year": 2024,
       "doi": "10.7914/6e8t-6g37",
-      "platform": "AusPass",
-      "type": "Seismic Network"
-    },
-    {
-      "code": "OZ",
-      "name": "",
-      "year": 1976,
-      "doi": "",
       "platform": "AusPass",
       "type": "Seismic Network"
     },

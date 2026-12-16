@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generated": "2026-12-14T19:06:51.206Z",
+    "generated": "2026-12-16T22:14:34.724Z",
     "organisation": "AuScope",
     "organisationUrl": "https://github.com/AuScope",
     "source": "https://api.github.com/orgs/AuScope/repos",
     "excluded": [
       ".github"
     ],
-    "recordCount": 68
+    "recordCount": 69
   },
   "records": [
     {
@@ -138,7 +138,7 @@
       "openIssues": 4,
       "createdAt": "2026-05-18T10:25:20Z",
       "updatedAt": "2026-11-12T15:58:05Z",
-      "pushedAt": "2026-12-14T15:29:09Z"
+      "pushedAt": "2026-12-16T21:44:59Z"
     },
     {
       "name": "AuScope-Cat",
@@ -210,7 +210,7 @@
       "openIssues": 2,
       "createdAt": "2020-04-27T03:21:19Z",
       "updatedAt": "2026-11-12T04:52:20Z",
-      "pushedAt": "2026-12-01T07:21:07Z"
+      "pushedAt": "2026-12-16T00:07:36Z"
     },
     {
       "name": "AuScope-Portal-Layer-Configs",
@@ -264,7 +264,7 @@
       "openIssues": 0,
       "createdAt": "2026-12-02T01:27:20Z",
       "updatedAt": "2026-12-02T01:28:28Z",
-      "pushedAt": "2026-12-14T06:43:44Z"
+      "pushedAt": "2026-12-16T06:17:02Z"
     },
     {
       "name": "AuScope-RAiD-Registry",
@@ -282,7 +282,7 @@
       "openIssues": 16,
       "createdAt": "2026-11-12T04:20:46Z",
       "updatedAt": "2026-11-24T06:16:07Z",
-      "pushedAt": "2026-12-09T06:13:44Z"
+      "pushedAt": "2026-12-16T09:11:14Z"
     },
     {
       "name": "ausmt",
@@ -380,6 +380,24 @@
       "createdAt": "2026-04-08T14:10:17Z",
       "updatedAt": "2026-10-14T03:05:57Z",
       "pushedAt": "2026-10-14T03:05:53Z"
+    },
+    {
+      "name": "ckanext-auscope-composite",
+      "fullName": "AuScope/ckanext-auscope-composite",
+      "url": "https://github.com/AuScope/ckanext-auscope-composite",
+      "description": "",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "license": "",
+      "archived": false,
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 1,
+      "createdAt": "2026-11-12T05:37:55Z",
+      "updatedAt": "2026-12-16T03:41:04Z",
+      "pushedAt": "2026-12-08T03:09:38Z"
     },
     {
       "name": "ckanext-auscope-core",
