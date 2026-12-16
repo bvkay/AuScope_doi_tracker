@@ -1,12 +1,12 @@
 {
   "metadata": {
     "type": "publications",
-    "last_updated": "2026-12-15T05:22:17.897Z",
-    "total_count": 3479,
+    "last_updated": "2026-12-16T01:22:20.400Z",
+    "total_count": 3535,
     "evidence_updated": "2026-12-14T19:06:48.503Z",
     "consolidated": "2026-12-14T19:06:48.684Z",
     "dates_enriched": "2026-12-14T18:28:27.464Z",
-    "search_updated": "2026-12-15T05:22:17.897Z"
+    "search_updated": "2026-12-16T01:22:20.400Z"
   },
   "records": [
     {
@@ -212,7 +212,7 @@
       "journal": "Nature Communications",
       "publisher": "Nature Portfolio",
       "year": 2025,
-      "cited": 6,
+      "cited": 7,
       "type": "article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -16021,7 +16021,7 @@
       "journal": "Minerals",
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "year": 2021,
-      "cited": 18,
+      "cited": 19,
       "type": "article",
       "isOA": "Yes",
       "subject": "Geochemistry and Geologic Mapping; Hydrocarbon exploration and reservoir analysis; Mineral Processing and Grinding",
@@ -28468,7 +28468,7 @@
       "journal": "Molecular Ecology",
       "publisher": "Wiley",
       "year": 2020,
-      "cited": 73,
+      "cited": 77,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Animals; Humans; Aedes",
@@ -29985,7 +29985,7 @@
       "journal": "Geophysical Research Letters",
       "publisher": "American Geophysical Union",
       "year": 2024,
-      "cited": 13,
+      "cited": 14,
       "type": "article",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
@@ -30635,7 +30635,7 @@
       "journal": "Science Advances",
       "publisher": "American Association for the Advancement of Science (AAAS)",
       "year": 2025,
-      "cited": 6,
+      "cited": 7,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "Geological and Tectonic Studies in Latin America; earthquake and tectonic studies; Geological and Geophysical Studies",
@@ -42002,7 +42002,8 @@
       ],
       "publicationDate": "2021-12-28",
       "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "Mineral Resources"
       ],
       "countries": [
         "AU"
@@ -42100,7 +42101,7 @@
       "journal": "Tectonics",
       "publisher": "American Geophysical Union (AGU)",
       "year": 2022,
-      "cited": 10,
+      "cited": 11,
       "type": "journal article",
       "isOA": "Yes",
       "subject": "earthquake and tectonic studies; Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide",
@@ -42228,7 +42229,9 @@
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
         "Manual entry",
-        "Hylogger CSIRO"
+        "Hylogger CSIRO",
+        "National Virtual Core Library",
+        "AuScope Discovery Portal"
       ],
       "evidence": "keyword",
       "publicationDate": "2022-07-13",
@@ -46030,19 +46033,30 @@
       "journal": "Minerals Engineering",
       "publisher": "Elsevier BV",
       "year": 2023,
-      "cited": 3,
+      "cited": 8,
       "type": "journal article",
       "isOA": "Yes",
-      "subject": "Mineral Processing and Grinding; Metal Extraction and Bioleaching; Geochemistry and Geologic Mapping",
+      "subject": "Mineral Processing and Grinding; Geochemistry and Geologic Mapping; Spectroscopy and Chemometric Analyses",
       "sources": [
-        "Crossref (metadata fill)"
+        "Crossref (metadata fill)",
+        "OpenAlex"
       ],
       "dateAdded": "Mon Mar 23 2026 21:00:00 GMT+0800 (Australian Western Standard Time)",
       "searchTerms": [
-        "Manual entry"
+        "Manual entry",
+        "National Virtual Core Library"
       ],
       "evidence": "keyword",
-      "publicationDate": "2023-01-31"
+      "publicationDate": "2023-01-31",
+      "institutions": [
+        "University of Tasmania",
+        "Australian Research Council",
+        "Centre for Ore Deposit and Earth Sciences"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "authorCount": 3
     },
     {
       "doi": "10.3390/min13050691",
@@ -49730,6 +49744,7 @@
       "institutions": [
         "Curtin University",
         "Macquarie University",
+        "Australian National University",
         "The University of Melbourne",
         "The University of Adelaide"
       ],
@@ -85862,7 +85877,7 @@
       "journal": "Paleobiology",
       "publisher": "Cambridge University Press",
       "year": 2026,
-      "cited": 0,
+      "cited": 1,
       "type": "article",
       "isOA": "Yes",
       "subject": "Evolution and Paleontology Studies; Paleontology and Stratigraphy of Fossils; Plant Diversity and Evolution",
@@ -89309,7 +89324,7 @@
       "journal": "EarthArXiv (California Digital Library)",
       "publisher": "California Digital Library",
       "year": 2021,
-      "cited": 62,
+      "cited": 63,
       "type": "preprint",
       "isOA": "Yes",
       "subject": "High-pressure geophysics and materials; Astro and Planetary Science; Geological and Geochemical Analysis",
@@ -89549,7 +89564,8 @@
       "authorCount": 5,
       "institutions": [
         "The University of Western Australia",
-        "Commonwealth Scientific and Industrial Research Organisation"
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "Mineral Resources"
       ],
       "countries": [
         "AU"
@@ -90480,8 +90496,12 @@
         "Underworld2"
       ],
       "authorCount": 1,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
       "publicationDate": "2025-08-25",
       "dateAdded": "2026-11-16",
       "evidence": "keyword",
@@ -92713,7 +92733,7 @@
       "journal": "International Conference on Machine Learning",
       "publisher": "",
       "year": 2026,
-      "cited": 3,
+      "cited": 4,
       "type": "conference paper",
       "isOA": "Yes",
       "subject": "Geometric Analysis and Curvature Flows; Generative Adversarial Networks and Image Synthesis; Topological and Geometric Data Analysis",
@@ -92724,8 +92744,16 @@
         "GPlates"
       ],
       "authorCount": 4,
-      "institutions": [],
-      "countries": [],
+      "institutions": [
+        "Imperial College London",
+        "KTH Royal Institute of Technology",
+        "University of Copenhagen"
+      ],
+      "countries": [
+        "GB",
+        "SE",
+        "DK"
+      ],
       "publicationDate": "2026-09-29",
       "dateAdded": "2026-11-24",
       "evidence": "keyword"
@@ -92897,7 +92925,7 @@
       "journal": "Geoscientific model development",
       "publisher": "Copernicus Publications",
       "year": 2024,
-      "cited": 8,
+      "cited": 9,
       "type": "article",
       "isOA": "Yes",
       "subject": "Advanced Numerical Methods in Computational Mathematics; Meteorological Phenomena and Simulations; Model Reduction and Neural Networks",
@@ -92947,6 +92975,7 @@
         "Federation University",
         "Uppsala University",
         "GFZ Helmholtz Centre for Geosciences",
+        "Open Geospatial Consortium",
         "British Geological Survey",
         "Geoscience Australia",
         "Bureau of Meteorology",
@@ -92959,6 +92988,7 @@
         "AU",
         "SE",
         "DE",
+        "US",
         "GB"
       ],
       "publicationDate": "2020-05-06",
@@ -97590,7 +97620,8 @@
       "searchTerms": [
         "Simulation Analysis Modelling AuScope",
         "AuScope",
-        "EarthByte"
+        "EarthByte",
+        "GPlates"
       ],
       "authorCount": 28,
       "institutions": [
@@ -97741,7 +97772,8 @@
       ],
       "searchTerms": [
         "AVRE AuScope",
-        "AuScope"
+        "AuScope",
+        "AuScope Virtual Research Environment"
       ],
       "authorCount": 1,
       "institutions": [],
@@ -97930,7 +97962,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "AuScope"
+        "AuScope",
+        "Geospatial Geodesy AuScope"
       ],
       "authorCount": 1,
       "institutions": [
@@ -98279,7 +98312,8 @@
       "searchTerms": [
         "AuScope",
         "AuScope VLBI",
-        "Yarragadee VLBI"
+        "Yarragadee VLBI",
+        "Geospatial Geodesy AuScope"
       ],
       "authorCount": 2,
       "institutions": [],
@@ -98428,7 +98462,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Hylogger CSIRO"
+        "Hylogger CSIRO",
+        "National Virtual Core Library"
       ],
       "authorCount": 3,
       "institutions": [
@@ -98458,7 +98493,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Hylogger CSIRO"
+        "Hylogger CSIRO",
+        "National Virtual Core Library"
       ],
       "authorCount": 2,
       "institutions": [
@@ -99057,7 +99093,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "AuScope VLBI"
+        "AuScope VLBI",
+        "Geospatial Geodesy AuScope"
       ],
       "authorCount": 42,
       "institutions": [
@@ -99323,7 +99360,9 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "Mt Pleasant VLBI"
+        "Mt Pleasant VLBI",
+        "National Virtual Core Library",
+        "Geospatial Geodesy AuScope"
       ],
       "authorCount": 0,
       "institutions": [],
@@ -100326,7 +100365,8 @@
         "OpenAlex"
       ],
       "searchTerms": [
-        "EarthByte"
+        "EarthByte",
+        "GPlates"
       ],
       "authorCount": 1,
       "institutions": [],
@@ -100587,6 +100627,1474 @@
       ],
       "publicationDate": "2025-05-01",
       "dateAdded": "2026-12-15"
+    },
+    {
+      "doi": "10.5281/zenodo.25125016",
+      "title": "Code and locked statistical outputs for \"Contrasting thermal–baric hysteresis across supercontinent cycles: 40 Myr magmatic–metamorphic phase locking in collisional orogens and circum-Pacific margin divergence",
+      "authors": "Haoran Dong",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-12-12",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.64898/2026.12.09.772515",
+      "title": "Museomics reveals a non-monophyletic Colpoptera and repeated independent arrivals of Colpopterini in the Caribbean (Hemiptera: Fulgoroidea: Nogodinidae)",
+      "authors": "Jeidy C. Román Irizarry; Dianaliz Feblez Rodriguez; Alfredo Rodriguez Ruiz; Cristian Arvelo Galera; Laura V. Martinez Aponte; Carlos Santos Flores; Timothy J. Colston; Brian W. Bahder; Charles R. Bartlett; Alex R. Van Dam",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "publisher": "openRxiv",
+      "year": 2026,
+      "cited": 0,
+      "type": "preprint",
+      "isOA": "Yes",
+      "subject": "Hemiptera Insect Studies; Orthoptera Research and Taxonomy; Coleoptera Taxonomy and Distribution",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 10,
+      "institutions": [
+        "University of Puerto Rico-Mayaguez",
+        "University of Florida",
+        "University of Delaware",
+        "Museum für Naturkunde Berlin"
+      ],
+      "countries": [
+        "PR",
+        "US",
+        "DE"
+      ],
+      "publicationDate": "2026-12-12",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.25074002",
+      "title": "BioContinuum: Continuous Biogeography and Evolution on a Changing Globe",
+      "authors": "Jorge Avaria‐Llautureo",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "software",
+      "isOA": "Yes",
+      "subject": "Evolution and Paleontology Studies; Plant Diversity and Evolution; Genetic diversity and population structure",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "University of Reading"
+      ],
+      "countries": [
+        "GB"
+      ],
+      "publicationDate": "2026-12-11",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1029/2026gl125814",
+      "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO 2 and Topography",
+      "authors": "Tiantian Shen; Ran Zhang; Junsheng Nie",
+      "journal": "Geophysical Research Letters",
+      "publisher": "American Geophysical Union",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geology and Paleoclimatology Research; Climate variability and models; Tree-ring climate responses",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Institute of Atmospheric Physics",
+        "Lanzhou University"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-12-11",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.6084/m9.figshare.35298211",
+      "title": "GPlates files of the Caribbean reconstruction of van Hinsbergen et al., Gondwana Research (submitted, 2026): The making of the Caribbean Plate",
+      "authors": "Douwe van Hinsbergen; Mélody Philippon; Iain Neill; Jade Sauerbier; Simon Bufféral; Lény Montheil; Goran Andjić; Yamirka Rojas‐Agramonte; Lydian M. Boschman",
+      "journal": "Figshare",
+      "publisher": "Figshare (United Kingdom)",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Tectonic Studies in Latin America; Geological and Geophysical Studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 9,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-12-11",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1017/s0016756826101241",
+      "title": "A GPlates tectonic reconstruction of the western North American margin since the Devonian",
+      "authors": "Andres Felipe Rodriguez Corcho; Sabin Zahirovic; Dene Tarkyth; Michele Anthony; Maria Seton; R. Dietmar Müller; B. M. Eglington; Basil Tikoff; Nicholas Atwood",
+      "journal": "Geological Magazine",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 9,
+      "institutions": [
+        "The University of Sydney",
+        "BHP (Australia)",
+        "University of Saskatchewan",
+        "University of Wisconsin–Madison"
+      ],
+      "countries": [
+        "AU",
+        "CA",
+        "US"
+      ],
+      "publicationDate": "2026-12-10",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.25024893",
+      "title": "plate_model_QC (plateqc): quality control of GPlates plate models, with or without plate boundaries",
+      "authors": "R. Dietmar Müller",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "software",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geomagnetism and Paleomagnetism Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "The University of Sydney"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-12-09",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.22541/essoar.15013565/v1",
+      "title": "Decoupling of Lithospheric Thickness and Topographic Elevation at Mid-Ocean Ridges: A Supply-to-Extension Flux Ratio Perspective",
+      "authors": "Zhiguo Zhang",
+      "journal": "ESS Open Archive",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "preprint",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; High-pressure geophysics and materials; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-12-08",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.24389702",
+      "title": "A Cenozoic Kinematic and Deformation Model of the Tibetan Plateau",
+      "authors": "Chenghao Liu; Shaofeng liu; Ruifeng Zhao; Jingwen Bian; Wenhao Duan; Han Zhang",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "China University of Geosciences (Beijing)"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-11-20",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1016/j.ijppaw.2026.101317",
+      "title": "Transitions between freshwater and marine fishes in the Cryptogonimidae (Digenea: Opisthorchioidea) with redescription, phylogenetic affinities and historical zoogeography of Pseudometadena celebesensis Yamaguti, 1952",
+      "authors": "Erick Arrashy Rudianto; Storm B. Martin; Dwi Haryanti; Gloria Animalesto; Kartika Dewi; Diah Permata Wijayanti",
+      "journal": "International Journal for Parasitology Parasites and Wildlife",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Parasite Biology and Host Interactions; Fish Biology and Ecology Studies; Invertebrate Taxonomy and Ecology",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Diponegoro University",
+        "Murdoch University",
+        "Harry Butler Institute",
+        "National Research and Innovation Agency"
+      ],
+      "countries": [
+        "ID",
+        "AU"
+      ],
+      "publicationDate": "2026-11-07",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1111/jbi.70418",
+      "title": "Biogeographical Patterns in the Worldwide Rissoidae (Mollusca; Gastropoda; Caenogastropoda)",
+      "authors": "Lucrezia Leotta; Elisa Nocella; Giacomo Chiappa; Maria Vittoria Modica; Paolo G. Albano; Bruno Amati; Nicolas Puillandre; Barbara Buge; Mari Heggernes Eilertsen; Jon Anders Kongsrud; Giulia Fassio; Marco Oliverio",
+      "journal": "Journal of Biogeography",
+      "publisher": "Wiley",
+      "year": 2026,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Marine Biology and Ecology Research; Evolution and Paleontology Studies; Invertebrate Taxonomy and Ecology",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 12,
+      "institutions": [
+        "Sapienza University of Rome",
+        "Stazione Zoologica Anton Dohrn",
+        "Centre National de la Recherche Scientifique",
+        "École Pratique des Hautes Études",
+        "Sorbonne Université",
+        "Institut de Systématique, Évolution, Biodiversité",
+        "Muséum national d'Histoire naturelle",
+        "University of Bergen"
+      ],
+      "countries": [
+        "IT",
+        "FR",
+        "NO"
+      ],
+      "publicationDate": "2026-11-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.23653047",
+      "title": "A GPlates tectonic reconstruction of the western North American margin since the Devonian",
+      "authors": "Andres Felipe Rodriguez Corcho; Sabin Zahirovic",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "The University of Sydney"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-10-26",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5061/dryad.z34tmpgxp",
+      "title": "Data from: Latitude-constrained low-¹⁸O magmatism links plate motion to Earth’s hydrosphere–lithosphere cycle",
+      "authors": "Yu Huang; Xiao‐Lei Wang; Ilya N. Bindeman; Christopher J. Spencer; Ross N. Mitchell; Zhiqin Xu",
+      "journal": "DRYAD",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Paleontology and Stratigraphy of Fossils",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 6,
+      "institutions": [
+        "Nanjing University",
+        "University of Oregon",
+        "Queen's University",
+        "Queens University",
+        "Chinese Academy of Sciences"
+      ],
+      "countries": [
+        "CN",
+        "US",
+        "CA",
+        "BD"
+      ],
+      "publicationDate": "2026-10-24",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1016/j.gsf.2026.102484",
+      "title": "Influence of regional tectono-morphic conditions on the geochemical variability of sediments: Insights into late Paleozoic climate transition",
+      "authors": "Gundiga Puttojirao Gurumurthy; Faizan Ahmad Khan; Pauline Sabina Kavali; Aditi Bajpai; Arvind K. Singh; Mahboob Alam; Ayushi Mishra; Mukesh Yadav; Anupam Sharma",
+      "journal": "Geoscience Frontiers",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Elemental Analysis; Paleontology and Stratigraphy of Fossils; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 9,
+      "institutions": [
+        "Birbal Sahni Institute of Palaeosciences",
+        "Academy of Scientific and Innovative Research",
+        "Kyoto University Institute for Chemical Research"
+      ],
+      "countries": [
+        "IN",
+        "JP"
+      ],
+      "publicationDate": "2026-10-20",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.23469650",
+      "title": "GPlates GPML files and Code Package",
+      "authors": "Jiang Zhu",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "book",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Yunnan University"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-10-19",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.23449707",
+      "title": "GPlates GPML files and Code Package",
+      "authors": "Jiang Zhu",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "book",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Yunnan University"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-10-18",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.6084/m9.figshare.c.8718511",
+      "title": "GRID_78 Series: Statistical & Geometric Analysis of Planetary Electromagnetic Anomalies",
+      "authors": "Echo Of Axis",
+      "journal": "Figshare",
+      "publisher": "Figshare (United Kingdom)",
+      "year": 2026,
+      "cited": 0,
+      "type": "supplementary materials",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Earthquake Detection and Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-10-10",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1093/sysbio/syag022",
+      "title": "Phylogenomics and a New Fossil Synthesis Illuminate the Early Evolution of Palms (Arecaceae).",
+      "authors": "Sidonie Bellot; Fabien L Condamine; Kelly K S Matsunaga; Robert J Morley; Santiago Ramirez-Barahona; Ángela Cano; Thomas L P Couvreur; Robyn Cowan; Wolf L Eiserhardt; Benedikt G Kuhnhäuser; Olivier Maurin; Michelle Siros; Félix Forest; Ilia J Leitch; William J Baker",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 3,
+      "type": "",
+      "isOA": "Yes",
+      "subject": "Arecaceae; Phylogeny; Fossils",
+      "sources": [
+        "Europe PMC"
+      ],
+      "searchTerms": [
+        "GPlates"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1029/2026gl125035",
+      "title": "Slab‐Driven Three‐Stage Lithospheric Thinning and Mesozoic Magmatism in South China",
+      "authors": "Yanan Shi; Zengqian Hou; Jason P. Morgan",
+      "journal": "Geophysical Research Letters",
+      "publisher": "American Geophysical Union",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Chinese Academy of Geological Sciences",
+        "Consejo Superior de Investigaciones Científicas",
+        "Institut de Ciències del Mar"
+      ],
+      "countries": [
+        "CN",
+        "ES"
+      ],
+      "publicationDate": "2026-12-07",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.24153517",
+      "title": "Dataset for \"Flexural arch decompression and mantle plume advection: Geodynamics of the Martian Elysium volcanic province\"",
+      "authors": "Songbai Xuan",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Planetary Science and Exploration; Astro and Planetary Science; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Shanghai Astronomical Observatory"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-11-12",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.23429869",
+      "title": "How the Configuration of Two Intermediate Décollements Controls Orogenic Wedge Evolution: Implications for the Kuqa Fold-and-Thrust Belt",
+      "authors": "Jianing Jiang; Songjian Ao",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Institute of Geology and Geophysics"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-10-17",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.6084/m9.figshare.33170036",
+      "title": "Input files and plot scripts.",
+      "authors": "Wei Mao",
+      "journal": "Figshare",
+      "publisher": "Figshare (United Kingdom)",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-08-05",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.59350/kpcd1-pgh78",
+      "title": "Particles in Underworld3",
+      "authors": "Louis N. Moresi",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "other",
+      "isOA": "No",
+      "subject": "Numerical methods in engineering; Advanced Numerical Methods in Computational Mathematics; Fluid Dynamics Simulations and Interactions",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-06-03",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.59350/e7mnf-2gr39",
+      "title": "Particles in Underworld3",
+      "authors": "Louis N. Moresi",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Numerical methods in engineering; Advanced Numerical Methods in Computational Mathematics; Fluid Dynamics Simulations and Interactions",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-06-03",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5281/zenodo.19230231",
+      "title": "Transient Acceleration and Termination of Japan Sea Opening Controlled by Oblique Subduction Induced Slab Window and Mantle Flow",
+      "authors": "Peigen Luo; Zhong-Hai Li",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "European Organization for Nuclear Research",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; High-pressure geophysics and materials",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "University of Chinese Academy of Sciences"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-03-26",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.59350/brqdq-9yq62",
+      "title": "Our Journey from Underworld2 to Underworld3",
+      "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
+      "journal": "",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "other",
+      "isOA": "Yes",
+      "subject": "Scientific Computing and Data Management; Simulation Techniques and Applications; Advanced Software Engineering Methodologies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-03-23",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1029/2025gc012783",
+      "title": "Comparing Slab Viscous Dissipation Under Slab Distributed Weakening and Slab Segmentation Scenarios",
+      "authors": "周文法 Zhou Wenfa; Jiashun Hu; Keqing Li; Ting Yang",
+      "journal": "Geochemistry Geophysics Geosystems",
+      "publisher": "Wiley",
+      "year": 2026,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; earthquake and tectonic studies; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Southern University of Science and Technology",
+        "Guangdong Provincial Key Laboratory of Geophysical High-resolution Imaging Technology"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "publicationDate": "2026-03-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2025-2278-cc1",
+      "title": "Reply on CEC1",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2025,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2025-09-22",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/gmd-2021-367-rc5",
+      "title": "Comment on gmd-2021-367",
+      "authors": "",
+      "journal": "Geoscientific model development",
+      "publisher": "Copernicus Publications",
+      "year": 2022,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Underworld2",
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2022-03-16",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1186/s13034-021-00370-w",
+      "title": "Child witchcraft confessions as an idiom of distress in Sierra Leone; results of a rapid qualitative inquiry and recommendations for mental health interventions.",
+      "authors": "Hélène N C Yoder; Joop T V M de Jong; Wietse A Tol; Joshua A Duncan; Amjata Bayoh; Ria Reis",
+      "journal": "",
+      "publisher": "",
+      "year": 2021,
+      "cited": 4,
+      "type": "",
+      "isOA": "Yes",
+      "subject": "Sierra Leone; Child And Adolescent Mental Health; Child Idiom Of Distress",
+      "sources": [
+        "Europe PMC"
+      ],
+      "searchTerms": [
+        "Underworld2"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.71846/13-wcee-1691",
+      "title": "SEISMIC HAZARD ESTIMTION FROM THE ISOSEISMALS OF THREE GREAT INDIAN EARTHQUAKES",
+      "authors": "Ashwani Kumar; Rajiv JAIN; S. C. Gupta",
+      "journal": "World Conference of Earthquake Engineering",
+      "publisher": "European Centre for Training and Research in Earthquake Engineering",
+      "year": 2026,
+      "cited": 0,
+      "type": "conference paper",
+      "isOA": "Yes",
+      "subject": "Seismic Performance and Analysis; earthquake and tectonic studies; Earthquake and Disaster Impact Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 3,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-12-11",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.3390/su18020806",
+      "title": "The Concept of Multifunctional Social Spaces as a High-Quality Intergenerational Premise: Sustainable Environmental Education Impetus",
+      "authors": "Радушинский Дмитрий Александрович; Alexandra I. Radushinskaya; Ekaterina E. Smirnova",
+      "journal": "Sustainability",
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "year": 2026,
+      "cited": 2,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Environmental and sustainability education; Aging, Elder Care, and Social Issues; Collaborative and Sustainable Housing Initiatives",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 3,
+      "institutions": [
+        "Saint Petersburg Mining University",
+        "St Petersburg University"
+      ],
+      "countries": [
+        "RU"
+      ],
+      "publicationDate": "2026-01-13",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-ac1",
+      "title": "Response to all reviewer and community comments",
+      "authors": "Siavash Ghelichkhan",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Australian National University"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2024-03-30",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-cc1",
+      "title": "Comment on egusphere-2023-2683",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-01-15",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-ec1",
+      "title": "Comment on egusphere-2023-2683",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-01-13",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-rc2",
+      "title": "Comment on egusphere-2023-2683",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2024-01-02",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/egusphere-2023-2683-rc1",
+      "title": "Comment on egusphere-2023-2683",
+      "authors": "",
+      "journal": "",
+      "publisher": "",
+      "year": 2023,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "G-Adopt geodynamic"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2023-12-04",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.3389/feart.2025.1743903",
+      "title": "Future technology strategies for the geoscience sector: insights from STEEP and SWOT analyses",
+      "authors": "Si Woong Bae; Jae-Wook Lee",
+      "journal": "Frontiers in Earth Science",
+      "publisher": "Frontiers Media",
+      "year": 2026,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Engineering and Environmental Studies; Artificial Intelligence Applications; Research, Science, and Academia",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AusGeochem"
+      ],
+      "authorCount": 2,
+      "institutions": [
+        "Korea Institute of Geoscience and Mineral Resources"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "publicationDate": "2026-01-08",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/gchron-2024-26-ac1",
+      "title": "Reply on RC1",
+      "authors": "Murat Taner Tamer",
+      "journal": "Geochronology",
+      "publisher": "Copernicus Publications",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Astro and Planetary Science; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AusGeochem"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Institute of Geology, China Earthquake Administration",
+        "State Key Laboratory of Earthquake Dynamics",
+        "The University of Texas at Austin"
+      ],
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "publicationDate": "2024-12-17",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.5194/gchron-2024-26-ac2",
+      "title": "Reply on RC2",
+      "authors": "Murat Taner Tamer",
+      "journal": "Geochronology",
+      "publisher": "Copernicus Publications",
+      "year": 2024,
+      "cited": 0,
+      "type": "peer review",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AusGeochem"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "Institute of Geology, China Earthquake Administration",
+        "State Key Laboratory of Earthquake Dynamics",
+        "The University of Texas at Austin"
+      ],
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "publicationDate": "2024-12-17",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1016/j.chemgeo.2024.122084",
+      "title": "An improved methodology for high-resolution LA-ICP-MS trace-element fingerprinting of tephra layers: Insights from the Upper and Lower Nariokotome Tuffs, Turkana Basin, Kenya",
+      "authors": "Saini Samim; Hayden B. Dalton; Janet Hergt; Alan Greig; David Phillips",
+      "journal": "Chemical Geology",
+      "publisher": "Elsevier BV",
+      "year": 2024,
+      "cited": 5,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geological and Geochemical Analysis; Analytical chemistry methods development; Cultural Heritage Materials Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AusGeochem"
+      ],
+      "authorCount": 5,
+      "institutions": [
+        "The University of Melbourne"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2024-04-06",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/85p9-7j30",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/kv9s-jm97",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/gfza-1561",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/rsff-kk74",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/95t8-2d36",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/j7jj-z689",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25919/cpnz-v569",
+      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
+      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
+      "journal": "CSIRO",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 4,
+      "institutions": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2026-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.26182/5b6d0a4986fe6",
+      "title": "Defining a base metal mineral systems footprint in the Edmund Basin of the Capricorn Orogen, Western Australia",
+      "authors": "Heta Lampinen",
+      "journal": "UWA Profiles and Research Repository (UWA)",
+      "publisher": "The University of Western Australia",
+      "year": 2018,
+      "cited": 1,
+      "type": "dissertation",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Geological and Geochemical Analysis; Geological Modeling and Analysis",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 1,
+      "institutions": [
+        "The University of Western Australia"
+      ],
+      "countries": [
+        "AU"
+      ],
+      "publicationDate": "2018-01-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2010n148",
+      "title": "Preview Number 148",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2010,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library",
+        "Geospatial Geodesy AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2010-10-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2009n142",
+      "title": "Preview Number 142",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2009,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2009-10-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2008n137",
+      "title": "Preview Number 137",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2008,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Research, Science, and Academia; Geological Studies and Exploration; Geotourism and Geoheritage Conservation",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2008-12-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2008n135",
+      "title": "Preview Number 135",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2008,
+      "cited": 0,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Non-Destructive Testing Techniques",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "National Virtual Core Library"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2008-08-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.25504/fairsharing.df2016",
+      "title": "FAIRsharing record for: AuScope Discovery Portal",
+      "authors": "FAIRsharing Team",
+      "journal": "FAIRsharing.org",
+      "publisher": "",
+      "year": 2026,
+      "cited": 0,
+      "type": "dataset",
+      "isOA": "Yes",
+      "subject": "Research Data Management Practices; Environmental Monitoring and Data Management; Scientific Computing and Data Management",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "AuScope Discovery Portal"
+      ],
+      "authorCount": 1,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2026-03-09",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2007n130",
+      "title": "Preview Number 130",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2007,
+      "cited": 1,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "Geochemistry and Geologic Mapping; Mining and Resource Management; Mining Techniques and Economics",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Geospatial Geodesy AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2007-10-01",
+      "dateAdded": "2026-12-16"
+    },
+    {
+      "doi": "10.1071/pvv2007n126",
+      "title": "Preview Number 126",
+      "authors": "",
+      "journal": "Preview",
+      "publisher": "Taylor & Francis",
+      "year": 2007,
+      "cited": 3,
+      "type": "article",
+      "isOA": "Yes",
+      "subject": "",
+      "sources": [
+        "OpenAlex"
+      ],
+      "searchTerms": [
+        "Geospatial Geodesy AuScope"
+      ],
+      "authorCount": 0,
+      "institutions": [],
+      "countries": [],
+      "publicationDate": "2007-02-01",
+      "dateAdded": "2026-12-16"
     }
   ]
 }
