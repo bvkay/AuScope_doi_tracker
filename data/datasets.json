@@ -1,8 +1,8 @@
 {
   "metadata": {
     "type": "datasets",
-    "last_updated": "2026-12-16T21:55:48.931Z",
-    "total_count": 481
+    "last_updated": "2026-12-21T10:06:02.608Z",
+    "total_count": 492
   },
   "records": [
     {
@@ -1502,6 +1502,14 @@
       "type": "Seismic Network"
     },
     {
+      "code": "8J",
+      "name": "Darwin Building project",
+      "year": 2026,
+      "doi": "10.7914/31hh-z815",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
       "code": "8K",
       "name": "COPA HPS / Capricorn Orogen High-density Passive-Source Array.",
       "year": 2014,
@@ -1559,8 +1567,8 @@
     },
     {
       "code": "DB",
-      "name": "",
-      "year": 1970,
+      "name": "Darwin Building project",
+      "year": 2026,
       "doi": "",
       "platform": "AusPass",
       "type": "Seismic Network"
@@ -1578,6 +1586,14 @@
       "name": "Australian Semi-Permanent Support Network (MATE)",
       "year": 2024,
       "doi": "10.7914/6e8t-6g37",
+      "platform": "AusPass",
+      "type": "Seismic Network"
+    },
+    {
+      "code": "OZ",
+      "name": "",
+      "year": 1976,
+      "doi": "",
       "platform": "AusPass",
       "type": "Seismic Network"
     },
@@ -1758,7 +1774,7 @@
       "subset": "MT",
       "type": "Dataset",
       "nciUuid": "f8997_0863_2025_2932",
-      "childCount": 9,
+      "childCount": 10,
       "parentDoi": "10.25914/f01x-b211"
     },
     {
@@ -2058,7 +2074,7 @@
       "subset": "MT",
       "type": "Dataset",
       "nciUuid": "f6927_1326_1825_9168",
-      "childCount": 2,
+      "childCount": 3,
       "parentDoi": "10.25914/rgpm-7528"
     },
     {
@@ -2086,6 +2102,42 @@
       "parentDoi": "10.25914/zgt4-y006"
     },
     {
+      "doi": "10.25914/td69-eq92",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Level-3 products)",
+      "authors": "AuScope",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f4583_1848_9943_2953",
+      "childCount": 2,
+      "parentDoi": "10.25914/sv5r-zw68"
+    },
+    {
+      "doi": "10.25914/arwp-q219",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Level-3 3D resistivity model 1)",
+      "authors": "Kay, Ben, Graham Heinson, Liu, Ying, Boren, Goran",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f0816_7992_3812_2983",
+      "childCount": 0,
+      "parentDoi": "10.25914/td69-eq92"
+    },
+    {
+      "doi": "10.25914/htcq-3537",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Level-3 3D resistivity model 2)",
+      "authors": "Kay, Ben, Graham Heinson, Liu, Ying, Boren, Goran",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f6109_0907_6812_8088",
+      "childCount": 0,
+      "parentDoi": "10.25914/td69-eq92"
+    },
+    {
       "doi": "10.25914/2q8x-4575",
       "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Packed raw LEMI-423 time-series archive)",
       "authors": "Kay, Ben, Graham Heinson, Boren, Goran",
@@ -2096,6 +2148,78 @@
       "nciUuid": "f4091_8709_6088_7936",
       "childCount": 0,
       "parentDoi": "10.25914/sv5r-zw68"
+    },
+    {
+      "doi": "10.25914/kzkm-tf40",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25",
+      "authors": "Kay, Ben, Graham Heinson, Boren, Goran, Bizhani, Hamid",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f3354_7101_7101_4737",
+      "childCount": 3,
+      "parentDoi": "10.25914/rgpm-7528"
+    },
+    {
+      "doi": "10.25914/m8n6-n160",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25 (Level-2 products)",
+      "authors": "",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f6220_2671_1106_5343",
+      "childCount": 1,
+      "parentDoi": "10.25914/kzkm-tf40"
+    },
+    {
+      "doi": "10.25914/wcz0-e380",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25 (Level-2 EDI products)",
+      "authors": "Kay, Ben, Graham Heinson, Boren, Goran, Bizhani, Hamid",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f9239_5932_2263_6353",
+      "childCount": 0,
+      "parentDoi": "10.25914/m8n6-n160"
+    },
+    {
+      "doi": "10.25914/ymct-3m80",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25 (Level-3 products)",
+      "authors": "AuScope",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f6998_2212_9243_0257",
+      "childCount": 1,
+      "parentDoi": "10.25914/kzkm-tf40"
+    },
+    {
+      "doi": "10.25914/seed-2685",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25 (Level-3 3D resistivity model)",
+      "authors": "Graham Heinson, Bizhani, Hamid, Kay, Ben, Boren, Goran",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f3679_8450_6601_7908",
+      "childCount": 0,
+      "parentDoi": "10.25914/ymct-3m80"
+    },
+    {
+      "doi": "10.25914/xag4-vq72",
+      "name": "Magnetotelluric survey of the Vulcan IOCG Prospect extension, South Australia, 2024-25 (Packed raw LEMI-423 time-series archive)",
+      "authors": "Kay, Ben, Graham Heinson, Boren, Goran, Bizhani, Hamid",
+      "year": 2026,
+      "platform": "NCI",
+      "subset": "MT",
+      "type": "Dataset",
+      "nciUuid": "f0330_9488_9437_1737",
+      "childCount": 0,
+      "parentDoi": "10.25914/kzkm-tf40"
     },
     {
       "doi": "10.25914/zt3m-vv79",
