@@ -1,11 +1,11 @@
 {
   "metadata": {
     "type": "publications",
-    "last_updated": "2026-12-22T09:03:35.929Z",
-    "total_count": 3544,
-    "evidence_updated": "2026-12-21T10:21:13.636Z",
-    "consolidated": "2026-12-21T10:21:13.762Z",
-    "dates_enriched": "2026-12-21T10:06:47.381Z",
+    "last_updated": "2026-12-22T10:28:08.351Z",
+    "total_count": 3473,
+    "evidence_updated": "2026-12-22T10:28:13.940Z",
+    "consolidated": "2026-12-22T10:28:14.081Z",
+    "dates_enriched": "2026-12-22T09:11:27.517Z",
     "search_updated": "2026-12-22T09:03:35.929Z"
   },
   "records": [
@@ -3814,6 +3814,7 @@
       "evidence": "text-attributed",
       "evidenceDetail": "text scan (tier1)",
       "relatedDois": [
+        "10.48550/arxiv.2209.15298",
         "10.48550/arxiv.2209.15298",
         "10.48550/arxiv.2209.15298",
         "10.48550/arxiv.2209.15298",
@@ -14553,7 +14554,7 @@
         "AU"
       ],
       "authorCount": 5,
-      "evidence": "candidate",
+      "evidence": "text-attributed",
       "evidenceDetail": "text scan (tier1)",
       "relatedDois": [
         "10.1081/22020586.2010.12041826",
@@ -75763,7 +75764,7 @@
       ],
       "dateAdded": "2026-09-14",
       "evidence": "text-infrastructure",
-      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/1e_2013, 10.7914/sn/1f_2009, 10.7914/sn/1g_2008 (+19 more)"
+      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/1e_2013, 10.7914/sn/1f_2009, 10.7914/sn/1g_2008 (+17 more)"
     },
     {
       "doi": "10.1785/0120250054",
@@ -75786,7 +75787,7 @@
       ],
       "dateAdded": "2026-09-14",
       "evidence": "text-infrastructure",
-      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/1h_2010, 10.7914/sn/1k_2013, 10.7914/sn/1p_2011 (+16 more)"
+      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/1h_2010, 10.7914/sn/1k_2013, 10.7914/sn/1p_2011 (+14 more)"
     },
     {
       "doi": "10.1785/0220250316",
@@ -75871,6 +75872,7 @@
       "evidence": "text-infrastructure",
       "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/2p_2020, 10.7914/sn/5g_2018, 10.7914/sn/s1",
       "relatedDois": [
+        "10.59350/h4nph-she37",
         "10.59350/h4nph-she37",
         "10.59350/h4nph-she37",
         "10.59350/h4nph-she37",
@@ -76059,8 +76061,7 @@
         "AusPass data citation"
       ],
       "dateAdded": "2026-09-14",
-      "evidence": "text-infrastructure",
-      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/6c_2015"
+      "evidence": "keyword"
     },
     {
       "doi": "10.1007/s12040-025-02560-y",
@@ -76212,6 +76213,7 @@
       "evidence": "text-infrastructure",
       "evidenceDetail": "cites AuScope dataset DOI: 10.25914/5eaa30cc934d0",
       "relatedDois": [
+        "10.5281/zenodo.11100591",
         "10.5281/zenodo.11100591",
         "10.5281/zenodo.11100591",
         "10.5281/zenodo.11100591",
@@ -79933,6 +79935,7 @@
         "10.1016/j.gexplo.2026.108284",
         "10.1016/j.gexplo.2026.108284",
         "10.1016/j.gexplo.2026.108284",
+        "10.1016/j.gexplo.2026.108284",
         "10.1016/j.gexplo.2026.108284"
       ]
     },
@@ -80382,7 +80385,7 @@
       ],
       "publicationDate": "2023-01-03",
       "dateAdded": "2026-11-13",
-      "evidence": "text-attributed",
+      "evidence": "keyword",
       "relatedDois": [
         "10.1130/g50833.1",
         "10.1130/g50833.1",
@@ -87797,7 +87800,9 @@
         "10.1017/s0016756826101241",
         "10.1017/s0016756826101241",
         "10.5281/zenodo.23653047",
-        "10.1017/s0016756826101241"
+        "10.1017/s0016756826101241",
+        "10.1017/s0016756826101241",
+        "10.5281/zenodo.23653047"
       ]
     },
     {
@@ -88083,6 +88088,8 @@
       "dateAdded": "2026-11-13",
       "evidence": "keyword",
       "relatedDois": [
+        "10.5281/zenodo.23469650",
+        "10.5281/zenodo.23449707",
         "10.5281/zenodo.23469650",
         "10.5281/zenodo.23449707",
         "10.5281/zenodo.23469650",
@@ -88712,13 +88719,14 @@
       "countries": [],
       "publicationDate": "2026-08-09",
       "dateAdded": "2026-11-13",
-      "evidence": "keyword",
+      "evidence": "text-software",
       "relatedDois": [
         "10.59350/brqdq-9yq62",
         "10.59350/c32d9-qrd18",
         "10.59350/c32d9-qrd18",
         "10.59350/brqdq-9yq62",
         "10.59350/c32d9-qrd18",
+        "10.59350/brqdq-9yq62",
         "10.59350/brqdq-9yq62",
         "10.59350/brqdq-9yq62",
         "10.59350/brqdq-9yq62",
@@ -90474,6 +90482,8 @@
         "10.59350/kpcd1-pgh78",
         "10.59350/e7mnf-2gr39",
         "10.59350/kpcd1-pgh78",
+        "10.59350/e7mnf-2gr39",
+        "10.59350/kpcd1-pgh78",
         "10.59350/e7mnf-2gr39"
       ]
     },
@@ -90717,8 +90727,7 @@
         "AusPass data citation"
       ],
       "dateAdded": "2026-11-17",
-      "evidence": "text-infrastructure",
-      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/4n_2017"
+      "evidence": "keyword"
     },
     {
       "doi": "10.1029/2011jb008535",
@@ -100171,27 +100180,6 @@
       "evidence": "keyword"
     },
     {
-      "doi": "10.59350/h4nph-she37",
-      "title": "Australia surprised by moderate quake, but rumbling is not unusual",
-      "authors": "Caroline Eakin; Meghan S. Miller",
-      "journal": "",
-      "publisher": "Front Matter",
-      "year": null,
-      "cited": 0,
-      "type": "posted content",
-      "isOA": "Unknown",
-      "subject": "",
-      "sources": [
-        "Crossref"
-      ],
-      "searchTerms": [
-        "AusPass data citation"
-      ],
-      "dateAdded": "2026-12-21",
-      "evidence": "text-infrastructure",
-      "evidenceDetail": "cites AuScope dataset DOI: 10.7914/sn/5g_2018, 10.7914/sn/s1"
-    },
-    {
       "doi": "10.5281/zenodo.25462202",
       "title": "Code Package and GPlates GPML files",
       "authors": "Jiang Zhu",
@@ -100216,37 +100204,8 @@
         "CN"
       ],
       "publicationDate": "2026-12-20",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.25456426",
-      "title": "Supporting data for: \"Post-20 Ma quantitative kinematic reconstruction of the Albano-Hellenides: Implications for East Mediterranean geodynamics\"",
-      "authors": "Fabio Feriozzi; Eline Le Breton; Fabio Speranza; Claudio Faccenna; Gaia Siravo",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies Worldwide; Geological and Geophysical Studies; earthquake and tectonic studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "Istituto Nazionale di Geofisica e Vulcanologia",
-        "Université de Rennes",
-        "Roma Tre University"
-      ],
-      "countries": [
-        "IT",
-        "FR"
-      ],
-      "publicationDate": "2026-12-20",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.1029/2026gl126003",
@@ -100275,7 +100234,8 @@
         "US"
       ],
       "publicationDate": "2026-12-18",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.1038/s41467-026-80069-8",
@@ -100307,7 +100267,8 @@
         "GB"
       ],
       "publicationDate": "2026-12-18",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.1038/s41467-026-79930-7",
@@ -100344,7 +100305,8 @@
         "DE"
       ],
       "publicationDate": "2026-12-18",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.31223/x5rv64",
@@ -100376,7 +100338,8 @@
         "FR"
       ],
       "publicationDate": "2026-12-16",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.5281/zenodo.25263157",
@@ -100399,7 +100362,8 @@
       "institutions": [],
       "countries": [],
       "publicationDate": "2026-12-16",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.31223/x5xn8c",
@@ -100436,7 +100400,8 @@
         "DE"
       ],
       "publicationDate": "2026-12-16",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.1038/s41598-026-83909-1",
@@ -100467,7 +100432,8 @@
         "NG"
       ],
       "publicationDate": "2026-12-15",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.5281/zenodo.25230026",
@@ -100494,7 +100460,8 @@
         "ES"
       ],
       "publicationDate": "2026-12-15",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.3390/geosciences16120532",
@@ -100521,136 +100488,8 @@
         "US"
       ],
       "publicationDate": "2026-12-14",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.25198859",
-      "title": "Has the East Asian Palaeoendemic Plant 'Museum' Moved Through Time?",
-      "authors": "Xin Luo; Pingxing Zhang; Ying Liu; Alex Farnsworth; Jianhua Jin; Wanyi Zhao; Kunshan Bao; Qiuchi Wan; Xinkai Wu; Robert A. Spicer; Xiaoyan Liu",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Species Distribution and Climate Change; Plant Diversity and Evolution; Botany and Plant Ecology Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 11,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-12-14",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.25125016",
-      "title": "Code and locked statistical outputs for \"Contrasting thermal–baric hysteresis across supercontinent cycles: 40 Myr magmatic–metamorphic phase locking in collisional orogens and circum-Pacific margin divergence",
-      "authors": "Haoran Dong",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Paleontology and Stratigraphy of Fossils",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-12-12",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.6084/m9.figshare.35298211",
-      "title": "GPlates files of the Caribbean reconstruction of van Hinsbergen et al., Gondwana Research (submitted, 2026): The making of the Caribbean Plate",
-      "authors": "Douwe van Hinsbergen; Mélody Philippon; Iain Neill; Jade Sauerbier; Simon Bufféral; Lény Montheil; Goran Andjić; Yamirka Rojas‐Agramonte; Lydian M. Boschman",
-      "journal": "Figshare",
-      "publisher": "Figshare (United Kingdom)",
-      "year": 2026,
-      "cited": 2,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Tectonic Studies in Latin America; Geological and Geophysical Studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 9,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-12-11",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1017/s0016756826101241",
-      "title": "A GPlates tectonic reconstruction of the western North American margin since the Devonian",
-      "authors": "Andres Felipe Rodriguez Corcho; Sabin Zahirovic; Dene Tarkyth; Michele Anthony; Maria Seton; R. Dietmar Müller; B. M. Eglington; Basil Tikoff; Nicholas Atwood",
-      "journal": "Geological Magazine",
-      "publisher": "Cambridge University Press",
-      "year": 2026,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates",
-        "Simulation Analysis Modelling AuScope"
-      ],
-      "authorCount": 9,
-      "institutions": [
-        "The University of Sydney",
-        "BHP (Australia)",
-        "University of Saskatchewan",
-        "University of Wisconsin–Madison"
-      ],
-      "countries": [
-        "AU",
-        "CA",
-        "US"
-      ],
-      "publicationDate": "2026-12-10",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.24389702",
-      "title": "A Cenozoic Kinematic and Deformation Model of the Tibetan Plateau",
-      "authors": "Chenghao Liu; Shaofeng liu; Ruifeng Zhao; Jingwen Bian; Wenhao Duan; Han Zhang",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "China University of Geosciences (Beijing)"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-11-20",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.3390/min16111202",
@@ -100677,168 +100516,8 @@
         "SA"
       ],
       "publicationDate": "2026-11-19",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.23856869",
-      "title": "Life on the Moving Map: 540 Million Years of Animal Fossils on the Drifting Continents, from the Paleobiology Database and the PALEOMAP Plate Model",
-      "authors": "Tristan Hotham",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Paleontology and Stratigraphy of Fossils; Evolution and Paleontology Studies; Paleontology and Evolutionary Biology",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-10-31",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.23653047",
-      "title": "A GPlates tectonic reconstruction of the western North American margin since the Devonian",
-      "authors": "Andres Felipe Rodriguez Corcho; Sabin Zahirovic",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geological and Geophysical Studies; Geological Studies and Exploration",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "The University of Sydney"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-10-26",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5061/dryad.z34tmpgxp",
-      "title": "Data from: Latitude-constrained low-¹⁸O magmatism links plate motion to Earth’s hydrosphere–lithosphere cycle",
-      "authors": "Yu Huang; Xiao‐Lei Wang; Ilya N. Bindeman; Christopher J. Spencer; Ross N. Mitchell; Zhiqin Xu",
-      "journal": "DRYAD",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geochemical Analysis; Geochemistry and Elemental Analysis; Paleontology and Stratigraphy of Fossils",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 6,
-      "institutions": [
-        "Nanjing University",
-        "University of Oregon",
-        "Queen's University",
-        "Queens University",
-        "Chinese Academy of Sciences"
-      ],
-      "countries": [
-        "CN",
-        "US",
-        "CA",
-        "BD"
-      ],
-      "publicationDate": "2026-10-24",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.23469650",
-      "title": "GPlates GPML files and Code Package",
-      "authors": "Jiang Zhu",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "book",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Yunnan University"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-10-19",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.23449707",
-      "title": "GPlates GPML files and Code Package",
-      "authors": "Jiang Zhu",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "book",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies; Geological and Geochemical Analysis; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Yunnan University"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-10-18",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.6084/m9.figshare.c.8718511",
-      "title": "GRID_78 Series: Statistical & Geometric Analysis of Planetary Electromagnetic Anomalies",
-      "authors": "Echo Of Axis",
-      "journal": "Figshare",
-      "publisher": "Figshare (United Kingdom)",
-      "year": 2026,
-      "cited": 0,
-      "type": "supplementary materials",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geological and Geophysical Studies; Earthquake Detection and Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "GPlates"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-10-10",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
       "doi": "10.20935/acadeps8692",
@@ -100872,1522 +100551,44 @@
         "AU"
       ],
       "publicationDate": "2026-12-18",
-      "dateAdded": "2026-12-21"
+      "dateAdded": "2026-12-21",
+      "evidence": "keyword"
     },
     {
-      "doi": "10.5281/zenodo.24153517",
-      "title": "Dataset for \"Flexural arch decompression and mantle plume advection: Geodynamics of the Martian Elysium volcanic province\"",
-      "authors": "Songbai Xuan",
+      "doi": "10.5281/zenodo.19843232",
+      "title": "Best Practices: PIDs for Instruments",
+      "authors": "Siobhann McCafferty; David Poger; Yvette Wharton; Chris Seal; Robin Burgess; Erin Kenna; Angus Nixon",
       "journal": "Zenodo (CERN European Organization for Nuclear Research)",
       "publisher": "European Organization for Nuclear Research",
       "year": 2026,
       "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Planetary Science and Exploration; Astro and Planetary Science; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Chinese Academy of Sciences",
-        "Shanghai Astronomical Observatory"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-11-12",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.23429869",
-      "title": "How the Configuration of Two Intermediate Décollements Controls Orogenic Wedge Evolution: Implications for the Kuqa Fold-and-Thrust Belt",
-      "authors": "Jianing Jiang; Songjian Ao",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies; Geological and Geophysical Studies Worldwide; earthquake and tectonic studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Chinese Academy of Sciences",
-        "Institute of Geology and Geophysics"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-10-17",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.6084/m9.figshare.33170036",
-      "title": "Input files and plot scripts.",
-      "authors": "Wei Mao",
-      "journal": "Figshare",
-      "publisher": "Figshare (United Kingdom)",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Geological and Geophysical Studies; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-08-05",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.59350/kpcd1-pgh78",
-      "title": "Particles in Underworld3",
-      "authors": "Louis N. Moresi",
-      "journal": "",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "other",
-      "isOA": "No",
-      "subject": "Numerical methods in engineering; Advanced Numerical Methods in Computational Mathematics; Fluid Dynamics Simulations and Interactions",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-06-03",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.59350/e7mnf-2gr39",
-      "title": "Particles in Underworld3",
-      "authors": "Louis N. Moresi",
-      "journal": "",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "other",
-      "isOA": "Yes",
-      "subject": "Numerical methods in engineering; Advanced Numerical Methods in Computational Mathematics; Fluid Dynamics Simulations and Interactions",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-06-03",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5281/zenodo.19230231",
-      "title": "Transient Acceleration and Termination of Japan Sea Opening Controlled by Oblique Subduction Induced Slab Window and Mantle Flow",
-      "authors": "Peigen Luo; Zhong-Hai Li",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geological and Geophysical Studies; earthquake and tectonic studies; High-pressure geophysics and materials",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "University of Chinese Academy of Sciences"
-      ],
-      "countries": [
-        "CN"
-      ],
-      "publicationDate": "2026-03-26",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.59350/brqdq-9yq62",
-      "title": "Our Journey from Underworld2 to Underworld3",
-      "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
-      "journal": "",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "other",
-      "isOA": "Yes",
-      "subject": "Scientific Computing and Data Management; Simulation Techniques and Applications; Advanced Software Engineering Methodologies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-03-23",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2025-2278-cc1",
-      "title": "Reply on CEC1",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2025,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2025-09-22",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/gmd-2021-367-rc5",
-      "title": "Comment on gmd-2021-367",
-      "authors": "",
-      "journal": "Geoscientific model development",
-      "publisher": "Copernicus Publications",
-      "year": 2022,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Underworld2",
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2022-03-16",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1186/s13034-021-00370-w",
-      "title": "Child witchcraft confessions as an idiom of distress in Sierra Leone; results of a rapid qualitative inquiry and recommendations for mental health interventions.",
-      "authors": "Hélène N C Yoder; Joop T V M de Jong; Wietse A Tol; Joshua A Duncan; Amjata Bayoh; Ria Reis",
-      "journal": "",
-      "publisher": "",
-      "year": 2021,
-      "cited": 4,
-      "type": "",
-      "isOA": "Yes",
-      "subject": "Sierra Leone; Child And Adolescent Mental Health; Child Idiom Of Distress",
-      "sources": [
-        "Europe PMC"
-      ],
-      "searchTerms": [
-        "Underworld2"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.3390/su18020806",
-      "title": "The Concept of Multifunctional Social Spaces as a High-Quality Intergenerational Premise: Sustainable Environmental Education Impetus",
-      "authors": "Радушинский Дмитрий Александрович; Alexandra I. Radushinskaya; Ekaterina E. Smirnova",
-      "journal": "Sustainability",
-      "publisher": "Multidisciplinary Digital Publishing Institute",
-      "year": 2026,
-      "cited": 3,
       "type": "article",
       "isOA": "Yes",
-      "subject": "Environmental and sustainability education; Aging, Elder Care, and Social Issues; Collaborative and Sustainable Housing Initiatives",
+      "subject": "Research Data Management Practices; Library Science and Information Systems; Grey Literature, Research Information Systems and Repositories",
       "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 3,
-      "institutions": [
-        "Saint Petersburg Mining University",
-        "St Petersburg University"
-      ],
-      "countries": [
-        "RU"
-      ],
-      "publicationDate": "2026-01-13",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2683-ac1",
-      "title": "Response to all reviewer and community comments",
-      "authors": "Siavash Ghelichkhan",
-      "journal": "",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Australian National University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2024-03-30",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2683-cc1",
-      "title": "Comment on egusphere-2023-2683",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2024-01-15",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2683-ec1",
-      "title": "Comment on egusphere-2023-2683",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2024-01-13",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2683-rc2",
-      "title": "Comment on egusphere-2023-2683",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2024-01-02",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2683-rc1",
-      "title": "Comment on egusphere-2023-2683",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2023,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "High-pressure geophysics and materials; Advanced Numerical Methods in Computational Mathematics; Seismic Imaging and Inversion Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "G-Adopt geodynamic",
-        "Characterisation AuScope",
-        "Simulation Analysis Modelling AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2023-12-04",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.3389/feart.2025.1743903",
-      "title": "Future technology strategies for the geoscience sector: insights from STEEP and SWOT analyses",
-      "authors": "Si Woong Bae; Jae-Wook Lee",
-      "journal": "Frontiers in Earth Science",
-      "publisher": "Frontiers Media",
-      "year": 2026,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Engineering and Environmental Studies; Artificial Intelligence Applications; Research, Science, and Academia",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "AusGeochem"
-      ],
-      "authorCount": 2,
-      "institutions": [
-        "Korea Institute of Geoscience and Mineral Resources"
-      ],
-      "countries": [
-        "KR"
-      ],
-      "publicationDate": "2026-01-08",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/gchron-2024-26-ac1",
-      "title": "Reply on RC1",
-      "authors": "Murat Taner Tamer",
-      "journal": "Geochronology",
-      "publisher": "Copernicus Publications",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "AusGeochem"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Institute of Geology, China Earthquake Administration",
-        "State Key Laboratory of Earthquake Dynamics",
-        "The University of Texas at Austin"
-      ],
-      "countries": [
-        "CN",
-        "US"
-      ],
-      "publicationDate": "2024-12-17",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.5194/gchron-2024-26-ac2",
-      "title": "Reply on RC2",
-      "authors": "Murat Taner Tamer",
-      "journal": "Geochronology",
-      "publisher": "Copernicus Publications",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "AusGeochem"
-      ],
-      "authorCount": 1,
-      "institutions": [
-        "Institute of Geology, China Earthquake Administration",
-        "State Key Laboratory of Earthquake Dynamics",
-        "The University of Texas at Austin"
-      ],
-      "countries": [
-        "CN",
-        "US"
-      ],
-      "publicationDate": "2024-12-17",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/85p9-7j30",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/kv9s-jm97",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/gfza-1561",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/rsff-kk74",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Geochemistry and Geologic Mapping; Mineralogy and Gemology Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/95t8-2d36",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/j7jj-z689",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25919/cpnz-v569",
-      "title": "A Standard Metadata Template for Representing Mineral Spectral Reference Samples",
-      "authors": "Anusuriya Devaraju; Carsten Laukamp; Tina D. Shelton; Anusree Ramachandran Menon",
-      "journal": "CSIRO",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Mineralogy and Gemology Studies; Geochemistry and Geologic Mapping",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Commonwealth Scientific and Industrial Research Organisation"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-01-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2010n148",
-      "title": "Preview Number 148",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2010,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library",
-        "Geospatial Geodesy AuScope",
-        "Earth Imaging Sounding AuScope",
-        "Earth Composition Evolution AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2010-10-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2010n146",
-      "title": "Preview Number 146",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2010,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library",
-        "Geospatial Geodesy AuScope",
-        "Earth Imaging Sounding AuScope",
-        "Earth Composition Evolution AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2010-06-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2009n142",
-      "title": "Preview Number 142",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2009,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2009-10-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2008n137",
-      "title": "Preview Number 137",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2008,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Research, Science, and Academia; Geological Studies and Exploration; Geotourism and Geoheritage Conservation",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2008-12-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2008n135",
-      "title": "Preview Number 135",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2008,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Non-Destructive Testing Techniques",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "National Virtual Core Library",
-        "International Collaboration AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2008-08-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.25504/fairsharing.df2016",
-      "title": "FAIRsharing record for: AuScope Discovery Portal",
-      "authors": "FAIRsharing Team",
-      "journal": "FAIRsharing.org",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Research Data Management Practices; Environmental Monitoring and Data Management; Scientific Computing and Data Management",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "AuScope Discovery Portal"
-      ],
-      "authorCount": 1,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-03-09",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.48550/arxiv.2209.15298",
-      "title": "GENESIS: Co-location of Geodetic Techniques in Space",
-      "authors": "Pacôme Delva; Zuheir Altamimi; Alejandro Blazquez; Mathis Bloßfeld; Johannes Böhm; Pascal Bonnefond; Jean‐Paul Boy; Sean Bruinsma; Grzegorz Bury; Miltiadis Chatzinikos; Alexandre Couhert; Clément Courde; Rolf Dach; Véronique Dehant; Simone Dell’Agnello; Gunnar Elgered; Werner Enderle; Pierre Exertier; Susanne Glaser; Rüdiger Haas; Wen Huang; Urs Hugentobler; Adrian Jäggi; Özgür Karatekin; F. G. Lemoine; C. Le Poncin-Lafitte; Susanne Lunz; Benjamin Männel; Flavien Mercier; Laurent Métivier; Benoît Meyssignac; Jürgen Müller; Axel Nothnagel; Felix Perosanz; Roelof Rietbroek; Markus Rothacher; Hakan Sert; Krzysztof Sośnica; Paride Testani; Javier Ventura‐Traveset; Gilles Wautelet; Radosław Zajdel",
-      "journal": "Flanders Marine Institute (Flanders Marine Institute)",
-      "publisher": "Flanders Marine Institute",
-      "year": 2022,
-      "cited": 1,
-      "type": "preprint",
-      "isOA": "Yes",
-      "subject": "GNSS positioning and interference; Geophysics and Gravity Measurements; Geophysics and Sensor Technology",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Geospatial Geodesy AuScope",
-        "Simulation Analysis Modelling AuScope",
-        "International Collaboration AuScope"
-      ],
-      "authorCount": 42,
-      "institutions": [
-        "Centre National de la Recherche Scientifique",
-        "Observatoire de Paris",
-        "Sorbonne Université",
-        "Systèmes de Référence Temps-Espace",
-        "Laboratoire Temps Espace",
-        "Institut de physique du globe de Paris",
-        "Université Paris Cité",
-        "Université Toulouse III - Paul Sabatier",
-        "Centre National d'Études Spatiales",
-        "Laboratoire d’Études en Géophysique et Océanographie Spatiales",
-        "Université de Toulouse",
-        "Technical University of Munich",
-        "TU Wien",
-        "Institut Terre & Environnement de Strasbourg",
-        "Université de Strasbourg",
-        "Géosciences Environnement Toulouse",
-        "Wrocław University of Environmental and Life Sciences",
-        "Université Côte d'Azur",
-        "Observatoire de la Côte d’Azur",
-        "Géoazur",
-        "Institut de Recherche pour le Développement",
-        "University of Bern",
-        "Royal Observatory of Belgium",
-        "Istituto Nazionale di Fisica Nucleare",
-        "Istituto Nazionale di Fisica Nucleare, Laboratori Nazionali di Frascati",
-        "Chalmers University of Technology",
-        "European Space Operations Centre",
-        "GFZ Helmholtz Centre for Geosciences",
-        "Goddard Space Flight Center",
-        "Leibniz University Hannover",
-        "International Institute for Geo-Information Science and Earth Observation",
-        "ETH Zurich",
-        "Institute of Geodesy and Photogrammetry",
-        "European Space Agency",
-        "University of Liège"
-      ],
-      "countries": [
-        "FR",
-        "DE",
-        "AT",
-        "PL",
-        "CH",
-        "BE",
-        "IT",
-        "SE",
-        "US",
-        "NL"
-      ],
-      "publicationDate": "2022-09-30",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2007n130",
-      "title": "Preview Number 130",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2007,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geochemistry and Geologic Mapping; Mining and Resource Management; Mining Techniques and Economics",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Geospatial Geodesy AuScope",
-        "Earth Imaging Sounding AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2007-10-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2007n126",
-      "title": "Preview Number 126",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2007,
-      "cited": 3,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Geospatial Geodesy AuScope",
-        "Earth Sampling AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2007-02-01",
-      "dateAdded": "2026-12-21"
-    },
-    {
-      "doi": "10.1071/pvv2009n140",
-      "title": "Preview Number 140",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2009,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Earth Imaging Sounding AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2009-06-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1016/j.gexplo.2026.108284",
-      "title": "Metals exploration in sedimentary basins of Western Australia: insights from detrital rutile trace element geochemistry",
-      "authors": "J.K. Porter; Neal Jesse McNaughton; Noreen Joyce Evans; Bradley J. McDonald",
-      "journal": "Journal of Geochemical Exploration",
-      "publisher": "Elsevier BV",
-      "year": 2026,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geochemistry and Geologic Mapping; Geochemistry and Elemental Analysis; Geological and Geochemical Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Characterisation AuScope"
-      ],
-      "authorCount": 4,
-      "institutions": [
-        "Geological Survey of Western Australia",
-        "Curtin University"
-      ],
-      "countries": [
-        "AU"
-      ],
-      "publicationDate": "2026-11-12",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.5194/egusphere-2026-1936-rc1",
-      "title": "Comment on egusphere-2026-1936",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2026,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Characterisation AuScope",
-        "Simulation Analysis Modelling AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2026-08-19",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1080/14432471.2024.2438946",
-      "title": "ASEG branch news",
-      "authors": "Tjaart de Wit; Mark McLean; Emad Hemyari; Babak Hejrani; Harikrishnan Nalinakumar; Tim Dean; Mike Hatch",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2024,
-      "cited": 1,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Characterisation AuScope"
+        "OpenAlex (verified)"
       ],
       "authorCount": 7,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2024-11-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-1839-rc1",
-      "title": "Comment on egusphere-2023-1839",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2023,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Characterisation AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2023-11-28",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1071/pvv2009n139",
-      "title": "Preview Number 139",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2009,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysics and Gravity Measurements; Geophysical Methods and Applications",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Outreach Engagement AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2009-04-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1007/978-3-319-91843-3_5",
-      "title": "Where did it all Lead?",
-      "authors": "Wayne Orchiston; Peter Robertson; Woodruff T. Sullivan",
-      "journal": "Historical & cultural astronomy",
-      "publisher": "Springer International Publishing",
-      "year": 2021,
-      "cited": 0,
-      "type": "book chapter",
-      "isOA": "Yes",
-      "subject": "History and Developments in Astronomy; History of Science and Medicine; Historical Studies and Socio-cultural Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "International Collaboration AuScope"
-      ],
-      "authorCount": 3,
       "institutions": [
-        "University of Southern Queensland",
-        "Centre for Astrophysics",
-        "National Astronomical Research Institute of Thailand",
-        "The University of Melbourne",
-        "University of Washington"
+        "Australian Research Data Commons",
+        "The University of Sydney",
+        "University of Auckland",
+        "Commonwealth Scientific and Industrial Research Organisation",
+        "AuScope"
       ],
       "countries": [
         "AU",
-        "TH",
-        "US"
+        "NZ"
       ],
-      "publicationDate": "2021-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1071/pvv2012n157",
-      "title": "Preview Number 157",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2012,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "Geophysics and Gravity Measurements; Geophysical Methods and Applications; GNSS positioning and interference",
-      "sources": [
-        "OpenAlex"
+      "verifiedBy": [
+        "ror:04s1m4564"
       ],
+      "dateAdded": "2026-12-22",
       "searchTerms": [
-        "International Collaboration AuScope"
+        "ROR-verified"
       ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2012-04-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.1071/pvv2009n143",
-      "title": "Preview Number 143",
-      "authors": "",
-      "journal": "Preview",
-      "publisher": "Taylor & Francis",
-      "year": 2009,
-      "cited": 0,
-      "type": "article",
-      "isOA": "Yes",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "International Collaboration AuScope"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2009-12-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.5281/zenodo.21059335",
-      "title": "Magnetotelluric data and resistivity models from deep Earth investigations in East Antarctica",
-      "authors": "María Constanza Manassero; Kate Selway; Anya M. Reading; Niam Askey-Doran; Tobias Stål",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "European Organization for Nuclear Research",
-      "year": 2026,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geomagnetism and Paleomagnetism Studies; Geological and Geophysical Studies",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "Antarctica GRIT AuScope"
-      ],
-      "authorCount": 5,
-      "institutions": [
-        "University of Tasmania",
-        "Australian Centre for Excellence in Antarctic Science",
-        "University of South Australia",
-        "University of Oslo",
-        "Macquarie University"
-      ],
-      "countries": [
-        "AU",
-        "NO"
-      ],
-      "publicationDate": "2026-06-30",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.5194/egusphere-2023-2243-rc2",
-      "title": "Comment on egusphere-2023-2243",
-      "authors": "",
-      "journal": "",
-      "publisher": "",
-      "year": 2024,
-      "cited": 0,
-      "type": "peer review",
-      "isOA": "Yes",
-      "subject": "Geophysical and Geoelectrical Methods; Geophysical Methods and Applications; Geological Modeling and Analysis",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 0,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2024-01-04",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/2ff4c34",
-      "title": "esys-escript 5.7",
-      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2021,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 3,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2021-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/84f4666",
-      "title": "esys-escript 5.8",
-      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2021,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 3,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2021-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2020.118",
-      "title": "esys-escript 5.5",
-      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2020,
-      "cited": 1,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 3,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2020-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2020.966",
-      "title": "esys-escript 5.6",
-      "authors": "Adam Ellery; Andrea Codd; Lutz Gross",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2020,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 3,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2020-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2019.510",
-      "title": "esys-escript 5.3",
-      "authors": "Adam Ellery; Joel Fenwick; Lutz Gross",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2019,
-      "cited": 1,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "Computational Physics and Python Applications; Advanced Numerical Methods in Computational Mathematics; Modeling and Simulation Systems",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "esys-escript"
-      ],
-      "authorCount": 3,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2019-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2017.102",
-      "title": "escript-finley 4.0",
-      "authors": "Lutz Gross; Joel Fenwick; Cihan Altinay; Jaco Du Plessis; Simon E. Shaw; Vince Boros; Artak Amirbekyan; Louise Olsen‐Kettle; Hans Mühlhaus; Azadeh Salehi Gharibi; Leon Graham; Ken Steube",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 12,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.352",
-      "title": "escript-finley 3.0",
-      "authors": "Lutz Gross; Artak Amirbekyan; Cihan Altinay; Joel Fenwick; Lin Gao",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 5,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.355",
-      "title": "escript-finley 3.3",
-      "authors": "Lutz Gross; Joel Fenwick; Cihan Altinay; Azadeh Salehi Gharibi; Lin Gao",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 5,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.351",
-      "title": "escript-finley 3.1",
-      "authors": "Lutz Gross; Artak Amirbekyan; Lin Gao; Cihan Altinay; Joel Fenwick",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 5,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.354",
-      "title": "escript-finley 3.2.1",
-      "authors": "Lutz Gross; Joel Fenwick; Cihan Altinay; Artak Amirbekyan; Vince Boros; Lin Gao; Azadeh Salehi Gharibi",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 7,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.353",
-      "title": "escript-finley 3.2",
-      "authors": "Lutz Gross; Joel Fenwick; Cihan Altinay; Artak Amirbekyan",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 4,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/uql.2015.357",
-      "title": "escript-finley 3.3.1",
-      "authors": "Lutz Gross; Joel Fenwick; Cihan Altinay; Azadeh Salehi Gharibi; Vince Boros",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2015,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 5,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2015-01-01",
-      "dateAdded": "2026-12-22"
-    },
-    {
-      "doi": "10.14264/352971",
-      "title": "escript-finley 3.4",
-      "authors": "Lutz Gross; Cihan Altinay; Joel Fenwick; Azadeh Salehi; Vince Boros",
-      "journal": "Queensland's institutional digital repository (The University of Queensland)",
-      "publisher": "The University of Queensland",
-      "year": 2012,
-      "cited": 0,
-      "type": "dataset",
-      "isOA": "No",
-      "subject": "",
-      "sources": [
-        "OpenAlex"
-      ],
-      "searchTerms": [
-        "escript finley"
-      ],
-      "authorCount": 5,
-      "institutions": [],
-      "countries": [],
-      "publicationDate": "2012-01-01",
-      "dateAdded": "2026-12-22"
+      "evidence": "verified",
+      "evidenceDetail": "ror:04s1m4564"
     }
   ]
 }
