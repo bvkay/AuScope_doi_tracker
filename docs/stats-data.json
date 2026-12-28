@@ -1,47 +1,39 @@
 {
-  "generated": "2026-12-22T10:28:43.328Z",
+  "generated": "2026-12-28T11:14:17.328Z",
   "pillars": {
     "publications": {
-      "total": 3453,
-      "citations": 80427,
+      "total": 3457,
+      "citations": 80566,
       "verified": 50,
-      "candidate": 133,
+      "candidate": 136,
       "attributed": {
-        "pubs": 789,
-        "citations": 24523
+        "pubs": 792,
+        "citations": 24621
       },
       "software": {
         "pubs": 306,
         "citations": 7310
       },
       "unverified": {
-        "pubs": 2358,
-        "citations": 48594
+        "pubs": 2359,
+        "citations": 48635
       }
     },
     "datasets": {
-      "total": 337,
+      "total": 172,
       "byPlatform": {
         "EarthBank": 65,
         "AuScope Data Repository": 6,
         "AusPass": 93,
-        "NCI MT": 146,
-        "NCI DAS": 4,
-        "NCI MATE": 15,
         "NVCL": 8
       },
       "collections": {
-        "NCI MT": 104,
-        "NCI DAS": 3,
         "NVCL": 1
       },
       "fairAvg": {
         "EarthBank": 49,
         "AuScope Data Repository": 62,
         "AusPass": 52,
-        "NCI MT": 42,
-        "NCI DAS": 42,
-        "NCI MATE": 42,
         "NVCL": 42
       },
       "fairMeta": {
@@ -110,7 +102,7 @@
     "ausis": {
       "stations": 54,
       "active": 51,
-      "streaming": 43,
+      "streaming": 40,
       "networkDoi": "10.7914/SN/S1",
       "since": 2011
     },
@@ -121,7 +113,7 @@
         "surveys": 15,
         "stations": 1386
       },
-      "generated": "2026-11-24",
+      "generated": "2026-12-23",
       "instrumentsDeployed": 150,
       "occupations": 4716,
       "recordingDays": 14910.5,

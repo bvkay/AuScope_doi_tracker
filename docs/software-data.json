@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:28:43.463Z",
+  "generated": "2026-12-28T11:14:17.482Z",
   "records": [
     {
       "name": "GPlates",
@@ -12,8 +12,8 @@
       ],
       "status": "active",
       "note": "",
-      "publications": 275,
-      "citations": 8132,
+      "publications": 276,
+      "citations": 8138,
       "earliestYear": 2012,
       "latestYear": 2026,
       "records": [
@@ -222,7 +222,7 @@
           "title": "Extending pyGMT Into Deep Time With GPlately",
           "authors": "R. Dietmar Müller; Simon E. Williams; Jonathon Leonard; Andrew S. Merdith; Samuel C. Boone; Jianping Zhou; Ben Mather; Ehsan Farahbakhsh; Christian Heine; Sascha Brune; Nicolas Flament; Santosh Dhungana; Andreas Fichtner; Daven P. Quinn; Shanan E. Peters; Ádám T. Kocsis; Zhen Xu; Benjamin J. W. Mills; Utpal Singh; Satyam Pratap Singh; Hojat Shirmard; Dongchuan Jian; Bram Vaes; D. Rhodri Davies; Siavash Ghelichkhan; Nicky M. Wright; Xiaodong Qin; John Cannon",
           "year": 2026,
-          "journal": "Geochemistry Geophysics Geosystems",
+          "journal": "Geochemistry, Geophysics, Geosystems",
           "cited": 0,
           "oa": true,
           "evidence": "candidate"
@@ -304,6 +304,16 @@
           "year": 2026,
           "journal": "Science Advances",
           "cited": 2,
+          "oa": true,
+          "evidence": "text-software"
+        },
+        {
+          "doi": "10.1038/s41467-026-79930-7",
+          "title": "Marine silica cycle perturbations reflecting vigorous and variable ocean overturning during the early Paleogene Hothouse.",
+          "authors": "Kazutaka Yasukawa; Erika Tanaka; Yusuke Kuwahara; Kentaro Nakamura; Ann G. Dunlea; Ingrid L. Hendy; Bryan Niederbockstruck; Ursula Röhl; Minoru Ikehara; Yasuhiro Kato",
+          "year": 2026,
+          "journal": "Nature Communications",
+          "cited": 0,
           "oa": true,
           "evidence": "text-software"
         },
@@ -530,7 +540,7 @@
         {
           "doi": "10.1038/s41467-026-73363-y",
           "title": "Tectonic and climatic implications of the Aleutian Arc initiation ≥56 million years ago.",
-          "authors": "Kaj Hoernle; Brian R. Jicha; Maxim Portnyagin; Sabin Zahirovic; R. Dietmar Müller; Folkmar Hauff; Christian Timm; Tobias Höfig; Gene M. Yogodzinski; Marcel Guillong; Christian Berndt; Dmitry P. Savelyev; Rachel Bezard; B. V. Baranov",
+          "authors": "Kaj Hoernle; Brian R. Jicha; Maxim V. Portnyagin; Sabin Zahirovic; R. Dietmar Müller; Folkmar Hauff; Christian Timm; Tobias W. Höfig; Gene M. Yogodzinski; Marcel Guillong; Christian Berndt; Dmitry P. Savelyev; Rachel Bezard; B. V. Baranov",
           "year": 2026,
           "journal": "Nature Communications",
           "cited": 1,
@@ -1633,7 +1643,7 @@
           "authors": "Thomas M. Gernon; Stephen M. Jones; Sascha Brune; Thea K. Hincks; Martin R. Palmer; John C. Schumacher; Rebecca M. Primiceri; Matthew Field; William L. Griffin; Suzanne Yvette O'Reilly; Derek Boswell Keir; Christopher J. Spencer; Andrew S. Merdith; Anne Glerum",
           "year": 2023,
           "journal": "Nature",
-          "cited": 80,
+          "cited": 81,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -2442,8 +2452,8 @@
           "title": "GPlates: Building a Virtual Earth Through Deep Time",
           "authors": "R. Dietmar Müller; John Cannon; Xiaodong Qin; Robin J. Watson; Michael Gurnis; Simon E. Williams; Tobias Pfaffelmoser; Maria Seton; Samuel H. J. Russell; Sabin Zahirovic",
           "year": 2018,
-          "journal": "Geochemistry Geophysics Geosystems",
-          "cited": 853,
+          "journal": "Geochemistry, Geophysics, Geosystems",
+          "cited": 858,
           "oa": true,
           "evidence": "text-attributed"
         },
@@ -2778,8 +2788,8 @@
       ],
       "status": "active",
       "note": "",
-      "publications": 53,
-      "citations": 456,
+      "publications": 52,
+      "citations": 457,
       "earliestYear": 2019,
       "latestYear": 2026,
       "records": [
@@ -2844,21 +2854,11 @@
           "evidence": "text-software"
         },
         {
-          "doi": "10.6084/m9.figshare.33193566",
-          "title": "Our Journey from Underworld2 to Underworld3",
-          "authors": "Louis N. Moresi; John Mansour; Julian Giordani; Romain Beucher",
-          "year": 2026,
-          "journal": "Figshare",
-          "cited": 0,
-          "oa": true,
-          "evidence": "text-software"
-        },
-        {
           "doi": "10.1029/2025gc012769",
           "title": "Subduction System Response to Ribbon Collision: Implications on the Intra‐Plate Force Balance and the Style of Slab Deformation",
           "authors": "Andres Felipe Rodriguez Corcho; Sara Polanco; Dan Sandiford; Rebecca Farrington; Louis N. Moresi",
           "year": 2026,
-          "journal": "Geochemistry Geophysics Geosystems",
+          "journal": "Geochemistry, Geophysics, Geosystems",
           "cited": 3,
           "oa": true,
           "evidence": "verified"
@@ -2876,7 +2876,7 @@
         {
           "doi": "10.1038/s41467-025-65824-7",
           "title": "Bridging the gap between subduction dynamics and the long-term strength of the Sunda megathrust.",
-          "authors": "Fabio A Capitanio; Thyagarajulu Gollapalli; Radhakrishna Munukutla; Juan Carlos Graciosa; Zuhair Mohd; Adam Beall; Luca Dal Zilio",
+          "authors": "Fabio Antonio Capitanio; Thyagarajulu Gollapalli; Munukutla Radhakrishna; Juan Carlos Graciosa; Mohd Zuhair; Adam Beall; Luca Dal Zilio",
           "year": 2025,
           "journal": "Nature Communications",
           "cited": 8,
@@ -3268,7 +3268,7 @@
           "title": "The Role of Lithospheric‐Deep Mantle Interactions on the Style and Stress Evolution of Arc‐Continent Collision",
           "authors": "Andres Felipe Rodriguez Corcho; Sara Morón; Rebecca Farrington; Romain Beucher; Camilo Montes; Louis N. Moresi",
           "year": 2022,
-          "journal": "Geochemistry Geophysics Geosystems",
+          "journal": "Geochemistry, Geophysics, Geosystems",
           "cited": 5,
           "oa": true,
           "evidence": "candidate"
@@ -3299,7 +3299,7 @@
           "authors": "John Mansour; Julian Giordani; Louis N. Moresi; Romain Beucher; Owen L. Kaluza; Mirko Velić; Rebecca Farrington; Steve Quenette; Adam Beall",
           "year": 2020,
           "journal": "The Journal of Open Source Software",
-          "cited": 83,
+          "cited": 84,
           "oa": true,
           "evidence": "candidate"
         },
@@ -3325,7 +3325,7 @@
       "status": "active",
       "note": "",
       "publications": 11,
-      "citations": 99,
+      "citations": 100,
       "earliestYear": 2022,
       "latestYear": 2026,
       "records": [
@@ -3405,7 +3405,7 @@
           "authors": "Siavash Ghelichkhan; Angus H. Gibson; D. Rhodri Davies; Stephan C. Kramer; David A. Ham",
           "year": 2024,
           "journal": "Geoscientific model development",
-          "cited": 21,
+          "cited": 22,
           "oa": true,
           "evidence": "candidate"
         },
@@ -3482,7 +3482,7 @@
         {
           "doi": "10.1093/gji/ggab018",
           "title": "Induced polarization of volcanic rocks. 4. Large-scale induced polarization imaging",
-          "authors": "Lutz Gross; A. Soueid Ahmed; A. Revil",
+          "authors": "Lutz Gross; Abdellahi Soueid Ahmed; A. Revil",
           "year": 2021,
           "journal": "Geophysical Journal International",
           "cited": 23,
@@ -3623,7 +3623,7 @@
       "openIssues": 0,
       "createdAt": "2023-06-27T00:03:45Z",
       "updatedAt": "2026-08-12T07:28:21Z",
-      "pushedAt": "2026-12-21T01:31:40Z"
+      "pushedAt": "2026-12-23T04:03:31Z"
     },
     {
       "name": "AuScope_Outreach",
@@ -3641,7 +3641,7 @@
       "openIssues": 4,
       "createdAt": "2026-05-18T10:25:20Z",
       "updatedAt": "2026-11-12T15:58:05Z",
-      "pushedAt": "2026-12-22T08:55:52Z"
+      "pushedAt": "2026-12-28T07:55:21Z"
     },
     {
       "name": "AuScope-Cat",
@@ -3746,10 +3746,10 @@
       "fork": false,
       "stars": 5,
       "forks": 12,
-      "openIssues": 2,
+      "openIssues": 1,
       "createdAt": "2019-04-05T01:00:52Z",
       "updatedAt": "2026-11-11T02:47:14Z",
-      "pushedAt": "2026-12-22T03:49:21Z"
+      "pushedAt": "2026-12-23T04:06:38Z"
     },
     {
       "name": "AuScope-Portal-UITests",
@@ -4479,7 +4479,7 @@
       "openIssues": 0,
       "createdAt": "2016-07-08T06:01:13Z",
       "updatedAt": "2026-09-15T07:32:52Z",
-      "pushedAt": "2026-12-22T04:27:27Z"
+      "pushedAt": "2026-12-23T00:38:42Z"
     },
     {
       "name": "NVCLDataServicesAZ",
@@ -4587,7 +4587,7 @@
       "openIssues": 10,
       "createdAt": "2024-09-03T01:40:55Z",
       "updatedAt": "2026-11-04T05:39:32Z",
-      "pushedAt": "2026-12-22T05:54:42Z"
+      "pushedAt": "2026-12-27T22:39:18Z"
     },
     {
       "name": "software_template",
@@ -4771,7 +4771,7 @@
     }
   ],
   "githubMetadata": {
-    "generated": "2026-12-22T10:28:18.738Z",
+    "generated": "2026-12-28T11:13:28.233Z",
     "organisation": "AuScope",
     "organisationUrl": "https://github.com/AuScope",
     "source": "https://api.github.com/orgs/AuScope/repos",
