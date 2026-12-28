@@ -1,351 +1,276 @@
 {
-  "cycle": "2026-W52",
-  "started": "2026-12-21T02:15:39.083Z",
+  "cycle": "2026-W53",
+  "started": "2026-12-28T08:16:20.767Z",
   "units": [
     {
       "id": "oa:AuScope:fulltext.search:2007",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:40.236Z",
+      "done_at": "2026-12-28T08:16:21.784Z",
       "results": 61
     },
     {
       "id": "oa:AuScope:default.search:2007",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:40.952Z",
+      "done_at": "2026-12-28T08:16:22.068Z",
       "results": 61
     },
     {
       "id": "oa:AuScope:fulltext.search:2012",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:42.678Z",
+      "done_at": "2026-12-28T08:16:23.194Z",
       "results": 143
     },
     {
       "id": "oa:AuScope:default.search:2012",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:44.201Z",
+      "done_at": "2026-12-28T08:16:24.548Z",
       "results": 143
     },
     {
       "id": "oa:AuScope:fulltext.search:2017",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:47.411Z",
+      "done_at": "2026-12-28T08:16:26.844Z",
       "results": 322
     },
     {
       "id": "oa:AuScope:default.search:2017",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:50.626Z",
+      "done_at": "2026-12-28T08:16:29.207Z",
       "results": 322
     },
     {
       "id": "oa:AuScope:fulltext.search:2022",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:54.585Z",
+      "done_at": "2026-12-28T08:16:32.220Z",
       "results": 496
     },
     {
       "id": "oa:AuScope:default.search:2022",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:15:57.902Z",
+      "done_at": "2026-12-28T08:16:35.144Z",
       "results": 496
     },
     {
       "id": "others:AuScope",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:16:11.148Z",
+      "done_at": "2026-12-28T08:16:44.144Z",
       "results": 216
     },
     {
       "id": "term:Hylogger CSIRO",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:16:13.598Z",
+      "done_at": "2026-12-28T08:16:45.531Z",
       "results": 87
     },
     {
       "id": "term:SHRIMP II Curtin",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:16:47.308Z",
+      "done_at": "2026-12-28T08:16:47.600Z",
       "results": 106
     },
     {
       "id": "term:Western Australia Argon Isotope Facility",
       "status": "done",
       "attempts": 1,
-      "done_at": "2026-12-21T02:16:50.487Z",
+      "done_at": "2026-12-28T08:16:48.791Z",
       "results": 68
     },
     {
       "id": "term:Noble Gas Geochronology Laboratory",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:03:30.965Z",
-      "results": 9
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Geoscience Atom Probe",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:03:39.335Z",
-      "results": 52
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:National Argon Map",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:03:48.045Z",
-      "results": 4
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AuScope VLBI",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:03:57.977Z",
-      "results": 71
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Yarragadee VLBI",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:04:10.684Z",
-      "results": 103
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Katherine VLBI",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:04:21.171Z",
-      "results": 1
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Mt Pleasant VLBI",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:04:34.723Z",
-      "results": 40
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AusPass seismic",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:04:45.326Z",
-      "results": 61
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AusLAMP",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:04:53.621Z",
-      "results": 108
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Australian Seismometers in Schools",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:05:01.565Z",
-      "results": 48
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Australian Geophysical Observing System",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:05:18.816Z",
-      "results": 101
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:EarthByte",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T09:05:28.038Z",
-      "results": 151
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:GPlates",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:08:59.501Z",
-      "results": 299
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Underworld2",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:09:08.990Z",
-      "results": 109
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:G-Adopt geodynamic",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:09:39.671Z",
-      "results": 28
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AusGeochem",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:09:46.334Z",
-      "results": 71
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:National Virtual Core Library",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:09:58.250Z",
-      "results": 72
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AuScope Discovery Portal",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:01.722Z",
-      "results": 29
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AuScope Virtual Research Environment",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:05.632Z",
-      "results": 12
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AuScope Virtual Geophysical Laboratory",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:08.042Z",
-      "results": 0
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AuScope Geochemistry Network",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:12.151Z",
-      "results": 29
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Australian Scalable Drone Cloud",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:15.459Z",
-      "results": 5
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Geophysics2030",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:16.843Z",
-      "results": 2
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Geospatial Geodesy AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-21T19:10:20.675Z",
-      "results": 45
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Earth Imaging Sounding AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:51.276Z",
-      "results": 16
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Earth Composition Evolution AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:51.909Z",
-      "results": 5
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Characterisation AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:53.442Z",
-      "results": 108
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Autonomous Sensing AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:54.148Z",
-      "results": 0
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Simulation Analysis Modelling AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:55.692Z",
-      "results": 112
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:AVRE AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:56.492Z",
-      "results": 12
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Research Data Systems AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:56.972Z",
-      "results": 5
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Earth Sampling AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:57.620Z",
-      "results": 7
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Outreach Engagement AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:58.440Z",
-      "results": 22
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:International Collaboration AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:32:59.422Z",
-      "results": 33
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:Antarctica GRIT AuScope",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:33:00.164Z",
-      "results": 6
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:esys-escript",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T01:33:00.739Z",
-      "results": 23
+      "status": "pending",
+      "attempts": 0
     },
     {
       "id": "term:escript finley",
-      "status": "done",
-      "attempts": 1,
-      "done_at": "2026-12-22T09:03:35.902Z",
-      "results": 33
+      "status": "pending",
+      "attempts": 0
     }
   ],
-  "updated": "2026-12-22T09:03:35.949Z",
-  "completed": "2026-12-22T09:03:35.949Z"
+  "updated": "2026-12-28T08:16:48.878Z"
 }
