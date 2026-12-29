@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-28T11:14:17.328Z",
+  "generated": "2026-12-29T10:41:26.745Z",
   "pillars": {
     "publications": {
-      "total": 3457,
-      "citations": 80566,
+      "total": 3536,
+      "citations": 81085,
       "verified": 50,
       "candidate": 136,
       "attributed": {
         "pubs": 792,
-        "citations": 24621
+        "citations": 24626
       },
       "software": {
         "pubs": 306,
-        "citations": 7310
+        "citations": 7323
       },
       "unverified": {
-        "pubs": 2359,
-        "citations": 48635
+        "pubs": 2438,
+        "citations": 49136
       }
     },
     "datasets": {
@@ -102,7 +102,7 @@
     "ausis": {
       "stations": 54,
       "active": 51,
-      "streaming": 40,
+      "streaming": 0,
       "networkDoi": "10.7914/SN/S1",
       "since": 2011
     },
@@ -119,7 +119,7 @@
       "recordingDays": 14910.5,
       "surveysPopulated": 33,
       "scopeFiltered": true,
-      "runsFetched": "2026-11-24"
+      "runsFetched": "2026-12-29"
     },
     "dataRepository": {
       "total": 6
