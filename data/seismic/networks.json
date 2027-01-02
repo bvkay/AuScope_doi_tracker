@@ -529,6 +529,18 @@
   "restricted": "open"
  },
  {
+  "network": "6P",
+  "net_start": "2023-12-04T01:07:22Z",
+  "net_end": "2024-01-11T19:45:09.996Z",
+  "description": "A month long deployment of nodal seismometers to investigate the potential of ambient noise tomography methods for imaging faults and geothermal systems in the Taup\u014d Rift, NZ",
+  "doi": "10.7914/0n2c-rf94",
+  "comments": [
+   "Brook S. Keats. (2023). Paeroa Fault Dense Nodal Seismic Array [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/0n2c-rf94"
+  ],
+  "operator": null,
+  "restricted": "closed"
+ },
+ {
   "network": "6T",
   "net_start": "2018-10-09T06:40:00Z",
   "net_end": "2025-12-25T00:00:00Z",
@@ -675,8 +687,8 @@
   "description": "SOC",
   "doi": "10.7914/SN/7K_2007",
   "comments": [
-   "Fabrice Fontaine, & Brian Kennet. (2007). SOC - Southern Craton [Data set]. International Federation of Digital Seismograph Networks.",
-   "https://doi.org/10.7914/SN/7K_2007"
+   "https://doi.org/10.7914/SN/7K_2007",
+   "Fabrice Fontaine, & Brian Kennet. (2007). SOC - Southern Craton [Data set]. International Federation of Digital Seismograph Networks."
   ],
   "operator": null,
   "restricted": "open"
@@ -839,6 +851,18 @@
   "restricted": "open"
  },
  {
+  "network": "8G",
+  "net_start": "2024-11-05T06:10:00Z",
+  "net_end": "2031-12-31T00:00:00Z",
+  "description": "Broadband and node-type sensors deployed with the aim of understanding ice sheets, the ice-bedrock interface zone, and Earth-ice interactions in Dronning Maud Land and Coats Land, Antarctica.",
+  "doi": "10.7914/j9cq-xd60",
+  "comments": [
+   "Anya M. Reading, Tobias St\u00e5l, & Ian Kelly. (2024). Australia [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/j9cq-xd60"
+  ],
+  "operator": null,
+  "restricted": "closed"
+ },
+ {
   "network": "8J",
   "net_start": "2012-11-19T06:12:59Z",
   "net_end": "2014-10-12T11:20:16.3Z",
@@ -848,6 +872,16 @@
    "https://doi.org/10.7914/SN/8J_2012",
    "Nicholas Rawlinson, Yingjie Yang (2012): South Queensland Eastern Australia Linkage - ARC Discovery Grant DP120103673. Australian Passive Seismic Server. Dataset/Seismic Network. 10.7914/SN/8J_2012"
   ],
+  "operator": null,
+  "restricted": "open"
+ },
+ {
+  "network": "8J",
+  "net_start": "2026-12-07T00:00:00Z",
+  "net_end": null,
+  "description": "Darwin Building project",
+  "doi": null,
+  "comments": [],
   "operator": null,
   "restricted": "open"
  },
@@ -875,6 +909,18 @@
   ],
   "operator": null,
   "restricted": "open"
+ },
+ {
+  "network": "8T",
+  "net_start": "2023-12-20T00:00:00Z",
+  "net_end": null,
+  "description": "Broadband seismic network located around the flanks of the Denman Glacier, and adjacent areas, East Antarctica.",
+  "doi": "10.7914/fm8g-ka82",
+  "comments": [
+   "Anya M. Reading, Tobias St\u00e5l, Niam Askey-Doran, Shyla Kupis, & Maria Constanza Manassero. (2023). Denman Glacier System [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/fm8g-ka82"
+  ],
+  "operator": null,
+  "restricted": "closed"
  },
  {
   "network": "9B",
@@ -924,6 +970,16 @@
   "comments": [
    "Huw Horgan, & Paul Winberry. (2021). Kamb Ice Stream Outlet Channel [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/b1k3-3c71"
   ],
+  "operator": null,
+  "restricted": "open"
+ },
+ {
+  "network": "DB",
+  "net_start": "2026-12-07T00:00:00Z",
+  "net_end": null,
+  "description": "Darwin Building project",
+  "doi": null,
+  "comments": [],
   "operator": null,
   "restricted": "open"
  },
@@ -1001,7 +1057,7 @@
  {
   "network": "WG",
   "net_start": "2022-11-14T06:28:51Z",
-  "net_end": "2026-05-23T08:38:28.16Z",
+  "net_end": "2026-11-06T05:37:53.75Z",
   "description": "WA Array",
   "doi": "10.7914/xagc-se62",
   "comments": [
@@ -1127,6 +1183,18 @@
   "restricted": "closed"
  },
  {
+  "network": "ZB",
+  "net_start": "2024-12-07T00:00:00Z",
+  "net_end": "2031-12-31T00:00:00Z",
+  "description": "Broadband seismic network, aiming to provide data to constrain the plate tectonic foundations, ice sheet structures, and glacier processes of the Vanderford-Totten Glacier System.",
+  "doi": "10.7914/z5cs-gc70",
+  "comments": [
+   "Anya M. Reading, Tobias St\u00e5l, & Niam Askey-Doran. (2024). Vanderford-Totten Glacier System (VTO) and Antarctic Interior [Data set]. International Federation of Digital Seismograph Networks. https://doi.org/10.7914/z5cs-gc70"
+  ],
+  "operator": null,
+  "restricted": "closed"
+ },
+ {
   "network": "ZJ",
   "net_start": "2025-11-19T16:00:00Z",
   "net_end": "2028-04-01T12:00:00Z",
@@ -1145,8 +1213,8 @@
   "description": "MINQ (Mount Isa Northern Queensland)",
   "doi": "10.7914/SN/ZR_2009",
   "comments": [
-   "Kennett, B., & McQueen, H. (2009). Mt Isa Norther Queensland - AuScope [Data set]. Australian Passive Seismic Server.",
-   "https://doi.org/10.7914/SN/ZR_2009"
+   "https://doi.org/10.7914/SN/ZR_2009",
+   "Kennett, B., & McQueen, H. (2009). Mt Isa Norther Queensland - AuScope [Data set]. Australian Passive Seismic Server."
   ],
   "operator": null,
   "restricted": "open"
